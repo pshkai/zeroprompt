@@ -1,18 +1,21 @@
-ZEROPROMPT EXAM RELEASE 1.1 - PRESENTER GUIDE
+ZEROPROMPT EXAM RELEASE 1.2 - PRESENTER GUIDE
 8 minutes including demonstration, then 2 minutes of questions.
 Presentation listed for 11 December 2026; confirm LMS arrangements.
 
 0:00-0:25 Kylie: Introduce the current application and its purpose.
 0:25-1:10 Kylie: Implemented scope and unmeasured proposal targets.
-1:10-2:15 Kai: TF-IDF/logistic regression, 256 examples, operation features,
+1:10-2:15 Kai: TF-IDF/logistic regression, 288 examples, operation features,
 constraints, authored ranking, explicit APIs and actual model attribution.
 2:15-3:45 Kai: Demonstrate Auto arithmetic, explanation and a budget block.
-3:45-5:05 Kass: 60 authored intent cases: 55/60 versus keyword 32/60.
-Disclose three unit-test overlaps: excluding them gives 52/57 versus 32/57.
-Five supported requests fell back; all 12 challenges deferred to general.
-5:05-6:15 Kass: 24/24 workflows, 20 answers, 19/20 strict answer checks,
-four expected blocks and all 12 model IDs returning answers. One response
-requested missing text without a question mark; retain that strict failure.
+3:45-5:05 Kass: 60 authored intent cases: 59/60 versus keyword 36/60.
+All 48 supported cases classify correctly; 11/12 challenges defer to general.
+No exact training/development/unit-test request matches; semantic families remain.
+One missing-options paraphrase was mislabeled reasoning. Keep this failure.
+5:05-6:15 Kass: 28/28 workflows, 24 answers, 23/24 strict answer checks,
+four expected blocks and all 12 model IDs returning answers. Five clarification
+checks and supplied-history check passed. One summary repeated superseded facts.
+24 live requests are regressions; four are new context checks, after a development
+live run refined clarification instructions. Do not call this independent accuracy.
 6:15-7:15 Kass: Privacy, uncertainty, checker limits and human review.
 7:15-8:00 Kylie: Achievements, contributions and next priorities.
 
@@ -29,13 +32,14 @@ Offline backup: open Recorded_Demo.html and identify it as recorded evidence.
 Never display keys. Rehearse all eight minutes together.
 
 Q&A
-What is learned? Intent weights from 256 authored examples, not a new LLM.
+What is learned? Intent weights from 288 authored examples, not a new LLM.
 Is model quality learned? No. Model preferences are authored selection policy.
-What does 91.7% mean? Task/general decisions on 60 authored requests;
-91.2% after excluding three unit-test overlaps. This is not an independent
-benchmark or universal accuracy. Review was AI-assisted editorial review.
-Why not 100%? Five supported requests conservatively fell back to general.
-What does 24/24 mean? Expected workflows, including four correct blocks.
+What does 98.3% mean? Task/general decisions on 60 authored requests.
+It is not universal accuracy or an independent benchmark. Labels are editorial.
+All 100 known development requests pass, but those are not fresh evidence.
+Was it tuned on the new intent scores? No. The unchanged classifier was rerun
+when clarification instructions were finalized; it produced identical outcomes.
+What does 28/28 mean? Expected workflows, including four correct blocks.
 Does every library model work? All 12 answered in this run. Access can change.
 Fable used a predeclared $0.10 request budget; default cases used $0.05.
 Total application caps remain OpenAI $2 and OpenRouter $1, not reset.

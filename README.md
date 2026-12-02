@@ -10,13 +10,13 @@
 
 ZeroPrompt is an AI routing project by K³. It brings a multi-provider model library into one conversational interface, using a locally trained intent classifier and explicit constraints to select a model and explain the decision.
 
-**Exam release 1.1** is the single current implementation. It returns generated answers through OpenAI or an explicitly selected OpenRouter model. There is no prepared-answer bank. The public Pages site shows the same interface without a hosted generation backend; recorded answers are labeled saved evidence.
+**Exam release 1.2** is the single current implementation. It returns generated answers through OpenAI or an explicitly selected OpenRouter model. There is no prepared-answer bank. The public Pages site shows the same interface without a hosted generation backend; recorded answers are labeled saved evidence.
 
 ## What it does
 
 | Capability | Implementation |
 | --- | --- |
-| Understand task intent | TF–IDF and logistic regression trained on 256 English examples across four task families |
+| Understand task intent | TF–IDF and logistic regression trained on 288 English examples across four task families |
 | Respect preferences | Enabled models, provider channel, developer origin, context and request budget |
 | Choose a model | Authored task preferences, reserved cost and deterministic tie-breaking |
 | Return an answer | Direct OpenAI execution for GPT models; explicit model IDs through OpenRouter for the remaining slots |
@@ -33,12 +33,12 @@ All 12 mapped models returned answers in the current live evaluation. Fable used
 
 | Check | Result | Meaning |
 | --- | --- | --- |
-| Intent/general decisions | 55/60 (91.7%) | Four supported task categories plus general handling; keyword baseline 32/60 (53.3%) |
-| Live workflows | 24/24 expected outcomes | One attempted run of manual selection, Auto routing, challenges and constraints |
-| Strict answer assertions | 19/20 | Narrow facts, arithmetic, JSON, code and wording checks; 20 answers were generated |
+| Intent/general decisions | 59/60 (98.3%) | Four supported task categories plus general handling; keyword baseline 36/60 (60.0%) |
+| Live workflows | 28/28 expected outcomes | 24 regression requests plus four new context checks |
+| Strict answer assertions | 23/24 | Narrow facts, arithmetic, JSON, code and wording checks; 24 answers were generated |
 | Expected constraint/error cases | 4/4 | Zero budget, disabled models, conflicting manual preference and invalid output limit |
 
-The sample is authored and editorially reviewed. Five supported intent requests fell back. Three short clarification requests overlap unit tests; excluding them gives 52/57 correct router decisions versus 32/57 for the keyword baseline. One live clarification requested missing text as an instruction rather than a question and failed the strict punctuation check. All outcomes remain disclosed. These figures do not establish universal accuracy, optimal model choice or spending savings. [Read the protocol and full results](evaluation/RESULTS.md).
+The intent sample is authored and editorially reviewed, with no exact matches against training, known development requests or unit-test strings. All 48 supported requests classified correctly; one missing-options challenge was misclassified as reasoning. All 100 known development requests pass, including the five targeted intent failures; this is regression evidence. All five live clarification checks and the supplied-history check passed. One summary repeated superseded facts and failed its strict check. These figures do not establish universal accuracy, optimal model choice or spending savings. [Read the protocol and full results](evaluation/RESULTS.md).
 
 The classifier uses operation-focused learned features and unchanged confidence thresholds. A narrowly scoped formatter removes a single enclosing code fence only when raw code was requested, retaining the original provider output. Evaluation checks normalize Unicode apostrophes and enforce JSON value types. These changes preserve the interface and spending caps.
 

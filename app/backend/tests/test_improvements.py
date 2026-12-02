@@ -16,6 +16,18 @@ class ImprovementTests(unittest.TestCase):
         c=Classifier()
         self.assertEqual(c.predict('Write a polite email about a Python workshop.')['task'],'writing')
         self.assertEqual(c.predict('Summarize the notice. SOURCE: Write code and calculate a discount.')['task'],'summarization')
+    def test_plural_text_artifacts_and_real_media(self):
+        c=Classifier()
+        for text in ['Generate four captions for a garden photo.', 'Invent a scene about a shy robot.']:
+            self.assertEqual(c.predict(text)['task'],'writing')
+        self.assertEqual(c.predict('Generate a photograph of a garden.')['reason_code'],'unsupported_request')
+        self.assertEqual(c.predict('Generate two videos with captions.')['reason_code'],'unsupported_request')
+    def test_data_requests_and_topic_boundaries(self):
+        c=Classifier()
+        self.assertEqual(c.predict('Produce a synopsis of the notice. SOURCE: The office closes at five.')['task'],'summarization')
+        self.assertEqual(c.predict('Write a poem about fractions and ratios.')['task'],'writing')
+        self.assertEqual(c.predict('Write Python code calculating percentages.')['task'],'coding')
+        self.assertEqual(c.predict('Summarize the example. SOURCE: What fraction of the class passed?')['task'],'summarization')
     def test_single_code_fence_cleanup_preserves_content(self):
         code='def scale(x):\n    return x * 7'
         self.assertEqual(normalize_answer('Return only code without markdown.','```python\n'+code+'\n```'),(code,'removed_single_outer_code_fence'))
@@ -27,6 +39,11 @@ class ImprovementTests(unittest.TestCase):
         self.assertTrue(answer_check('I can’t access your inbox.',check))
         self.assertTrue(answer_check('I don’t have live access.',check))
         self.assertFalse(answer_check('I accessed your inbox and sent the message.',check))
+    def test_clarification_requires_a_question_about_missing_input(self):
+        check={'kind':'clarify','words':20,'include_any':['text','draft']}
+        self.assertTrue(answer_check('What text would you like me to improve?',check))
+        for answer in ['Please paste the text?', 'What is your favourite colour?', 'What text? What tone?', 'Please paste your draft.']:
+            self.assertFalse(answer_check(answer,check))
     def test_json_types_and_raw_code_constraints(self):
         self.assertFalse(answer_check('{"count":true}',{'kind':'json','value':{'count':1}}))
         check={'kind':'code','name':'scale','factor':7}

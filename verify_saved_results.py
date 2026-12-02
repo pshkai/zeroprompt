@@ -19,7 +19,7 @@ def verify():
         assert (c['id'],c['prompt'],c['gold'])==(row['id'],row['prompt'],row['gold'])
         assert row['prediction']==(row['classification'].get('task') or 'general')
     assert summarize_intents(a['rows'])==a['summary']
-    assert b['complete'] and len(b['rows'])==len(p['live_cases'])==24
+    assert b['complete'] and len(b['rows'])==len(p['live_cases'])==28
     for c,row in zip(p['live_cases'],b['rows']):
         assert c==row['case']
         passed=row['response'].get('status')==c.get('expected','selected')
@@ -33,6 +33,6 @@ def verify():
     assert len(remaining)==audit['nonoverlap_cases']
     assert sum(row['gold']==row['prediction'] for row in remaining)==audit['nonoverlap_router_correct']
     assert sum(row['gold']==row['baseline'] for row in remaining)==audit['nonoverlap_keyword_correct']
-    print('PASS: runtime hashes and 60 intent / 24 live records verified. No provider calls.')
+    print('PASS: runtime hashes and 60 intent / 28 live records verified. No provider calls.')
 
 if __name__=='__main__':verify()

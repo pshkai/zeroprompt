@@ -4,8 +4,8 @@ import re
 SCOPE_VERSION = "scope-0.1"
 ACTION = r"(?:write|draft|compose|rewrite|summari[sz]e|condense|recap|extract|calculate|compute|solve|compare|evaluate|analy[sz]e|debug|fix|implement|refactor|build|create|generate|make|draw|paint|render|record|book|reserve|send|publish|post|buy|purchase|delete|upload|browse|search|find|check|explain)"
 PREFIX = re.compile(r"^(?:(?:please|also|then|next)\s+|(?:can|could|would|will)\s+you\s+|i\s+(?:want|need)\s+you\s+to\s+)", re.I)
-TEXT_ARTIFACT = re.compile(r"\b(?:prompt|caption|description|script|story|poem|lyrics|narration|outline|instructions|email|letter|message|note|article|essay|report|invitation|summary|code|function|program|algorithm|html|css|svg)\b", re.I)
-MEDIA = re.compile(r"\b(?:image|picture|photo|photograph|painting|illustration|logo|poster|video|animation|audio|voice recording|recording|soundtrack|music|song)\b", re.I)
+TEXT_ARTIFACT = re.compile(r"\b(?:prompt|captions?|descriptions?|scripts?|stor(?:y|ies)|scenes?|poems?|lyrics|narration|outline|instructions|email|letter|message|note|article|essay|report|invitation|summary|code|function|program|algorithm|html|css|svg)\b", re.I)
+MEDIA = re.compile(r"\b(?:images?|pictures?|photos?|photographs?|paintings?|illustrations?|logos?|posters?|videos?|animations?|audio|voice recordings?|recordings?|soundtracks?|music|songs?)\b", re.I)
 
 
 def clauses(text):
@@ -31,7 +31,7 @@ def unsupported(clause):
     if re.match(r"^(?:create|generate|make|draw|paint|render|record)\b", clause, re.I):
         media = MEDIA.search(clause)
         artifact = TEXT_ARTIFACT.search(clause)
-        text_compound = re.search(r"\b(?:image|video|audio|painting|photo|song|animation)\s+(?:prompt|script|description|caption|lyrics|code)\b", clause, re.I)
+        text_compound = re.search(r"\b(?:image|video|audio|painting|photo|song|animation)\s+(?:prompts?|scripts?|descriptions?|captions?|lyrics|code)\b", clause, re.I)
         if media and not text_compound and (not artifact or media.start() < artifact.start()):
             return "media_generation", "Actual image, audio or video generation is outside this text-only prototype. Ask for a textual prompt, script or code instead."
     if re.match(r"^(?:book|reserve)\b", clause, re.I):
@@ -49,11 +49,15 @@ def unsupported(clause):
 def explicit_task(clause):
     # These cues detect distinct requested operations only; accepted classification
     # still comes from the learned model. Topic words alone are not task commands.
-    prose = re.search(r"\b(?:email|letter|poem|story|caption|invitation|announcement|greeting|slogan|blog|article|speech|message|description|narration|lyrics|outline)\b", clause, re.I)
+    prose = re.search(r"\b(?:email|letter|poems?|stor(?:y|ies)|scenes?|captions?|invitation|announcement|greeting|slogan|blog|article|speech|message|description|narration|lyrics|outline)\b", clause, re.I)
     code = re.search(r"\b(?:code|function|program|script|app|application|sql|python|javascript|html|css)\b", clause, re.I)
     if re.match(r"^(?:summari[sz]e|condense|recap|extract)\b", clause, re.I) or re.match(r"^write\s+(?:a\s+)?(?:brief\s+)?summary\b", clause, re.I):
         return "summarization"
-    if re.match(r"^(?:write|draft|compose|rewrite|create|generate|craft|turn|transform)\b", clause, re.I) and prose and (not code or prose.start() < code.start()):
+    if re.match(r"^(?:produce|provide|give|make|prepare)\b", clause, re.I) and re.search(r"\b(?:summary|synopsis|recap|digest)\b", clause, re.I):
+        return "summarization"
+    if re.match(r"^restate\b", clause, re.I) and re.search(r"\b(?:final|corrected|latest|concisely|briefly)\b", clause, re.I):
+        return "summarization"
+    if re.match(r"^(?:write|draft|compose|rewrite|create|generate|craft|invent|turn|transform)\b", clause, re.I) and prose and (not code or prose.start() < code.start()):
         return "writing"
     if re.match(r"^(?:debug|refactor|implement)\b", clause, re.I):
         return "coding"
@@ -64,6 +68,9 @@ def explicit_task(clause):
     if re.match(r"^(?:summari[sz]e|condense|recap|extract)\b", clause, re.I) or re.match(r"^write\s+(?:a\s+)?(?:brief\s+)?summary\b", clause, re.I):
         return "summarization"
     if re.match(r"^(?:calculate|compute|solve|compare|evaluate|analy[sz]e)\b", clause, re.I):
+        return "reasoning"
+    # Quantitative questions can follow the supplied facts without an imperative.
+    if re.search(r"\b(?:what|which)\s+(?:fraction|percentage|proportion|ratio)\b|\bhow\s+(?:many|much)\b.*\b(?:remain|left|total|each)\b", clause, re.I):
         return "reasoning"
     if re.match(r"^explain\s+why\b",clause,re.I) and not code:
         return "reasoning"

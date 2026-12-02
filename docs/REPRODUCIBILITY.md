@@ -1,4 +1,4 @@
-# ZeroPrompt exam release 1.1
+# ZeroPrompt exam release 1.2
 
 Use the one application under `app/`. Python 3.10+ and a modern browser are required. No GPU, local model download or runtime pip packages are needed. On macOS/Linux use `python3` if needed.
 
@@ -24,9 +24,9 @@ Credentials and spending ledgers stay in the current user's home `.zeroprompt` d
 
 ## Evidence and reproduction
 
-`RELEASE.json` identifies the one release. `evaluation/protocol.json` defines the 60 intent cases and 24 live cases before scoring; `intent.json` and `live.json` retain all outcomes. `evaluate_exam.py` is the exact original harness; `verify_saved_results.py` recomputes its summaries without API calls. The harness refuses to overwrite saved results. Use verification for marking, not a paid rerun.
+`RELEASE.json` identifies the one release. `evaluation/protocol.json` defines the 60 intent cases and 28 live cases before scoring; `intent.json` and `live.json` retain all outcomes. `evaluate_exam.py` is the exact original harness; `verify_saved_results.py` recomputes its summaries without API calls. The harness refuses to overwrite saved results. Use verification for marking, not a paid rerun.
 
-The pre-run manifest captures backend code and data. Verification checks those exact bytes and the evaluation harness; the package manifest protects all shipped files. Documentation and recorded-demo pages are generated after scoring. The classifier and runtime were not tuned after evaluation. The protocol has no exact training/development request duplicates, but the post-run overlap audit identifies three exact unit-test duplicates; report this limitation.
+The pre-run manifest captures backend code and data. Verification checks those exact bytes and the evaluation harness; the package manifest protects all shipped files. Documentation and recorded-demo pages are generated after scoring. The classifier was not tuned after intent scoring; the unchanged classifier was rerun when the clarification policy was finalized, producing identical scores. The live suite has 24 known regression requests and four new context checks; a development live run informed clarification wording before the final run. Intent requests have no exact training/development/unit-test duplicates; related semantic families remain.
 
 `/route` and `/ui/route` both call the same connected runtime. `/classify` is a free local classifier endpoint. GitHub Pages serves this frontend without the local API; it cannot generate answers by itself.
 

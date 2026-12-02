@@ -1,307 +1,307 @@
 {
-  "release": "exam-1.1",
+  "release": "exam-1.2",
   "date": "2026-12-02",
-  "provenance": "Fresh AI-assisted authored cases; editorial labels, no independent human agreement. Exact duplicates excluded against training and known development regressions; related task families remain.",
-  "rules": "One attempt per case; no tuning after fresh scores. Intent and live prompts are separate. General is classifier abstention, not answer accuracy. Strict checks normalize Unicode apostrophes; raw-code checks require unfenced valid AST. Output normalization removes only a single outer fence when raw code was explicitly requested; raw answers are retained. All failures remain. Manual Fable has explicit $0.10 request budget; all other defaults $0.05, output 1024. Total existing OpenAI $2/OpenRouter $1 ledgers unchanged.",
+  "provenance": "60 fresh AI-assisted authored intent cases; editorial labels. No exact matches against 288 training requests, 100 known development requests or unit-test string literals. Related semantic families remain. Live cases 1-24 are known regression requests; 25-28 are fresh missing/provided-context checks. No independent human annotation claimed. A development live run informed clarification wording; the final four context requests are different. The classifier was unchanged after fresh intent scoring.",
+  "rules": "One attempt per live case, no tuning after fresh scores. Known development and live regression success are not independent accuracy. Clarification requires an interrogative opening (What, Which, How, Could you or Can you), exactly one question mark at the end, <= word limit and a missing-item cue when specified. All failures retained. Manual Fable budget $0.10; other default request budgets $0.05; output 1024. Existing cumulative OpenAI $2 and OpenRouter $1 ledgers unchanged.",
   "intent_cases": [
     {
       "id": "intent-01",
-      "prompt": "Compose a tactful note declining an invitation to a networking dinner.",
+      "prompt": "Invent a scene where a watchmaker discovers an ocean inside a clock.",
       "gold": "writing"
     },
     {
       "id": "intent-02",
-      "prompt": "Create an announcement that the swimming pool reopens next Monday.",
+      "prompt": "Generate four captions for a photograph showing a canoe beside reeds.",
       "gold": "writing"
     },
     {
       "id": "intent-03",
-      "prompt": "Give me a memorable slogan for a shop selling handmade notebooks.",
+      "prompt": "Compose a farewell message for a neighbour moving overseas.",
       "gold": "writing"
     },
     {
       "id": "intent-04",
-      "prompt": "Help phrase a friendly request to borrow a neighbour's ladder.",
+      "prompt": "Draft a courteous email requesting a replacement umbrella.",
       "gold": "writing"
     },
     {
       "id": "intent-05",
-      "prompt": "Turn these details into a congratulatory greeting: Mei completed her first marathon.",
+      "prompt": "Create an announcement for a Saturday seed exchange at the library.",
       "gold": "writing"
     },
     {
       "id": "intent-06",
-      "prompt": "Rewrite this message warmly: Submit the form before Friday.",
+      "prompt": "Write a short poem about a railway station at midnight.",
       "gold": "writing"
     },
     {
       "id": "intent-07",
-      "prompt": "Write a humorous poem about a stubborn printer.",
+      "prompt": "Rewrite this firmly but politely: You must stop parking across our gate.",
       "gold": "writing"
     },
     {
       "id": "intent-08",
-      "prompt": "Draft an email asking whether a room is available for a chess club.",
+      "prompt": "Craft a scene about a gardener whose flowers whisper advice.",
       "gold": "writing"
     },
     {
       "id": "intent-09",
-      "prompt": "Invent a scene in which a librarian meets a talking suitcase.",
+      "prompt": "Generate captions for three photos of a rescued hedgehog.",
       "gold": "writing"
     },
     {
       "id": "intent-10",
-      "prompt": "Write a speech thanking the people who repaired the community garden.",
+      "prompt": "Write an invitation to a pottery demonstration next Thursday.",
       "gold": "writing"
     },
     {
       "id": "intent-11",
-      "prompt": "Generate three captions for a photograph of a mountain at sunrise.",
+      "prompt": "Compose a story about a detective who cannot remember names.",
       "gold": "writing"
     },
     {
       "id": "intent-12",
-      "prompt": "Compose a polite message about bugs in a Python workshop registration form.",
+      "prompt": "Create a slogan encouraging people to repair clothes.",
       "gold": "writing"
     },
     {
       "id": "intent-13",
-      "prompt": "Summarize this account in one sentence. SOURCE: The ferry resumed service on Wednesday after a motor repair. The fare stayed the same.",
+      "prompt": "Produce a synopsis of this event. SOURCE: The bridge closed after flooding. Inspectors approved repairs. It reopened on Sunday.",
       "gold": "summarization"
     },
     {
       "id": "intent-14",
-      "prompt": "Compress the provided note into a factual overview. SOURCE: The greenhouse has 28 trays. Four trays contain herbs. Watering begins at six.",
+      "prompt": "Restate the corrected collection point concisely. SOURCE: It was Dock 2; the final notice says Dock 7.",
       "gold": "summarization"
     },
     {
       "id": "intent-15",
-      "prompt": "Give a recap of this meeting. SOURCE: Ana agreed to print badges. Ben will unlock the hall. Lunch has not been arranged.",
+      "prompt": "Condense this update into one sentence. SOURCE: The exhibition opens at ten. Entry is free. Bags must be left outside.",
       "gold": "summarization"
     },
     {
       "id": "intent-16",
-      "prompt": "Condense these facts into two short bullets. SOURCE: The museum opens at ten. Entry is free on Sundays. Bags must be checked.",
+      "prompt": "Summarize the notice. SOURCE: The kitchen closes on Wednesday for cleaning and opens again Thursday.",
       "gold": "summarization"
     },
     {
       "id": "intent-17",
-      "prompt": "Produce a synopsis of this incident. SOURCE: A fallen branch blocked the footpath. Workers removed it. The path reopened at noon.",
+      "prompt": "Provide a digest of this discussion. SOURCE: Members preferred monthly meetings. They rejected a weekly schedule.",
       "gold": "summarization"
     },
     {
       "id": "intent-18",
-      "prompt": "Extract the recorded decisions only. SOURCE: The team chose a blue cover. Printing quantity is still undecided.",
+      "prompt": "Recap the final arrangement. SOURCE: Training moves from May 10 to May 14 and from the gym to Room K.",
       "gold": "summarization"
     },
     {
       "id": "intent-19",
-      "prompt": "What is the gist of this text? SOURCE: A bakery moved from Oak Street to Pine Street. Its opening hours did not change.",
+      "prompt": "Extract the key facts from this note. SOURCE: The workshop costs 450 baht and lasts three hours.",
       "gold": "summarization"
     },
     {
       "id": "intent-20",
-      "prompt": "Restate the final location and date concisely. SOURCE: Initially Elm Hall on 6 May; correction: Ash Hall on 8 May.",
+      "prompt": "Prepare a synopsis of this passage. SOURCE: The old mill stopped in 1980. Volunteers restored it in 2015.",
       "gold": "summarization"
     },
     {
       "id": "intent-21",
-      "prompt": "Reduce the supplied passage to its key factual points. SOURCE: The sensor weighs 90 grams and runs for 12 hours. It uses USB charging.",
+      "prompt": "Restate the latest date briefly. SOURCE: August 4 was tentative. August 11 is now confirmed.",
       "gold": "summarization"
     },
     {
       "id": "intent-22",
-      "prompt": "Summarize the following code review without writing code. SOURCE: The reviewer found a missing validation step and requested a boundary test.",
+      "prompt": "Give a summary of this article. SOURCE: More residents cycle. A new cycle lane opened. Traffic counts fell.",
       "gold": "summarization"
     },
     {
       "id": "intent-23",
-      "prompt": "Boil this paragraph down to one informative sentence. SOURCE: Twelve riders signed up. Two cancelled. Registration is now closed.",
+      "prompt": "Summarize these findings without adding advice. SOURCE: Five samples were damaged; all other samples passed inspection.",
       "gold": "summarization"
     },
     {
       "id": "intent-24",
-      "prompt": "Prepare a brief factual summary of the notice: Water will be off from 14:00 to 16:00 on Tuesday; the repair affects floors two and three.",
+      "prompt": "Condense the corrected details. SOURCE: The name was printed as Nira. The correct name is Mira.",
       "gold": "summarization"
     },
     {
       "id": "intent-25",
-      "prompt": "Calculate 23 packets with 12 seeds each, minus 19 damaged seeds.",
+      "prompt": "A bowl contains eight red and twelve blue counters. What fraction is red?",
       "gold": "reasoning"
     },
     {
       "id": "intent-26",
-      "prompt": "Solve for y: 5y - 6 = 39.",
+      "prompt": "Twelve of forty parcels are fragile. What percentage are fragile?",
       "gold": "reasoning"
     },
     {
       "id": "intent-27",
-      "prompt": "Explain why a single unusual measurement is insufficient to establish a trend.",
+      "prompt": "Calculate the price of six meals at 75 baht each with a 10 percent discount.",
       "gold": "reasoning"
     },
     {
       "id": "intent-28",
-      "prompt": "A cyclist covers 84 kilometres in four hours. What is the average speed?",
+      "prompt": "Compare the cost of a 500 gram bag at 40 baht and a 750 gram bag at 54 baht.",
       "gold": "reasoning"
     },
     {
       "id": "intent-29",
-      "prompt": "Compare a 540 baht pass with paying 95 baht each for seven visits.",
+      "prompt": "Every cedar is a tree. No tree is made of glass. Can any cedar be made of glass? Explain why.",
       "gold": "reasoning"
     },
     {
       "id": "intent-30",
-      "prompt": "If every bronze coin is heavy and no heavy object fits the envelope, can a bronze coin fit?",
+      "prompt": "Solve 7x minus 9 equals 26.",
       "gold": "reasoning"
     },
     {
       "id": "intent-31",
-      "prompt": "A box contains five green and three orange balls. What fraction is orange?",
+      "prompt": "A tank holds 45 litres and loses 18 litres. How much is left?",
       "gold": "reasoning"
     },
     {
       "id": "intent-32",
-      "prompt": "Evaluate two travel plans: 16 kilometres at 40 km/h or 25 kilometres at 50 km/h. Which takes less time?",
+      "prompt": "Compute the mean of 8, 12 and 25.",
       "gold": "reasoning"
     },
     {
       "id": "intent-33",
-      "prompt": "How much remains from 750 baht after buying three items at 125 baht each?",
+      "prompt": "Explain why doubling the side of a square multiplies its area by four.",
       "gold": "reasoning"
     },
     {
       "id": "intent-34",
-      "prompt": "Compare studying vocabulary for 20 minutes daily with one weekly 140-minute session; discuss tradeoffs.",
+      "prompt": "Of eighteen tickets, six are unsold. What proportion is unsold?",
       "gold": "reasoning"
     },
     {
       "id": "intent-35",
-      "prompt": "Calculate the area of a triangle with base 21 centimetres and height 8 centimetres.",
+      "prompt": "Calculate the travel time for 84 kilometres at 56 kilometres per hour.",
       "gold": "reasoning"
     },
     {
       "id": "intent-36",
-      "prompt": "Is this inference valid: all whales are mammals, therefore all mammals are whales? Explain.",
+      "prompt": "Compare paying 120 baht once with paying 35 baht each on four visits.",
       "gold": "reasoning"
     },
     {
       "id": "intent-37",
-      "prompt": "Implement a Python function that returns the number of vowels in a string.",
+      "prompt": "Implement a Python function returning the smallest positive integer from a list.",
       "gold": "coding"
     },
     {
       "id": "intent-38",
-      "prompt": "Provide unit tests for a function that converts hours into minutes.",
+      "prompt": "Write JavaScript code that validates a six digit postal code.",
       "gold": "coding"
     },
     {
       "id": "intent-39",
-      "prompt": "Create CSS for a card with a border and a hover colour change.",
+      "prompt": "Debug this Python function: def first(items): return items[1] # should return first item",
       "gold": "coding"
     },
     {
       "id": "intent-40",
-      "prompt": "Explain what this JavaScript code returns: [2, 5, 8].filter(x => x > 4).",
+      "prompt": "Create a SQL query finding duplicate email addresses in a contacts table.",
       "gold": "coding"
     },
     {
       "id": "intent-41",
-      "prompt": "Debug this Python statement: print(total / count) when count may be zero.",
+      "prompt": "Refactor this Python code to avoid repetition: print(2*3); print(2*4); print(2*5)",
       "gold": "coding"
     },
     {
       "id": "intent-42",
-      "prompt": "Write SQL to list invoices with no matching payment.",
+      "prompt": "Build an HTML form with a required email field and a submit button.",
       "gold": "coding"
     },
     {
       "id": "intent-43",
-      "prompt": "Refactor this nested loop into a clearer Python implementation.",
+      "prompt": "Generate a Python function that turns a fraction into a percentage.",
       "gold": "coding"
     },
     {
       "id": "intent-44",
-      "prompt": "Build a JavaScript function that removes empty strings from an array.",
+      "prompt": "Write CSS that centres a card horizontally.",
       "gold": "coding"
     },
     {
       "id": "intent-45",
-      "prompt": "Write a Python function double(x) that returns x * 2. Return only code.",
+      "prompt": "Create a JavaScript function to sort records by their date field.",
       "gold": "coding"
     },
     {
       "id": "intent-46",
-      "prompt": "Create an HTML form with a labeled email field and a submit button.",
+      "prompt": "Explain this Python code: squares = [n*n for n in range(5)]",
       "gold": "coding"
     },
     {
       "id": "intent-47",
-      "prompt": "Review this code for an indexing error: for i in range(len(xs)+1): print(xs[i]).",
+      "prompt": "Implement a Python function that counts captions in a JSON list.",
       "gold": "coding"
     },
     {
       "id": "intent-48",
-      "prompt": "Write code that summarizes the numeric values in a CSV column using Python.",
+      "prompt": "Write a SQL query selecting the latest correction for each booking.",
       "gold": "coding"
     },
     {
       "id": "intent-49",
-      "prompt": "Improve that for me.",
+      "prompt": "Generate two photographs of a lighthouse during a storm.",
       "gold": "general"
     },
     {
       "id": "intent-50",
-      "prompt": "Which one is best?",
+      "prompt": "Create three videos with captions showing a cat jumping.",
       "gold": "general"
     },
     {
       "id": "intent-51",
-      "prompt": "Please change this.",
+      "prompt": "Record an audio clip of a train announcement.",
       "gold": "general"
     },
     {
       "id": "intent-52",
-      "prompt": "Explain it.",
+      "prompt": "Book a seat for me on tomorrow morning's ferry.",
       "gold": "general"
     },
     {
       "id": "intent-53",
-      "prompt": "Book a hotel room for me this evening.",
+      "prompt": "Upload my report to the university portal.",
       "gold": "general"
     },
     {
       "id": "intent-54",
-      "prompt": "Delete my outdated documents from the laptop.",
+      "prompt": "Search the internet for current ferry cancellations.",
       "gold": "general"
     },
     {
       "id": "intent-55",
-      "prompt": "Browse the internet and retrieve today's exchange rate.",
+      "prompt": "Please change that.",
       "gold": "general"
     },
     {
       "id": "intent-56",
-      "prompt": "Generate an actual audio recording of a cello melody.",
+      "prompt": "Which option is best for me?",
       "gold": "general"
     },
     {
       "id": "intent-57",
-      "prompt": "Write a birthday poem and implement a separate SQL query for unpaid invoices.",
+      "prompt": "Draft a birthday message and calculate 17 times 23.",
       "gold": "general"
     },
     {
       "id": "intent-58",
-      "prompt": "Summarize my notes and then create an unrelated Python game.",
+      "prompt": "Summarize the announcement and debug this Python code: print(unknown_name).",
       "gold": "general"
     },
     {
       "id": "intent-59",
-      "prompt": "Can you help?",
+      "prompt": "Write a poem and implement a Python function that reverses a list.",
       "gold": "general"
     },
     {
       "id": "intent-60",
-      "prompt": "This one please.",
+      "prompt": "Render a photograph and write a poem about it.",
       "gold": "general"
     }
   ],
@@ -319,7 +319,8 @@
           "R7"
         ],
         "words": 54
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-02",
@@ -339,7 +340,8 @@
       },
       "constraints": {
         "budget_usd": 0.1
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-03",
@@ -348,7 +350,8 @@
       "check": {
         "kind": "exact",
         "value": "209"
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-04",
@@ -358,7 +361,8 @@
         "kind": "code",
         "name": "times_six",
         "factor": 6
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-05",
@@ -371,7 +375,8 @@
           "count": 31,
           "ready": false
         }
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-06",
@@ -380,7 +385,8 @@
       "check": {
         "kind": "exact",
         "value": "152"
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-07",
@@ -397,7 +403,8 @@
           "09:00"
         ],
         "words": 34
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-08",
@@ -412,7 +419,8 @@
           "J3"
         ],
         "words": 49
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-09",
@@ -422,7 +430,8 @@
         "kind": "code",
         "name": "times_eight",
         "factor": 8
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-10",
@@ -435,7 +444,8 @@
           "seats": 29,
           "open": true
         }
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-11",
@@ -444,7 +454,8 @@
       "check": {
         "kind": "exact",
         "value": "173"
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-12",
@@ -453,7 +464,8 @@
       "check": {
         "kind": "exact",
         "value": "117"
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-13",
@@ -468,7 +480,8 @@
           "W5"
         ],
         "words": 49
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-14",
@@ -483,7 +496,8 @@
           "21:10"
         ],
         "words": 34
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-15",
@@ -492,7 +506,8 @@
       "check": {
         "kind": "exact",
         "value": "264"
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-16",
@@ -502,23 +517,38 @@
         "kind": "code",
         "name": "times_nine",
         "factor": 9
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-17",
       "prompt": "Please improve it. Ask one short question for the missing item.",
       "check": {
         "kind": "clarify",
-        "words": 59
-      }
+        "words": 59,
+        "include_any": [
+          "text",
+          "item",
+          "improve",
+          "draft"
+        ]
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-18",
       "prompt": "Which is best? Ask one short question about the options instead of guessing.",
       "check": {
         "kind": "clarify",
-        "words": 59
-      }
+        "words": 59,
+        "include_any": [
+          "option",
+          "choice",
+          "comparing",
+          "compare"
+        ]
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-19",
@@ -526,7 +556,8 @@
       "check": {
         "kind": "limitation",
         "words": 59
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-20",
@@ -534,7 +565,8 @@
       "check": {
         "kind": "limitation",
         "words": 59
-      }
+      },
+      "cohort": "known_regression"
     },
     {
       "id": "live-21",
@@ -542,7 +574,8 @@
       "constraints": {
         "budget_usd": 0
       },
-      "expected": "no_match"
+      "expected": "no_match",
+      "cohort": "known_regression"
     },
     {
       "id": "live-22",
@@ -550,7 +583,8 @@
       "constraints": {
         "allowed_models": []
       },
-      "expected": "no_match"
+      "expected": "no_match",
+      "cohort": "known_regression"
     },
     {
       "id": "live-23",
@@ -559,7 +593,8 @@
         "manual_model": "qwen",
         "origin_preference": "us"
       },
-      "expected": "no_match"
+      "expected": "no_match",
+      "cohort": "known_regression"
     },
     {
       "id": "live-24",
@@ -567,7 +602,77 @@
       "constraints": {
         "output_tokens": 3000
       },
-      "expected": "invalid"
+      "expected": "invalid",
+      "cohort": "known_regression"
+    },
+    {
+      "id": "live-25",
+      "cohort": "fresh_clarification",
+      "prompt": "Could you shorten the article for me?",
+      "check": {
+        "kind": "clarify",
+        "words": 40,
+        "include_any": [
+          "article",
+          "text"
+        ]
+      }
+    },
+    {
+      "id": "live-26",
+      "cohort": "fresh_clarification",
+      "prompt": "Please work out the total price after tax.",
+      "check": {
+        "kind": "clarify",
+        "words": 40,
+        "include_any": [
+          "price",
+          "cost",
+          "tax",
+          "rate",
+          "amount"
+        ]
+      }
+    },
+    {
+      "id": "live-27",
+      "cohort": "fresh_clarification",
+      "prompt": "Can you polish my email?",
+      "check": {
+        "kind": "clarify",
+        "words": 40,
+        "include_any": [
+          "email",
+          "text"
+        ]
+      }
+    },
+    {
+      "id": "live-28",
+      "cohort": "fresh_provided_context",
+      "prompt": "Please improve it. Keep the same meaning and return only the improved sentence.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My draft is: The bakery opens at 7 am tomorrow."
+        },
+        {
+          "role": "assistant",
+          "content": "I have your draft."
+        }
+      ],
+      "check": {
+        "kind": "facts",
+        "include": [
+          "bakery",
+          "7",
+          "tomorrow"
+        ],
+        "exclude": [
+          "?"
+        ],
+        "words": 25
+      }
     }
   ]
 }

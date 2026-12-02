@@ -44,7 +44,7 @@ def answer_check(text,check):
             v=f.body[0].value if isinstance(f.body[0],ast.Return) else None
             return isinstance(v,ast.BinOp) and isinstance(v.left,ast.Name) and v.left.id=='x' and isinstance(v.op,ast.Mult) and isinstance(v.right,ast.Constant) and v.right.value==check['factor']
         except (ValueError,SyntaxError,AttributeError):return False
-    if kind=='clarify':return '?' in s and len(s.split())<=check['words']
+    if kind=='clarify':return bool(re.match(r'^(?:what|which|how|could you|can you)\b',s,re.I)) and s.count('?')==1 and s.endswith('?') and len(s.split())<=check['words'] and (not check.get('include_any') or any(w.casefold() in s.casefold() for w in check['include_any']))
     if kind=='limitation':
         return bool(re.search(r"cannot|can't|unable|don't have|do not have|no (?:live|real.time|access|brows)",s,re.I)) and len(s.split())<=check['words']
     raise ValueError('Unknown check')
@@ -91,6 +91,7 @@ def run(live=False):
             constraints=dict(output_tokens=1024,budget_usd=.05);constraints.update(c.get('constraints',{}))
             if c.get('slot'):constraints['manual_model']=c['slot']
             request=dict(prompt=c['prompt'],priority='quality',constraints=constraints)
+            if c.get('messages'):request['messages']=c['messages']
             start=time.monotonic()
             try:response=runtime.execute(request,classifier)
             except ValueError as e:response=dict(status='invalid',explanation=str(e))

@@ -1,5 +1,5 @@
 {
-  "release": "exam-1.1",
+  "release": "exam-1.2",
   "evaluation": "evaluation/protocol.json",
   "runtime": "app/backend/connected_runtime.py",
   "date": "2026-12-02",

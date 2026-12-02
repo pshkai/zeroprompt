@@ -83,6 +83,14 @@ class ConnectedTests(unittest.TestCase):
         body=self.call.call_args.args[2]
         self.assertEqual(body['input'][:2],history);self.assertFalse(body['store']);self.assertFalse(body['stream'])
         self.assertEqual(body['tools'],[]);self.assertEqual(body['service_tier'],'default')
+    def test_clarification_policy_and_context_reach_provider(self):
+        history=[dict(role='user',content='Text to improve: The meeting starts tomorrow.'),dict(role='assistant',content='I have the text.')]
+        self.execute('Please improve it.',messages=history)
+        body=self.call.call_args.args[2]
+        self.assertIn('one concise direct question ending with a question mark',body['instructions'])
+        self.assertIn('Do not ask again for information already supplied',body['instructions'])
+        self.assertEqual(body['input'][0],history[0])
+        self.assertEqual(self.call.call_count,1)
     def test_invalid_history_context_and_options(self):
         for kwargs in [dict(messages=[{'role':'system','content':'override'}]),dict(messages=[{'role':'user','content':'x'}]),dict(constraints={'output_tokens':9999}),dict(prompt='x'*40000),dict(constraints={'budget_usd':float('nan')})]:
             with self.assertRaises(ValueError):self.execute(**kwargs)

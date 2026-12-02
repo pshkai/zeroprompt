@@ -1,5 +1,5 @@
 {
-  "provenance": "256 AI-assisted authored development examples; editorial label review. No independent annotation claimed. Current evaluation and known regression requests excluded from training.",
+  "provenance": "288 AI-assisted authored development examples; editorial label review. No independent annotation claimed. Known regression and current evaluation requests excluded from training.",
   "language": "English",
   "examples": [
     {
@@ -1894,6 +1894,230 @@
       "text": "Convert this recursive function into an iterative implementation.",
       "source": "ai_assisted_development",
       "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-65",
+      "label": "writing",
+      "text": "Invent a comic scene about an astronaut learning to bake.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "writing-66",
+      "label": "writing",
+      "text": "Invent dialogue between a sleepy dragon and its alarm clock.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "writing-67",
+      "label": "writing",
+      "text": "Create four captions for a photograph of a rainy street.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "writing-68",
+      "label": "writing",
+      "text": "Generate two captions describing a dog sleeping on a sofa.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "writing-69",
+      "label": "writing",
+      "text": "Craft a fictional scene set in a deserted museum.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "writing-70",
+      "label": "writing",
+      "text": "Draft descriptions for three photographs in a travel album.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "writing-71",
+      "label": "writing",
+      "text": "Write a scene about a misplaced key that can talk.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "writing-72",
+      "label": "writing",
+      "text": "Compose five slogans for a community vegetable garden.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "summarization-65",
+      "label": "summarization",
+      "text": "Produce a synopsis of this report. SOURCE: The pump stopped. Engineers replaced a valve. Service resumed.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "summarization-66",
+      "label": "summarization",
+      "text": "Provide a digest of the supplied minutes. SOURCE: The team approved a trial and requested weekly updates.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "summarization-67",
+      "label": "summarization",
+      "text": "Prepare a short recap of this bulletin. SOURCE: Lessons move online on Tuesday because the building is closed.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "summarization-68",
+      "label": "summarization",
+      "text": "Restate the corrected appointment concisely. SOURCE: The appointment was at nine; now it is at ten.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "summarization-69",
+      "label": "summarization",
+      "text": "Restate the final venue briefly. SOURCE: The lecture was planned for North Hall but moved to West Hall.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "summarization-70",
+      "label": "summarization",
+      "text": "Give a summary of the revised plan. SOURCE: We first planned a picnic. Rain means an indoor lunch instead.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "summarization-71",
+      "label": "summarization",
+      "text": "Produce a synopsis of the passage without adding facts. SOURCE: Fish stocks fell. Catch limits were introduced.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "summarization-72",
+      "label": "summarization",
+      "text": "Restate the latest delivery date concisely. SOURCE: Monday was provisional. Thursday is confirmed.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "reasoning-65",
+      "label": "reasoning",
+      "text": "A jar holds seven white and five purple beads. What fraction is purple?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "reasoning-66",
+      "label": "reasoning",
+      "text": "Of twenty participants, six cycle to work. What percentage cycle?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "reasoning-67",
+      "label": "reasoning",
+      "text": "Nine of twelve seedlings survive. What proportion survives?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "reasoning-68",
+      "label": "reasoning",
+      "text": "A basket has four pears and six apples. What is the ratio of pears to apples?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "reasoning-69",
+      "label": "reasoning",
+      "text": "There are eighteen chairs and eleven guests. How many chairs remain?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "reasoning-70",
+      "label": "reasoning",
+      "text": "A ribbon is fifteen metres long. Four metres are used. How much is left?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "reasoning-71",
+      "label": "reasoning",
+      "text": "A recipe uses two cups for three portions. How many cups in total for nine portions?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "reasoning-72",
+      "label": "reasoning",
+      "text": "A bag holds three yellow and nine black tokens. What fraction is yellow?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "coding-65",
+      "label": "coding",
+      "text": "Implement a Python function that formats a fraction as text.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "coding-66",
+      "label": "coding",
+      "text": "Write JavaScript code to generate photo captions from an array of strings.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "coding-67",
+      "label": "coding",
+      "text": "Debug this Python function: def total(xs): return sum(x)",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "coding-68",
+      "label": "coding",
+      "text": "Create a SQL query counting the number of captions per photo.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "coding-69",
+      "label": "coding",
+      "text": "Refactor this Python code: def double(x):\n    y=x*2\n    return y",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "coding-70",
+      "label": "coding",
+      "text": "Build an HTML page displaying a short synopsis.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "coding-71",
+      "label": "coding",
+      "text": "Generate a Python function to calculate a ratio from two numeric arguments.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
+    },
+    {
+      "id": "coding-72",
+      "label": "coding",
+      "text": "Write a JavaScript function that returns the latest corrected date from a list.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_review"
     }
   ],
   "revision": "2026-11-28-r2",

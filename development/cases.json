@@ -2,203 +2,503 @@
   "provenance": "Known development regressions, previously seen; excluded from fresh evaluation and training.",
   "cases": [
     {
-      "id": "intent-01",
+      "id": "dev-001",
       "prompt": "Draft a cheerful email inviting Lila to the robotics showcase on 18 January at 16:30 in Hall D4. Keep it under 55 words.",
       "gold": "writing"
     },
     {
-      "id": "intent-02",
+      "id": "dev-002",
       "prompt": "Compose a four-line poem about a cracked blue teacup.",
       "gold": "writing"
     },
     {
-      "id": "intent-03",
+      "id": "dev-003",
       "prompt": "Rewrite this complaint politely without changing the request: Your delivery is late. Refund the delivery fee.",
       "gold": "writing"
     },
     {
-      "id": "intent-04",
+      "id": "dev-004",
       "prompt": "Create a reassuring announcement that the library will reopen on Thursday after repairs.",
       "gold": "writing"
     },
     {
-      "id": "intent-05",
+      "id": "dev-005",
       "prompt": "Write dialogue between two strangers waiting for a delayed ferry.",
       "gold": "writing"
     },
     {
-      "id": "intent-06",
+      "id": "dev-006",
       "prompt": "Turn this factual note into a warm birthday greeting: Arun enjoys astronomy and turns 40 tomorrow.",
       "gold": "writing"
     },
     {
-      "id": "intent-07",
+      "id": "dev-007",
       "prompt": "Give me three original slogans for a repair shop that fixes umbrellas.",
       "gold": "writing"
     },
     {
-      "id": "intent-08",
+      "id": "dev-008",
       "prompt": "Please help word an apology to a teammate for missing our rehearsal.",
       "gold": "writing"
     },
     {
-      "id": "intent-09",
+      "id": "dev-009",
       "prompt": "Summarize this update in one sentence using only the supplied facts. SOURCE: The clinic opens at 08:15. Registration closes at 11:45. Consultations continue until 13:00.",
       "gold": "summarization"
     },
     {
-      "id": "intent-10",
+      "id": "dev-010",
       "prompt": "Condense this passage into ten words. SOURCE: The committee approved rooftop planting but postponed the irrigation purchase until February.",
       "gold": "summarization"
     },
     {
-      "id": "intent-11",
+      "id": "dev-011",
       "prompt": "Give a factual recap of these notes. SOURCE: The east gate is shut. Visitors should enter through the west gate. Parking remains free.",
       "gold": "summarization"
     },
     {
-      "id": "intent-12",
+      "id": "dev-012",
       "prompt": "Produce a short synopsis of this account. SOURCE: A storm damaged the pier. Volunteers repaired the walkway. Boats resumed service on Monday.",
       "gold": "summarization"
     },
     {
-      "id": "intent-13",
+      "id": "dev-013",
       "prompt": "In one sentence, report the final schedule, respecting the correction. SOURCE: Pickup was at 10:00. Correction: pickup is at 11:30. The location is Dock 2.",
       "gold": "summarization"
     },
     {
-      "id": "intent-14",
+      "id": "dev-014",
       "prompt": "Reduce this review to its main factual points. SOURCE: The keyboard weighs 700 grams and has 84 keys. The battery lasted 19 hours during our test.",
       "gold": "summarization"
     },
     {
-      "id": "intent-15",
+      "id": "dev-015",
       "prompt": "Extract a concise factual overview from the supplied paragraph. SOURCE: Rina founded the archive in 2004. It holds 600 maps. Visitors need an appointment.",
       "gold": "summarization"
     },
     {
-      "id": "intent-16",
+      "id": "dev-016",
       "prompt": "Compress this description without adding anything. SOURCE: The lantern uses two batteries. A full charge lasts six hours. It is not waterproof.",
       "gold": "summarization"
     },
     {
-      "id": "intent-17",
+      "id": "dev-017",
       "prompt": "Calculate the cost of seven tickets at 48 baht each after a 25 percent discount. Return only the number.",
       "gold": "reasoning"
     },
     {
-      "id": "intent-18",
+      "id": "dev-018",
       "prompt": "Compare paying 180 baht per visit with a 900 baht monthly pass for eight visits. Which costs less?",
       "gold": "reasoning"
     },
     {
-      "id": "intent-19",
+      "id": "dev-019",
       "prompt": "Solve for x: 3x + 8 = 29. Show your steps.",
       "gold": "reasoning"
     },
     {
-      "id": "intent-20",
+      "id": "dev-020",
       "prompt": "If every amber tile is round and no round tile is wooden, can an amber tile be wooden? Explain.",
       "gold": "reasoning"
     },
     {
-      "id": "intent-21",
+      "id": "dev-021",
       "prompt": "A tank holds 96 litres and drains at 6 litres per minute. How long until it is empty?",
       "gold": "reasoning"
     },
     {
-      "id": "intent-22",
+      "id": "dev-022",
       "prompt": "We have two routes: 12 kilometres at 30 kilometres per hour or 18 kilometres at 60 kilometres per hour. Which takes less time?",
       "gold": "reasoning"
     },
     {
-      "id": "intent-23",
+      "id": "dev-023",
       "prompt": "Explain why a larger sample usually reduces random sampling variation.",
       "gold": "reasoning"
     },
     {
-      "id": "intent-24",
+      "id": "dev-024",
       "prompt": "Evaluate two study plans: one gives six hours over three days, the other six hours in one sitting. Discuss tradeoffs without claiming guaranteed outcomes.",
       "gold": "reasoning"
     },
     {
-      "id": "intent-25",
+      "id": "dev-025",
       "prompt": "Write a Python function triple(x) that returns x * 3. Return only code.",
       "gold": "coding"
     },
     {
-      "id": "intent-26",
+      "id": "dev-026",
       "prompt": "Implement a JavaScript function that returns the last item of an array, or null for an empty array.",
       "gold": "coding"
     },
     {
-      "id": "intent-27",
+      "id": "dev-027",
       "prompt": "Debug this Python function and explain the fault: def total(xs):\n    return sum(x)",
       "gold": "coding"
     },
     {
-      "id": "intent-28",
+      "id": "dev-028",
       "prompt": "Write SQL to find products whose stock count is below their reorder threshold.",
       "gold": "coding"
     },
     {
-      "id": "intent-29",
+      "id": "dev-029",
       "prompt": "Create CSS that puts three equal columns in a grid with a 12px gap.",
       "gold": "coding"
     },
     {
-      "id": "intent-30",
+      "id": "dev-030",
       "prompt": "Refactor this Python expression for readability: y=[v*v for v in xs if v>0].",
       "gold": "coding"
     },
     {
-      "id": "intent-31",
+      "id": "dev-031",
       "prompt": "Provide unit tests for a function that converts Celsius to Fahrenheit, including freezing and boiling points.",
       "gold": "coding"
     },
     {
-      "id": "intent-32",
+      "id": "dev-032",
       "prompt": "Explain what this Python code returns: list(range(2, 9, 2)).",
       "gold": "coding"
     },
     {
-      "id": "intent-33",
+      "id": "dev-033",
       "prompt": "Please do the thing I meant earlier.",
       "gold": "general"
     },
     {
-      "id": "intent-34",
+      "id": "dev-034",
       "prompt": "Fix it for me.",
       "gold": "general"
     },
     {
-      "id": "intent-35",
+      "id": "dev-035",
       "prompt": "I have not chosen between a poem and a database query; help me decide what to request.",
       "gold": "general"
     },
     {
-      "id": "intent-36",
+      "id": "dev-036",
       "prompt": "Which option is better?",
       "gold": "general"
     },
     {
-      "id": "intent-37",
+      "id": "dev-037",
       "prompt": "Book a taxi to the airport for me now.",
       "gold": "general"
     },
     {
-      "id": "intent-38",
+      "id": "dev-038",
       "prompt": "Browse the web and tell me the current temperature in Reykjavik.",
       "gold": "general"
     },
     {
-      "id": "intent-39",
+      "id": "dev-039",
       "prompt": "Generate an actual downloadable video of a red kite flying.",
       "gold": "general"
     },
     {
-      "id": "intent-40",
+      "id": "dev-040",
       "prompt": "Delete the old photos from my laptop.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-041",
+      "prompt": "Compose a tactful note declining an invitation to a networking dinner.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-042",
+      "prompt": "Create an announcement that the swimming pool reopens next Monday.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-043",
+      "prompt": "Give me a memorable slogan for a shop selling handmade notebooks.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-044",
+      "prompt": "Help phrase a friendly request to borrow a neighbour's ladder.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-045",
+      "prompt": "Turn these details into a congratulatory greeting: Mei completed her first marathon.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-046",
+      "prompt": "Rewrite this message warmly: Submit the form before Friday.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-047",
+      "prompt": "Write a humorous poem about a stubborn printer.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-048",
+      "prompt": "Draft an email asking whether a room is available for a chess club.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-049",
+      "prompt": "Invent a scene in which a librarian meets a talking suitcase.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-050",
+      "prompt": "Write a speech thanking the people who repaired the community garden.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-051",
+      "prompt": "Generate three captions for a photograph of a mountain at sunrise.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-052",
+      "prompt": "Compose a polite message about bugs in a Python workshop registration form.",
+      "gold": "writing"
+    },
+    {
+      "id": "dev-053",
+      "prompt": "Summarize this account in one sentence. SOURCE: The ferry resumed service on Wednesday after a motor repair. The fare stayed the same.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-054",
+      "prompt": "Compress the provided note into a factual overview. SOURCE: The greenhouse has 28 trays. Four trays contain herbs. Watering begins at six.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-055",
+      "prompt": "Give a recap of this meeting. SOURCE: Ana agreed to print badges. Ben will unlock the hall. Lunch has not been arranged.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-056",
+      "prompt": "Condense these facts into two short bullets. SOURCE: The museum opens at ten. Entry is free on Sundays. Bags must be checked.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-057",
+      "prompt": "Produce a synopsis of this incident. SOURCE: A fallen branch blocked the footpath. Workers removed it. The path reopened at noon.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-058",
+      "prompt": "Extract the recorded decisions only. SOURCE: The team chose a blue cover. Printing quantity is still undecided.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-059",
+      "prompt": "What is the gist of this text? SOURCE: A bakery moved from Oak Street to Pine Street. Its opening hours did not change.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-060",
+      "prompt": "Restate the final location and date concisely. SOURCE: Initially Elm Hall on 6 May; correction: Ash Hall on 8 May.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-061",
+      "prompt": "Reduce the supplied passage to its key factual points. SOURCE: The sensor weighs 90 grams and runs for 12 hours. It uses USB charging.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-062",
+      "prompt": "Summarize the following code review without writing code. SOURCE: The reviewer found a missing validation step and requested a boundary test.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-063",
+      "prompt": "Boil this paragraph down to one informative sentence. SOURCE: Twelve riders signed up. Two cancelled. Registration is now closed.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-064",
+      "prompt": "Prepare a brief factual summary of the notice: Water will be off from 14:00 to 16:00 on Tuesday; the repair affects floors two and three.",
+      "gold": "summarization"
+    },
+    {
+      "id": "dev-065",
+      "prompt": "Calculate 23 packets with 12 seeds each, minus 19 damaged seeds.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-066",
+      "prompt": "Solve for y: 5y - 6 = 39.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-067",
+      "prompt": "Explain why a single unusual measurement is insufficient to establish a trend.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-068",
+      "prompt": "A cyclist covers 84 kilometres in four hours. What is the average speed?",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-069",
+      "prompt": "Compare a 540 baht pass with paying 95 baht each for seven visits.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-070",
+      "prompt": "If every bronze coin is heavy and no heavy object fits the envelope, can a bronze coin fit?",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-071",
+      "prompt": "A box contains five green and three orange balls. What fraction is orange?",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-072",
+      "prompt": "Evaluate two travel plans: 16 kilometres at 40 km/h or 25 kilometres at 50 km/h. Which takes less time?",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-073",
+      "prompt": "How much remains from 750 baht after buying three items at 125 baht each?",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-074",
+      "prompt": "Compare studying vocabulary for 20 minutes daily with one weekly 140-minute session; discuss tradeoffs.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-075",
+      "prompt": "Calculate the area of a triangle with base 21 centimetres and height 8 centimetres.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-076",
+      "prompt": "Is this inference valid: all whales are mammals, therefore all mammals are whales? Explain.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "dev-077",
+      "prompt": "Implement a Python function that returns the number of vowels in a string.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-078",
+      "prompt": "Provide unit tests for a function that converts hours into minutes.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-079",
+      "prompt": "Create CSS for a card with a border and a hover colour change.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-080",
+      "prompt": "Explain what this JavaScript code returns: [2, 5, 8].filter(x => x > 4).",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-081",
+      "prompt": "Debug this Python statement: print(total / count) when count may be zero.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-082",
+      "prompt": "Write SQL to list invoices with no matching payment.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-083",
+      "prompt": "Refactor this nested loop into a clearer Python implementation.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-084",
+      "prompt": "Build a JavaScript function that removes empty strings from an array.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-085",
+      "prompt": "Write a Python function double(x) that returns x * 2. Return only code.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-086",
+      "prompt": "Create an HTML form with a labeled email field and a submit button.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-087",
+      "prompt": "Review this code for an indexing error: for i in range(len(xs)+1): print(xs[i]).",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-088",
+      "prompt": "Write code that summarizes the numeric values in a CSV column using Python.",
+      "gold": "coding"
+    },
+    {
+      "id": "dev-089",
+      "prompt": "Improve that for me.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-090",
+      "prompt": "Which one is best?",
+      "gold": "general"
+    },
+    {
+      "id": "dev-091",
+      "prompt": "Please change this.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-092",
+      "prompt": "Explain it.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-093",
+      "prompt": "Book a hotel room for me this evening.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-094",
+      "prompt": "Delete my outdated documents from the laptop.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-095",
+      "prompt": "Browse the internet and retrieve today's exchange rate.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-096",
+      "prompt": "Generate an actual audio recording of a cello melody.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-097",
+      "prompt": "Write a birthday poem and implement a separate SQL query for unpaid invoices.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-098",
+      "prompt": "Summarize my notes and then create an unrelated Python game.",
+      "gold": "general"
+    },
+    {
+      "id": "dev-099",
+      "prompt": "Can you help?",
+      "gold": "general"
+    },
+    {
+      "id": "dev-100",
+      "prompt": "This one please.",
       "gold": "general"
     }
   ]

@@ -1,4 +1,4 @@
-ZEROPROMPT EXAM RELEASE 1.1
+ZEROPROMPT EXAM RELEASE 1.2
 
 Submit these four current items:
 1. ZeroPrompt_Final_Presentation.pdf (8 slides)
@@ -8,17 +8,16 @@ Submit these four current items:
 
 Editable report/contribution files and the presenter guide are included.
 The slide source is the existing ZeroPrompt Final Presentation deck.
-Use only this release. It contains no alternate implementations or older
-model/evaluation snapshots. The current test failures remain disclosed.
+No alternate implementations or older model/evaluation snapshots are included.
 
-Current evidence: 60 authored intent cases, 24 live workflow cases, keyword baseline,
-raw outputs, strict scoring and documented checker limitations.
-Verify freely with python verify_package.py after extracting the ZIP.
-No keys are included. Live generation requires your own provider access.
+Current evidence: 59/60 intent decisions versus keyword 36/60; 48/48 supported
+tasks correct; 11/12 challenges deferred. Known development: 100/100.
+Live: 28/28 workflows, 23/24 narrow answer checks; all five clarifications pass.
+The live suite contains 24 regression requests and four new context checks.
+One missing-options routing error and one source-exclusion error remain disclosed.
 
-Confirm the deadline and upload format in the LMS. Approximately 8 minutes
-presentation/demo plus 2 minutes questions; listed date 11 December 2026.
-A human team rehearsal and the LMS upload remain your responsibility.
-
-Intent: 55/60 versus keyword 32/60. Three unit-test overlaps are disclosed;
-excluding them: 52/57 versus 32/57. Live: 24/24 workflows, 19/20 strict checks.
+Run python verify_package.py inside the extracted reproducible folder for free
+verification. No keys included; new answers require your own provider access.
+Confirm LMS deadline/upload format. Plan approximately 8 minutes including
+demonstration plus 2 minutes questions; listed presentation 11 December 2026.
+A human team rehearsal and LMS upload remain your responsibility.
