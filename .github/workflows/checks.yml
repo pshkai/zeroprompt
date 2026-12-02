@@ -20,7 +20,7 @@ jobs:
           python-version: '3.12'
       - name: Check files, archives and history for secrets
         run: python scripts/check_secrets.py --history
-      - name: Verify frozen evidence and run offline tests
+      - name: Verify exam release and run offline tests
         run: python -B verify_package.py
       - uses: actions/setup-node@v4
         with:

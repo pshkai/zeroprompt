@@ -5,7 +5,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scope_guard import check_scope
-from hybrid_router import Classifier, analyze
+from hybrid_router import Classifier
 
 
 class ScopeChecks(unittest.TestCase):
@@ -88,25 +88,11 @@ class ScopeChecks(unittest.TestCase):
         self.assertIsNone(check_scope("Summarize this text. SOURCE: Book a flight and generate a video."))
         self.assertIsNone(check_scope("Do not generate an image; write a caption instead."))
 
-    def test_override_cannot_hide_unsupported_or_multi_task_request(self):
-        for text in ["Generate an image.", "Write a poem and calculate a total."]:
-            for override in ["writing", "coding"]:
-                result = analyze(dict(prompt=text, task_override=override))
-                self.assertEqual(result["status"], "needs_clarification")
-                self.assertIsNone(result["effective_task"])
-                self.assertIsNone(result["constraints"])
-                self.assertFalse(result["override_applied"])
-
     def test_vague_request_has_actionable_clarification(self):
         for text in ["Do it.", "This one please.", "Can you help?", "Go ahead."]:
             result = Classifier().predict(text)
             self.assertEqual(result["reason_code"], "missing_intent")
             self.assertTrue(result["clarification"])
 
-    def test_explicit_task_can_resolve_uncertain_classification(self):
-        result = analyze(dict(prompt="Help me with this.", task_override="writing"))
-        self.assertEqual(result["effective_task"], "writing")
 
-
-if __name__ == "__main__":
-    unittest.main()
+if __name__=='__main__':unittest.main()

@@ -4,11 +4,11 @@ from decimal import Decimal
 from contextlib import contextmanager
 import json,os,sqlite3,threading,time,urllib.request,urllib.error,uuid
 import openrouter_adapter as openrouter
-from selector import validate_options
+from request_validation import validate_options
 
 STATE=Path.home()/'.zeroprompt'
 LIMIT=2_000_000_000  # nano-USD; never floats for spending decisions
-VERSION='connected-routing-2.1'
+VERSION='exam-1.0'
 # Standard API rates verified 2026-12-02; nano-USD/token. No tools, long-context
 # pricing, priority tier, or regional endpoint is used by this implementation.
 MODELS={

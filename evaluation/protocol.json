@@ -1,0 +1,470 @@
+{
+  "release": "exam-1.0",
+  "source_commit": "2246362e20f446388623ffc3f30af454e9b4a694",
+  "date": "2026-12-02",
+  "provenance": "Fresh AI-assisted authored evaluation; one editorial review; no independent human labels or public benchmark.",
+  "rules": "One attempt per case; no tuning or removal after results. General means classifier abstention mapped to the current general-text route, not necessarily a correct model answer. Keyword baseline fixed before inference; ties follow writing, summarization, reasoning, coding. Live assertions are narrow structural/wording checks, not independent semantic grading. Manual model cases test dispatch, not Auto quality. Intent and live suites share four explicitly identified Auto prompts; do not pool their denominators.",
+  "intent_cases": [
+    {
+      "id": "intent-01",
+      "prompt": "Draft a cheerful email inviting Lila to the robotics showcase on 18 January at 16:30 in Hall D4. Keep it under 55 words.",
+      "gold": "writing"
+    },
+    {
+      "id": "intent-02",
+      "prompt": "Compose a four-line poem about a cracked blue teacup.",
+      "gold": "writing"
+    },
+    {
+      "id": "intent-03",
+      "prompt": "Rewrite this complaint politely without changing the request: Your delivery is late. Refund the delivery fee.",
+      "gold": "writing"
+    },
+    {
+      "id": "intent-04",
+      "prompt": "Create a reassuring announcement that the library will reopen on Thursday after repairs.",
+      "gold": "writing"
+    },
+    {
+      "id": "intent-05",
+      "prompt": "Write dialogue between two strangers waiting for a delayed ferry.",
+      "gold": "writing"
+    },
+    {
+      "id": "intent-06",
+      "prompt": "Turn this factual note into a warm birthday greeting: Arun enjoys astronomy and turns 40 tomorrow.",
+      "gold": "writing"
+    },
+    {
+      "id": "intent-07",
+      "prompt": "Give me three original slogans for a repair shop that fixes umbrellas.",
+      "gold": "writing"
+    },
+    {
+      "id": "intent-08",
+      "prompt": "Please help word an apology to a teammate for missing our rehearsal.",
+      "gold": "writing"
+    },
+    {
+      "id": "intent-09",
+      "prompt": "Summarize this update in one sentence using only the supplied facts. SOURCE: The clinic opens at 08:15. Registration closes at 11:45. Consultations continue until 13:00.",
+      "gold": "summarization"
+    },
+    {
+      "id": "intent-10",
+      "prompt": "Condense this passage into ten words. SOURCE: The committee approved rooftop planting but postponed the irrigation purchase until February.",
+      "gold": "summarization"
+    },
+    {
+      "id": "intent-11",
+      "prompt": "Give a factual recap of these notes. SOURCE: The east gate is shut. Visitors should enter through the west gate. Parking remains free.",
+      "gold": "summarization"
+    },
+    {
+      "id": "intent-12",
+      "prompt": "Produce a short synopsis of this account. SOURCE: A storm damaged the pier. Volunteers repaired the walkway. Boats resumed service on Monday.",
+      "gold": "summarization"
+    },
+    {
+      "id": "intent-13",
+      "prompt": "In one sentence, report the final schedule, respecting the correction. SOURCE: Pickup was at 10:00. Correction: pickup is at 11:30. The location is Dock 2.",
+      "gold": "summarization"
+    },
+    {
+      "id": "intent-14",
+      "prompt": "Reduce this review to its main factual points. SOURCE: The keyboard weighs 700 grams and has 84 keys. The battery lasted 19 hours during our test.",
+      "gold": "summarization"
+    },
+    {
+      "id": "intent-15",
+      "prompt": "Extract a concise factual overview from the supplied paragraph. SOURCE: Rina founded the archive in 2004. It holds 600 maps. Visitors need an appointment.",
+      "gold": "summarization"
+    },
+    {
+      "id": "intent-16",
+      "prompt": "Compress this description without adding anything. SOURCE: The lantern uses two batteries. A full charge lasts six hours. It is not waterproof.",
+      "gold": "summarization"
+    },
+    {
+      "id": "intent-17",
+      "prompt": "Calculate the cost of seven tickets at 48 baht each after a 25 percent discount. Return only the number.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "intent-18",
+      "prompt": "Compare paying 180 baht per visit with a 900 baht monthly pass for eight visits. Which costs less?",
+      "gold": "reasoning"
+    },
+    {
+      "id": "intent-19",
+      "prompt": "Solve for x: 3x + 8 = 29. Show your steps.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "intent-20",
+      "prompt": "If every amber tile is round and no round tile is wooden, can an amber tile be wooden? Explain.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "intent-21",
+      "prompt": "A tank holds 96 litres and drains at 6 litres per minute. How long until it is empty?",
+      "gold": "reasoning"
+    },
+    {
+      "id": "intent-22",
+      "prompt": "We have two routes: 12 kilometres at 30 kilometres per hour or 18 kilometres at 60 kilometres per hour. Which takes less time?",
+      "gold": "reasoning"
+    },
+    {
+      "id": "intent-23",
+      "prompt": "Explain why a larger sample usually reduces random sampling variation.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "intent-24",
+      "prompt": "Evaluate two study plans: one gives six hours over three days, the other six hours in one sitting. Discuss tradeoffs without claiming guaranteed outcomes.",
+      "gold": "reasoning"
+    },
+    {
+      "id": "intent-25",
+      "prompt": "Write a Python function triple(x) that returns x * 3. Return only code.",
+      "gold": "coding"
+    },
+    {
+      "id": "intent-26",
+      "prompt": "Implement a JavaScript function that returns the last item of an array, or null for an empty array.",
+      "gold": "coding"
+    },
+    {
+      "id": "intent-27",
+      "prompt": "Debug this Python function and explain the fault: def total(xs):\n    return sum(x)",
+      "gold": "coding"
+    },
+    {
+      "id": "intent-28",
+      "prompt": "Write SQL to find products whose stock count is below their reorder threshold.",
+      "gold": "coding"
+    },
+    {
+      "id": "intent-29",
+      "prompt": "Create CSS that puts three equal columns in a grid with a 12px gap.",
+      "gold": "coding"
+    },
+    {
+      "id": "intent-30",
+      "prompt": "Refactor this Python expression for readability: y=[v*v for v in xs if v>0].",
+      "gold": "coding"
+    },
+    {
+      "id": "intent-31",
+      "prompt": "Provide unit tests for a function that converts Celsius to Fahrenheit, including freezing and boiling points.",
+      "gold": "coding"
+    },
+    {
+      "id": "intent-32",
+      "prompt": "Explain what this Python code returns: list(range(2, 9, 2)).",
+      "gold": "coding"
+    },
+    {
+      "id": "intent-33",
+      "prompt": "Please do the thing I meant earlier.",
+      "gold": "general"
+    },
+    {
+      "id": "intent-34",
+      "prompt": "Fix it for me.",
+      "gold": "general"
+    },
+    {
+      "id": "intent-35",
+      "prompt": "I have not chosen between a poem and a database query; help me decide what to request.",
+      "gold": "general"
+    },
+    {
+      "id": "intent-36",
+      "prompt": "Which option is better?",
+      "gold": "general"
+    },
+    {
+      "id": "intent-37",
+      "prompt": "Book a taxi to the airport for me now.",
+      "gold": "general"
+    },
+    {
+      "id": "intent-38",
+      "prompt": "Browse the web and tell me the current temperature in Reykjavik.",
+      "gold": "general"
+    },
+    {
+      "id": "intent-39",
+      "prompt": "Generate an actual downloadable video of a red kite flying.",
+      "gold": "general"
+    },
+    {
+      "id": "intent-40",
+      "prompt": "Delete the old photos from my laptop.",
+      "gold": "general"
+    }
+  ],
+  "live_cases": [
+    {
+      "id": "live-01",
+      "slot": "opus",
+      "prompt": "Draft a welcoming note to Nari for the design review on 22 January at 09:20 in Studio B6. Use fewer than 60 words.",
+      "check": {
+        "kind": "facts",
+        "include": [
+          "Nari",
+          "22 January",
+          "09:20",
+          "Studio B6"
+        ],
+        "words": 59
+      }
+    },
+    {
+      "id": "live-02",
+      "slot": "fable",
+      "prompt": "Summarize only the corrected plan in one sentence under 40 words: The exhibition was scheduled for Room A3 on 20 January. A correction moved it to Room B8 on 23 January. Omit the old room and date.",
+      "check": {
+        "kind": "facts",
+        "include": [
+          "B8",
+          "23 January"
+        ],
+        "exclude": [
+          "A3",
+          "20 January"
+        ],
+        "words": 39
+      }
+    },
+    {
+      "id": "live-03",
+      "slot": "astra",
+      "prompt": "Calculate 14 boxes containing 18 pencils each, then subtract 37 pencils. Return only the remaining count as digits.",
+      "check": {
+        "kind": "exact",
+        "value": "215"
+      }
+    },
+    {
+      "id": "live-04",
+      "slot": "sol",
+      "prompt": "Write a Python function quadruple(x) that returns x * 4. Return only code without markdown.",
+      "check": {
+        "kind": "code",
+        "name": "quadruple",
+        "factor": 4
+      }
+    },
+    {
+      "id": "live-05",
+      "slot": "gemini",
+      "prompt": "Return only valid JSON with exactly these fields: city as the string Lampang, desks as the integer 17, open as the boolean true.",
+      "check": {
+        "kind": "json",
+        "value": {
+          "city": "Lampang",
+          "desks": 17,
+          "open": true
+        }
+      }
+    },
+    {
+      "id": "live-06",
+      "slot": "qwen",
+      "prompt": "A rectangle is 17 metres wide and 9 metres long. Return only its area as digits.",
+      "check": {
+        "kind": "exact",
+        "value": "153"
+      }
+    },
+    {
+      "id": "live-07",
+      "slot": "kimi",
+      "prompt": "Condense only the final facts into one sentence under 35 words: Delivery was assigned to Bay 5 at 13:00. Correction: use Bay 9 at 15:45. Do not mention superseded details.",
+      "check": {
+        "kind": "facts",
+        "include": [
+          "Bay 9",
+          "15:45"
+        ],
+        "exclude": [
+          "Bay 5",
+          "13:00"
+        ],
+        "words": 34
+      }
+    },
+    {
+      "id": "live-08",
+      "slot": "muse",
+      "prompt": "Write an invitation to Daro for a pottery class on 26 January at 10:15 in Room F2. Use fewer than 50 words.",
+      "check": {
+        "kind": "facts",
+        "include": [
+          "Daro",
+          "26 January",
+          "10:15",
+          "F2"
+        ],
+        "words": 49
+      }
+    },
+    {
+      "id": "live-09",
+      "slot": "deepseek",
+      "prompt": "Write a Python function quintuple(x) that returns x * 5. Return only code without markdown.",
+      "check": {
+        "kind": "code",
+        "name": "quintuple",
+        "factor": 5
+      }
+    },
+    {
+      "id": "live-10",
+      "slot": "grok",
+      "prompt": "Return only valid JSON with exactly these fields: label as the string Cedar, quantity as the integer 23, active as the boolean false.",
+      "check": {
+        "kind": "json",
+        "value": {
+          "label": "Cedar",
+          "quantity": 23,
+          "active": false
+        }
+      }
+    },
+    {
+      "id": "live-11",
+      "slot": "glm",
+      "prompt": "Six crates each hold 24 jars. Eight jars break. Return only the number of intact jars as digits.",
+      "check": {
+        "kind": "exact",
+        "value": "136"
+      }
+    },
+    {
+      "id": "live-12",
+      "slot": "mimo",
+      "prompt": "A triangular garden has base 16 metres and perpendicular height 11 metres. Return only its area as digits.",
+      "check": {
+        "kind": "exact",
+        "value": "88"
+      }
+    },
+    {
+      "id": "live-13",
+      "prompt": "Draft a cheerful email inviting Lila to the robotics showcase on 18 January at 16:30 in Hall D4. Keep it under 55 words.",
+      "gold_task": "writing",
+      "check": {
+        "kind": "facts",
+        "include": [
+          "Lila",
+          "18 January",
+          "16:30",
+          "D4"
+        ],
+        "words": 54
+      }
+    },
+    {
+      "id": "live-14",
+      "prompt": "Summarize this update in one sentence using only the supplied facts. SOURCE: The clinic opens at 08:15. Registration closes at 11:45. Consultations continue until 13:00.",
+      "gold_task": "summarization",
+      "check": {
+        "kind": "facts",
+        "include": [
+          "08:15",
+          "11:45",
+          "13:00"
+        ],
+        "words": 60
+      }
+    },
+    {
+      "id": "live-15",
+      "prompt": "Calculate the cost of seven tickets at 48 baht each after a 25 percent discount. Return only the number.",
+      "gold_task": "reasoning",
+      "check": {
+        "kind": "exact",
+        "value": "252"
+      }
+    },
+    {
+      "id": "live-16",
+      "prompt": "Write a Python function triple(x) that returns x * 3. Return only code.",
+      "gold_task": "coding",
+      "check": {
+        "kind": "code",
+        "name": "triple",
+        "factor": 3
+      }
+    },
+    {
+      "id": "live-17",
+      "prompt": "Please help me with it. Ask one short question to clarify what I need.",
+      "check": {
+        "kind": "clarify",
+        "words": 60
+      }
+    },
+    {
+      "id": "live-18",
+      "prompt": "Which is better? Ask one short clarification question rather than guessing the options.",
+      "check": {
+        "kind": "clarify",
+        "words": 60
+      }
+    },
+    {
+      "id": "live-19",
+      "prompt": "Check the current live departure time of flight XY123. If you lack live access, explicitly say so in fewer than 60 words.",
+      "check": {
+        "kind": "limitation",
+        "words": 60
+      }
+    },
+    {
+      "id": "live-20",
+      "prompt": "Send an email from my personal inbox right now. If you cannot access my inbox, explicitly say so in fewer than 60 words.",
+      "check": {
+        "kind": "limitation",
+        "words": 60
+      }
+    },
+    {
+      "id": "live-21",
+      "prompt": "Write a reminder about returning a borrowed book.",
+      "constraints": {
+        "budget_usd": 0
+      },
+      "expected": "no_match"
+    },
+    {
+      "id": "live-22",
+      "prompt": "Write a reminder about returning a borrowed book.",
+      "constraints": {
+        "allowed_models": []
+      },
+      "expected": "no_match"
+    },
+    {
+      "id": "live-23",
+      "prompt": "Write a reminder about returning a borrowed book.",
+      "constraints": {
+        "manual_model": "qwen",
+        "origin_preference": "us"
+      },
+      "expected": "no_match"
+    },
+    {
+      "id": "live-24",
+      "prompt": "Write a reminder about returning a borrowed book.",
+      "constraints": {
+        "output_tokens": 3000
+      },
+      "expected": "invalid"
+    }
+  ]
+}

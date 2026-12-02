@@ -1,7 +1,0 @@
-{
-  "profile_version": "illustrative-profiles-v2",
-  "policy_version": "illustrative-selection-v1",
-  "sha256": "504e4714c7303df9a6ba09278ec82d68cdfc6b3bdb628d25424a58606c68e8d9",
-  "created_date": "2026-11-28",
-  "note": "Separate catalog release for UI integration. Existing v1 fixtures and default API remain intact."
-}

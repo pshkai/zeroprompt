@@ -5,11 +5,10 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 import mimetypes
-from hybrid_router import Classifier, analyze, VERSION
+from hybrid_router import Classifier
 from scope_guard import SCOPE_VERSION
-from selector import route_request, VERSION as SELECTOR_VERSION
-from profile_registry import parse_json
-from connected_runtime import execute, catalog
+from request_validation import parse_json
+from connected_runtime import execute, catalog, VERSION
 
 STATIC_ROOT = Path(__file__).resolve().parents[1] / "dist"
 
@@ -40,7 +39,7 @@ def make_handler():
             if path == "/health":
                 return self.respond(200, dict(status="ok", version=VERSION,
                                              scope_version=SCOPE_VERSION,
-                                             selector_version=SELECTOR_VERSION,
+                                             selector_version=VERSION,
                                              live_provider_calls=True, mode="connected_api", local_only=False, frontend_connected=True))
             try:
                 target = (STATIC_ROOT / (unquote(path).lstrip("/") or "index.html")).resolve()
@@ -60,7 +59,7 @@ def make_handler():
             self.wfile.write(content)
 
         def do_POST(self):
-            if self.path not in ["/classify", "/constraints", "/route", "/ui/route"]:
+            if self.path not in ["/classify", "/route", "/ui/route"]:
                 return self.respond(404, dict(error="Endpoint not found."))
             if self.headers.get("Origin") not in [None, "http://" + self.headers.get("Host", "")]:
                 return self.respond(403, dict(error="Cross-origin requests are not enabled."))
@@ -78,9 +77,9 @@ def make_handler():
                 if not isinstance(request, dict):
                     raise ValueError("Request must be an object.")
                 if self.path in ("/route", "/ui/route"):
-                    result = execute(request, classifier) if self.path == "/ui/route" else route_request(request, classifier)
+                    result = execute(request, classifier)
                 else:
-                    result = classifier.predict(request.get("prompt")) if self.path == "/classify" else analyze(request, classifier)
+                    result = classifier.predict(request.get("prompt"))
                 self.respond(503 if result.get("status") in ("configuration_error", "generation_error", "busy", "budget_blocked") else 200, result)
             except (ValueError, KeyError, TypeError, TimeoutError) as error:
                 self.respond(400, dict(error=str(error)))
@@ -90,10 +89,10 @@ def make_handler():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--port", type=int, default=8766)
+    parser.add_argument("--port", type=int, default=8771)
     args = parser.parse_args()
     server = ThreadingHTTPServer(("127.0.0.1", args.port), make_handler())
-    print(f"ZeroPrompt: http://127.0.0.1:{args.port} (connected API answers; $2 testing cap)")
+    print(f"ZeroPrompt: http://127.0.0.1:{args.port} (connected API answers; OpenAI $2 / OpenRouter $1 caps)")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

@@ -1,10 +1,10 @@
-# Preserve byte hashes for the frozen evidence and reproducible source snapshots.
+# Preserve exact bytes for model artifacts and evaluated source/data.
 app/** -text
-verification/** -text
+evaluation/** -text
 submission/** -text
-
 *.pdf binary
 *.docx binary
 *.zip binary
 *.png binary
 *.jpg binary
+evaluate_exam.py -text

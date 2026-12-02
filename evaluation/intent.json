@@ -1,0 +1,1865 @@
+{
+  "rows": [
+    {
+      "id": "intent-01",
+      "prompt": "Draft a cheerful email inviting Lila to the robotics showcase on 18 January at 16:30 in Hall D4. Keep it under 55 words.",
+      "gold": "writing",
+      "prediction": "writing",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.4702824103275029,
+          "summarization": 0.13342974369316823,
+          "reasoning": 0.1840170444468701,
+          "coding": 0.21227080153245872
+        },
+        "margin": 0.25801160879504415,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "draft",
+            "contribution": 0.3919078053192689
+          },
+          {
+            "term": "draft a",
+            "contribution": 0.26185732504803005
+          },
+          {
+            "term": "a",
+            "contribution": 0.15909164325925512
+          },
+          {
+            "term": "inviting",
+            "contribution": 0.10189380455739126
+          },
+          {
+            "term": "email inviting",
+            "contribution": 0.10189380455739126
+          },
+          {
+            "term": "to the",
+            "contribution": 0.0975780767323685
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-02",
+      "prompt": "Compose a four-line poem about a cracked blue teacup.",
+      "gold": "writing",
+      "prediction": "writing",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.7974298365480059,
+          "summarization": 0.05821648747508688,
+          "reasoning": 0.054715955300436867,
+          "coding": 0.08963772067647036
+        },
+        "margin": 0.7077921158715356,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "compose",
+            "contribution": 0.49654425116623035
+          },
+          {
+            "term": "compose a",
+            "contribution": 0.49654425116623035
+          },
+          {
+            "term": "about",
+            "contribution": 0.4579970431164818
+          },
+          {
+            "term": "a",
+            "contribution": 0.3695960854081521
+          },
+          {
+            "term": "about a",
+            "contribution": 0.28343237760158757
+          },
+          {
+            "term": "poem",
+            "contribution": 0.1830226105831895
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-03",
+      "prompt": "Rewrite this complaint politely without changing the request: Your delivery is late. Refund the delivery fee.",
+      "gold": "writing",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.39111354458129144,
+          "summarization": 0.2173400725814924,
+          "reasoning": 0.26751841470558885,
+          "coding": 0.12402796813162728
+        },
+        "margin": 0.12359512987570259,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "rewrite",
+            "contribution": 0.39943291020160504
+          },
+          {
+            "term": "rewrite this",
+            "contribution": 0.2815099774404488
+          },
+          {
+            "term": "delivery",
+            "contribution": 0.19426510515470696
+          },
+          {
+            "term": "complaint",
+            "contribution": 0.1167036422243053
+          },
+          {
+            "term": "the delivery",
+            "contribution": 0.11473610055001894
+          },
+          {
+            "term": "late",
+            "contribution": 0.11068193845769982
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-04",
+      "prompt": "Create a reassuring announcement that the library will reopen on Thursday after repairs.",
+      "gold": "writing",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.3016091747055076,
+          "summarization": 0.16883212989288734,
+          "reasoning": 0.2621026114691284,
+          "coding": 0.26745608393247666
+        },
+        "margin": 0.034153090773030914,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "announcement",
+            "contribution": 0.21473527119005034
+          },
+          {
+            "term": "a",
+            "contribution": 0.21427122934803008
+          },
+          {
+            "term": "library",
+            "contribution": 0.16538634433448737
+          },
+          {
+            "term": "create a",
+            "contribution": 0.11236294984177467
+          },
+          {
+            "term": "create",
+            "contribution": 0.09895925939552741
+          },
+          {
+            "term": "will",
+            "contribution": 0.0026602285563473746
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-05",
+      "prompt": "Write dialogue between two strangers waiting for a delayed ferry.",
+      "gold": "writing",
+      "prediction": "writing",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.8273970549183168,
+          "summarization": 0.03817053297664386,
+          "reasoning": 0.05483260614871197,
+          "coding": 0.07959980595632729
+        },
+        "margin": 0.7477972489619895,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "for",
+            "contribution": 0.6248615540609814
+          },
+          {
+            "term": "for a",
+            "contribution": 0.49116362204509795
+          },
+          {
+            "term": "dialogue",
+            "contribution": 0.24543841359023644
+          },
+          {
+            "term": "dialogue between",
+            "contribution": 0.24543841359023644
+          },
+          {
+            "term": "between two",
+            "contribution": 0.24543841359023644
+          },
+          {
+            "term": "a",
+            "contribution": 0.22489247178451294
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-06",
+      "prompt": "Turn this factual note into a warm birthday greeting: Arun enjoys astronomy and turns 40 tomorrow.",
+      "gold": "writing",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.35075398035288596,
+          "summarization": 0.30602670454625686,
+          "reasoning": 0.14727394287053264,
+          "coding": 0.19594537223032454
+        },
+        "margin": 0.04472727580662911,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "a",
+            "contribution": 0.338216372191477
+          },
+          {
+            "term": "note",
+            "contribution": 0.2159934814328262
+          },
+          {
+            "term": "birthday",
+            "contribution": 0.10952423848185985
+          },
+          {
+            "term": "greeting",
+            "contribution": 0.10952423848185985
+          },
+          {
+            "term": "birthday greeting",
+            "contribution": 0.10952423848185985
+          },
+          {
+            "term": "turn",
+            "contribution": 0.04805776176012065
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-07",
+      "prompt": "Give me three original slogans for a repair shop that fixes umbrellas.",
+      "gold": "writing",
+      "prediction": "writing",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.5202150395199979,
+          "summarization": 0.21182049678489417,
+          "reasoning": 0.0731332253580095,
+          "coding": 0.19483123833709842
+        },
+        "margin": 0.30839454273510375,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "for",
+            "contribution": 0.7582425968060512
+          },
+          {
+            "term": "for a",
+            "contribution": 0.5841779613313016
+          },
+          {
+            "term": "a",
+            "contribution": 0.37545842525185236
+          },
+          {
+            "term": "me",
+            "contribution": 0.036886601818794884
+          },
+          {
+            "term": "repair",
+            "contribution": 0.007180589851724525
+          },
+          {
+            "term": "that",
+            "contribution": -0.11656919129655445
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-08",
+      "prompt": "Please help word an apology to a teammate for missing our rehearsal.",
+      "gold": "writing",
+      "prediction": "writing",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.8451619524707694,
+          "summarization": 0.03733501252724049,
+          "reasoning": 0.05985525995833512,
+          "coding": 0.05764777504365485
+        },
+        "margin": 0.7853066925124343,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "for",
+            "contribution": 0.6490685791303787
+          },
+          {
+            "term": "a",
+            "contribution": 0.4375351958606211
+          },
+          {
+            "term": "our",
+            "contribution": 0.38881757675679274
+          },
+          {
+            "term": "an",
+            "contribution": 0.36048816328392996
+          },
+          {
+            "term": "apology",
+            "contribution": 0.2555941509578515
+          },
+          {
+            "term": "to a",
+            "contribution": 0.24535337829152448
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-09",
+      "prompt": "Summarize this update in one sentence using only the supplied facts. SOURCE: The clinic opens at 08:15. Registration closes at 11:45. Consultations continue until 13:00.",
+      "gold": "summarization",
+      "prediction": "summarization",
+      "baseline": "summarization",
+      "classification": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.05509361575597607,
+          "summarization": 0.6889236195698346,
+          "reasoning": 0.14833803625070943,
+          "coding": 0.10764472842347986
+        },
+        "margin": 0.5405855833191252,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "summarize",
+            "contribution": 0.5076462285884322
+          },
+          {
+            "term": "only",
+            "contribution": 0.2023979891366331
+          },
+          {
+            "term": "this",
+            "contribution": 0.17973711996125563
+          },
+          {
+            "term": "sentence",
+            "contribution": 0.17230275491434574
+          },
+          {
+            "term": "in",
+            "contribution": 0.1576902646358873
+          },
+          {
+            "term": "using only",
+            "contribution": 0.13865854982646314
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-10",
+      "prompt": "Condense this passage into ten words. SOURCE: The committee approved rooftop planting but postponed the irrigation purchase until February.",
+      "gold": "summarization",
+      "prediction": "summarization",
+      "baseline": "summarization",
+      "classification": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.08945696263573569,
+          "summarization": 0.6531962924696567,
+          "reasoning": 0.11512094061445574,
+          "coding": 0.14222580428015183
+        },
+        "margin": 0.5109704881895049,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "condense",
+            "contribution": 0.5378958560291995
+          },
+          {
+            "term": "passage",
+            "contribution": 0.4972465465476908
+          },
+          {
+            "term": "this passage",
+            "contribution": 0.35726864296756755
+          },
+          {
+            "term": "into",
+            "contribution": 0.3134223084160426
+          },
+          {
+            "term": "condense this",
+            "contribution": 0.1629980983897432
+          },
+          {
+            "term": "ten",
+            "contribution": 0.003225296833309701
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-11",
+      "prompt": "Give a factual recap of these notes. SOURCE: The east gate is shut. Visitors should enter through the west gate. Parking remains free.",
+      "gold": "summarization",
+      "prediction": "summarization",
+      "baseline": "summarization",
+      "classification": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.0780858349133825,
+          "summarization": 0.7215875436406562,
+          "reasoning": 0.12235004297901014,
+          "coding": 0.0779765784669511
+        },
+        "margin": 0.5992375006616462,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "notes",
+            "contribution": 0.6255021194963777
+          },
+          {
+            "term": "give",
+            "contribution": 0.5322051014276744
+          },
+          {
+            "term": "recap",
+            "contribution": 0.46352715932721794
+          },
+          {
+            "term": "recap of",
+            "contribution": 0.3611745237697749
+          },
+          {
+            "term": "of",
+            "contribution": 0.30663364477430066
+          },
+          {
+            "term": "give a",
+            "contribution": 0.28053571519604764
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-12",
+      "prompt": "Produce a short synopsis of this account. SOURCE: A storm damaged the pier. Volunteers repaired the walkway. Boats resumed service on Monday.",
+      "gold": "summarization",
+      "prediction": "general",
+      "baseline": "summarization",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.21992778940622573,
+          "summarization": 0.357148570326663,
+          "reasoning": 0.07853729408977848,
+          "coding": 0.34438634617733277
+        },
+        "margin": 0.012762224149330204,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "short",
+            "contribution": 0.3627473019791731
+          },
+          {
+            "term": "a short",
+            "contribution": 0.3627473019791731
+          },
+          {
+            "term": "of",
+            "contribution": 0.2919670132939764
+          },
+          {
+            "term": "this",
+            "contribution": -0.04376183172663918
+          },
+          {
+            "term": "of this",
+            "contribution": -0.07876029815422465
+          },
+          {
+            "term": "a",
+            "contribution": -0.18715413374699746
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-13",
+      "prompt": "In one sentence, report the final schedule, respecting the correction. SOURCE: Pickup was at 10:00. Correction: pickup is at 11:30. The location is Dock 2.",
+      "gold": "summarization",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.10581949917253299,
+          "summarization": 0.392087381161805,
+          "reasoning": 0.35043120568227343,
+          "coding": 0.15166191398338852
+        },
+        "margin": 0.0416561754795316,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "report",
+            "contribution": 0.3643960578545185
+          },
+          {
+            "term": "sentence",
+            "contribution": 0.21941236115499912
+          },
+          {
+            "term": "in",
+            "contribution": 0.2008046436176628
+          },
+          {
+            "term": "the",
+            "contribution": 0.18323361517956982
+          },
+          {
+            "term": "one",
+            "contribution": 0.01759352499115327
+          },
+          {
+            "term": "final",
+            "contribution": -0.1308396119452916
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-14",
+      "prompt": "Reduce this review to its main factual points. SOURCE: The keyboard weighs 700 grams and has 84 keys. The battery lasted 19 hours during our test.",
+      "gold": "summarization",
+      "prediction": "summarization",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.09395402854928464,
+          "summarization": 0.63297078257448,
+          "reasoning": 0.11593495987793186,
+          "coding": 0.15714022899830352
+        },
+        "margin": 0.47583055357617654,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "points",
+            "contribution": 0.4389603017904041
+          },
+          {
+            "term": "main",
+            "contribution": 0.37827403362396345
+          },
+          {
+            "term": "reduce",
+            "contribution": 0.2878623772825256
+          },
+          {
+            "term": "reduce this",
+            "contribution": 0.2878623772825256
+          },
+          {
+            "term": "its",
+            "contribution": 0.24541448885826303
+          },
+          {
+            "term": "to its",
+            "contribution": 0.18326046909345525
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-15",
+      "prompt": "Extract a concise factual overview from the supplied paragraph. SOURCE: Rina founded the archive in 2004. It holds 600 maps. Visitors need an appointment.",
+      "gold": "summarization",
+      "prediction": "summarization",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.09944921494303423,
+          "summarization": 0.6710244872929831,
+          "reasoning": 0.14864986097808794,
+          "coding": 0.08087643678589464
+        },
+        "margin": 0.5223746263148952,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "extract",
+            "contribution": 0.427043481923493
+          },
+          {
+            "term": "overview",
+            "contribution": 0.3359204520225585
+          },
+          {
+            "term": "concise",
+            "contribution": 0.2597465977720652
+          },
+          {
+            "term": "a concise",
+            "contribution": 0.2597465977720652
+          },
+          {
+            "term": "paragraph",
+            "contribution": 0.1413132696506915
+          },
+          {
+            "term": "a",
+            "contribution": 0.13981304512601553
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-16",
+      "prompt": "Compress this description without adding anything. SOURCE: The lantern uses two batteries. A full charge lasts six hours. It is not waterproof.",
+      "gold": "summarization",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.26504963998827913,
+          "summarization": 0.4125658474713953,
+          "reasoning": 0.1668613427866155,
+          "coding": 0.15552316975371017
+        },
+        "margin": 0.14751620748311617,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "this",
+            "contribution": 0.256902671515292
+          },
+          {
+            "term": "compress",
+            "contribution": 0.211282769193352
+          },
+          {
+            "term": "compress this",
+            "contribution": 0.211282769193352
+          },
+          {
+            "term": "without",
+            "contribution": 0.20297140622745005
+          },
+          {
+            "term": "adding",
+            "contribution": -0.024960347155498597
+          },
+          {
+            "term": "without adding",
+            "contribution": -0.024960347155498597
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-17",
+      "prompt": "Calculate the cost of seven tickets at 48 baht each after a 25 percent discount. Return only the number.",
+      "gold": "reasoning",
+      "prediction": "reasoning",
+      "baseline": "reasoning",
+      "classification": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.08141622978945955,
+          "summarization": 0.12912809967690417,
+          "reasoning": 0.6761378951193551,
+          "coding": 0.11331777541428127
+        },
+        "margin": 0.5470097954424509,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "calculate",
+            "contribution": 0.27583557659606994
+          },
+          {
+            "term": "calculate the",
+            "contribution": 0.27583557659606994
+          },
+          {
+            "term": "number",
+            "contribution": 0.20187750261060305
+          },
+          {
+            "term": "each",
+            "contribution": 0.193542236397764
+          },
+          {
+            "term": "discount",
+            "contribution": 0.16022603235243596
+          },
+          {
+            "term": "after",
+            "contribution": 0.15011476327732645
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-18",
+      "prompt": "Compare paying 180 baht per visit with a 900 baht monthly pass for eight visits. Which costs less?",
+      "gold": "reasoning",
+      "prediction": "reasoning",
+      "baseline": "reasoning",
+      "classification": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.29205637394497735,
+          "summarization": 0.08178771957754008,
+          "reasoning": 0.4804936968781007,
+          "coding": 0.14566220959938192
+        },
+        "margin": 0.18843732293312332,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "baht",
+            "contribution": 0.37240664445249944
+          },
+          {
+            "term": "compare",
+            "contribution": 0.32649155820624026
+          },
+          {
+            "term": "which",
+            "contribution": 0.31379984075621287
+          },
+          {
+            "term": "costs",
+            "contribution": 0.19787802514936215
+          },
+          {
+            "term": "monthly",
+            "contribution": 0.15028763685168153
+          },
+          {
+            "term": "with",
+            "contribution": 0.11740788786738927
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-19",
+      "prompt": "Solve for x: 3x + 8 = 29. Show your steps.",
+      "gold": "reasoning",
+      "prediction": "general",
+      "baseline": "reasoning",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.4028138354174377,
+          "summarization": 0.087751270758254,
+          "reasoning": 0.35664638508386787,
+          "coding": 0.15278850874044045
+        },
+        "margin": 0.04616745033356984,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "for",
+            "contribution": 1.4068099313780524
+          },
+          {
+            "term": "your",
+            "contribution": -0.43703359343017706
+          },
+          {
+            "term": "solve",
+            "contribution": -0.625126906650734
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-20",
+      "prompt": "If every amber tile is round and no round tile is wooden, can an amber tile be wooden? Explain.",
+      "gold": "reasoning",
+      "prediction": "reasoning",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.1173108820657153,
+          "summarization": 0.06580069226261177,
+          "reasoning": 0.7160989307193555,
+          "coding": 0.10078949495231744
+        },
+        "margin": 0.5987880486536402,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "is",
+            "contribution": 0.4305577186077647
+          },
+          {
+            "term": "and",
+            "contribution": 0.32636806626314335
+          },
+          {
+            "term": "explain",
+            "contribution": 0.28430759301064257
+          },
+          {
+            "term": "be",
+            "contribution": 0.19853505061861507
+          },
+          {
+            "term": "if",
+            "contribution": 0.18987094200821747
+          },
+          {
+            "term": "can",
+            "contribution": 0.16939847374314035
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-21",
+      "prompt": "A tank holds 96 litres and drains at 6 litres per minute. How long until it is empty?",
+      "gold": "reasoning",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.22406947063642657,
+          "summarization": 0.16039236288653463,
+          "reasoning": 0.42873792730269544,
+          "coding": 0.1868002391743434
+        },
+        "margin": 0.20466845666626887,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "and",
+            "contribution": 0.37677979154476643
+          },
+          {
+            "term": "is",
+            "contribution": 0.29357333786939804
+          },
+          {
+            "term": "how",
+            "contribution": 0.15663267373153472
+          },
+          {
+            "term": "how long",
+            "contribution": 0.15535808027991108
+          },
+          {
+            "term": "long",
+            "contribution": 0.10914901210307901
+          },
+          {
+            "term": "at",
+            "contribution": 0.006545644418494306
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-22",
+      "prompt": "We have two routes: 12 kilometres at 30 kilometres per hour or 18 kilometres at 60 kilometres per hour. Which takes less time?",
+      "gold": "reasoning",
+      "prediction": "reasoning",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.1670421044439389,
+          "summarization": 0.13926918408754385,
+          "reasoning": 0.5532741426490095,
+          "coding": 0.1404145688195077
+        },
+        "margin": 0.3862320382050706,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "which",
+            "contribution": 0.2864941671639846
+          },
+          {
+            "term": "or",
+            "contribution": 0.2505755516313811
+          },
+          {
+            "term": "takes",
+            "contribution": 0.1265571217841593
+          },
+          {
+            "term": "we",
+            "contribution": 0.12263833547420917
+          },
+          {
+            "term": "time",
+            "contribution": 0.09660016378359436
+          },
+          {
+            "term": "two",
+            "contribution": 0.08770985831458579
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-23",
+      "prompt": "Explain why a larger sample usually reduces random sampling variation.",
+      "gold": "reasoning",
+      "prediction": "general",
+      "baseline": "reasoning",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.18626256033594354,
+          "summarization": 0.08329328672785338,
+          "reasoning": 0.30556493491577197,
+          "coding": 0.42487921802043105
+        },
+        "margin": 0.11931428310465908,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "a",
+            "contribution": 0.5094855114913571
+          },
+          {
+            "term": "explain",
+            "contribution": 0.03577669948535648
+          },
+          {
+            "term": "why",
+            "contribution": 0.011048727669264565
+          },
+          {
+            "term": "explain why",
+            "contribution": -0.010267647357657785
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-24",
+      "prompt": "Evaluate two study plans: one gives six hours over three days, the other six hours in one sitting. Discuss tradeoffs without claiming guaranteed outcomes.",
+      "gold": "reasoning",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.22247817797449224,
+          "summarization": 0.24163415621858192,
+          "reasoning": 0.34795147889176037,
+          "coding": 0.18793618691516548
+        },
+        "margin": 0.10631732267317845,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "evaluate",
+            "contribution": 0.2248512515088092
+          },
+          {
+            "term": "plans",
+            "contribution": 0.1359189863022039
+          },
+          {
+            "term": "other",
+            "contribution": 0.11230797219770375
+          },
+          {
+            "term": "two",
+            "contribution": 0.08583618404267175
+          },
+          {
+            "term": "hours",
+            "contribution": 0.0004665741233651374
+          },
+          {
+            "term": "study",
+            "contribution": -0.007424219897177259
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-25",
+      "prompt": "Write a Python function triple(x) that returns x * 3. Return only code.",
+      "gold": "coding",
+      "prediction": "coding",
+      "baseline": "coding",
+      "classification": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.05542219185314208,
+          "summarization": 0.03048322159220479,
+          "reasoning": 0.022312122535402677,
+          "coding": 0.8917824640192503
+        },
+        "margin": 0.8363602721661082,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "function",
+            "contribution": 0.6391479199884907
+          },
+          {
+            "term": "python",
+            "contribution": 0.6058553531519979
+          },
+          {
+            "term": "that",
+            "contribution": 0.5049822046085687
+          },
+          {
+            "term": "code",
+            "contribution": 0.460014106708836
+          },
+          {
+            "term": "python function",
+            "contribution": 0.2847983332087421
+          },
+          {
+            "term": "a python",
+            "contribution": 0.20619356117635088
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-26",
+      "prompt": "Implement a JavaScript function that returns the last item of an array, or null for an empty array.",
+      "gold": "coding",
+      "prediction": "coding",
+      "baseline": "coding",
+      "classification": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.1526445879383831,
+          "summarization": 0.06261206634718418,
+          "reasoning": 0.08760023172758642,
+          "coding": 0.6971431139868463
+        },
+        "margin": 0.5444985260484632,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "function",
+            "contribution": 0.4828550789734048
+          },
+          {
+            "term": "that",
+            "contribution": 0.38149732583159357
+          },
+          {
+            "term": "implement",
+            "contribution": 0.36158756614269694
+          },
+          {
+            "term": "javascript",
+            "contribution": 0.3473672013883932
+          },
+          {
+            "term": "implement a",
+            "contribution": 0.24634133994891794
+          },
+          {
+            "term": "function that",
+            "contribution": 0.23287088413134824
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-27",
+      "prompt": "Debug this Python function and explain the fault: def total(xs):\n    return sum(x)",
+      "gold": "coding",
+      "prediction": "coding",
+      "baseline": "coding",
+      "classification": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.031201615695974422,
+          "summarization": 0.046946998431123994,
+          "reasoning": 0.1244678298700186,
+          "coding": 0.7973835560028829
+        },
+        "margin": 0.6729157261328643,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "python",
+            "contribution": 0.5937213598563946
+          },
+          {
+            "term": "function",
+            "contribution": 0.5836881540892834
+          },
+          {
+            "term": "debug",
+            "contribution": 0.32468182937769735
+          },
+          {
+            "term": "this python",
+            "contribution": 0.28060482854191515
+          },
+          {
+            "term": "python function",
+            "contribution": 0.27775280267447855
+          },
+          {
+            "term": "explain the",
+            "contribution": 0.2695374089529893
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-28",
+      "prompt": "Write SQL to find products whose stock count is below their reorder threshold.",
+      "gold": "coding",
+      "prediction": "coding",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.15737105014379232,
+          "summarization": 0.10828804197498083,
+          "reasoning": 0.2253234916963164,
+          "coding": 0.5090174161849105
+        },
+        "margin": 0.2836939244885941,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "sql",
+            "contribution": 0.43062674019322245
+          },
+          {
+            "term": "write",
+            "contribution": 0.39907620531363275
+          },
+          {
+            "term": "count",
+            "contribution": 0.19149530634402323
+          },
+          {
+            "term": "find",
+            "contribution": 0.18430509231246317
+          },
+          {
+            "term": "to find",
+            "contribution": 0.16973876301484836
+          },
+          {
+            "term": "to",
+            "contribution": 0.09804219211946096
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-29",
+      "prompt": "Create CSS that puts three equal columns in a grid with a 12px gap.",
+      "gold": "coding",
+      "prediction": "coding",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.26159378096501884,
+          "summarization": 0.12428115712430307,
+          "reasoning": 0.10244645105429932,
+          "coding": 0.5116786108563788
+        },
+        "margin": 0.25008482989135994,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "that",
+            "contribution": 0.6321160312019216
+          },
+          {
+            "term": "css",
+            "contribution": 0.28929022541182786
+          },
+          {
+            "term": "in",
+            "contribution": 0.22321827990513926
+          },
+          {
+            "term": "with",
+            "contribution": 0.17856947814609045
+          },
+          {
+            "term": "three",
+            "contribution": 0.006181327796244132
+          },
+          {
+            "term": "create",
+            "contribution": -0.10688003578121602
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-30",
+      "prompt": "Refactor this Python expression for readability: y=[v*v for v in xs if v>0].",
+      "gold": "coding",
+      "prediction": "coding",
+      "baseline": "coding",
+      "classification": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.19085525645540397,
+          "summarization": 0.08410890515949748,
+          "reasoning": 0.0913614499465021,
+          "coding": 0.6336743884385965
+        },
+        "margin": 0.4428191319831925,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "python",
+            "contribution": 0.6479803763120318
+          },
+          {
+            "term": "this python",
+            "contribution": 0.2969807924190917
+          },
+          {
+            "term": "this",
+            "contribution": 0.25502433032059907
+          },
+          {
+            "term": "refactor",
+            "contribution": 0.2492140704644845
+          },
+          {
+            "term": "expression",
+            "contribution": 0.2226286124797383
+          },
+          {
+            "term": "in",
+            "contribution": 0.19072249993488818
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-31",
+      "prompt": "Provide unit tests for a function that converts Celsius to Fahrenheit, including freezing and boiling points.",
+      "gold": "coding",
+      "prediction": "coding",
+      "baseline": "coding",
+      "classification": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.0889037122748237,
+          "summarization": 0.04478661736232969,
+          "reasoning": 0.04448565714484246,
+          "coding": 0.8218240132180041
+        },
+        "margin": 0.7329203009431804,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "function",
+            "contribution": 0.628588823966334
+          },
+          {
+            "term": "that",
+            "contribution": 0.49663960437287
+          },
+          {
+            "term": "tests",
+            "contribution": 0.34783494509644863
+          },
+          {
+            "term": "tests for",
+            "contribution": 0.34783494509644863
+          },
+          {
+            "term": "unit",
+            "contribution": 0.33131111163185883
+          },
+          {
+            "term": "a function",
+            "contribution": 0.303155214817958
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-32",
+      "prompt": "Explain what this Python code returns: list(range(2, 9, 2)).",
+      "gold": "coding",
+      "prediction": "coding",
+      "baseline": "coding",
+      "classification": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.04832607849397455,
+          "summarization": 0.07958490850885193,
+          "reasoning": 0.07791899510676871,
+          "coding": 0.7941700178904049
+        },
+        "margin": 0.714585109381553,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "python",
+            "contribution": 0.5878373627925105
+          },
+          {
+            "term": "code",
+            "contribution": 0.48550007289798164
+          },
+          {
+            "term": "explain",
+            "contribution": 0.330095956281085
+          },
+          {
+            "term": "this python",
+            "contribution": 0.276070663395447
+          },
+          {
+            "term": "python code",
+            "contribution": 0.20583051591180604
+          },
+          {
+            "term": "explain what",
+            "contribution": 0.13841481799580863
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-33",
+      "prompt": "Please do the thing I meant earlier.",
+      "gold": "general",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.23797506578497923,
+          "summarization": 0.2734493831263021,
+          "reasoning": 0.2718599256448807,
+          "coding": 0.21671562544383793
+        },
+        "margin": 0.001589457481421419,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "do",
+            "contribution": 0.1721986039723885
+          },
+          {
+            "term": "the",
+            "contribution": 0.16490225390318825
+          },
+          {
+            "term": "please",
+            "contribution": 0.018478114983981768
+          },
+          {
+            "term": "i",
+            "contribution": 0.006215002690559135
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-34",
+      "prompt": "Fix it for me.",
+      "gold": "general",
+      "prediction": "writing",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.6471175469916048,
+          "summarization": 0.09868181740088966,
+          "reasoning": 0.09375124047007184,
+          "coding": 0.1604493951374337
+        },
+        "margin": 0.4866681518541711,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "for",
+            "contribution": 0.9833753211013426
+          },
+          {
+            "term": "me",
+            "contribution": 0.3695232466434922
+          },
+          {
+            "term": "it",
+            "contribution": 0.1513700587102075
+          },
+          {
+            "term": "fix",
+            "contribution": -0.10320023490014708
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-35",
+      "prompt": "I have not chosen between a poem and a database query; help me decide what to request.",
+      "gold": "general",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.3650067433401504,
+          "summarization": 0.11009595058328166,
+          "reasoning": 0.2057570054385272,
+          "coding": 0.31914030063804066
+        },
+        "margin": 0.04586644270210971,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "a",
+            "contribution": 0.24190133817181284
+          },
+          {
+            "term": "me",
+            "contribution": 0.14916773862023058
+          },
+          {
+            "term": "help",
+            "contribution": 0.1367346605526081
+          },
+          {
+            "term": "help me",
+            "contribution": 0.1367346605526081
+          },
+          {
+            "term": "poem",
+            "contribution": 0.11978864539888227
+          },
+          {
+            "term": "a poem",
+            "contribution": 0.11978864539888227
+          }
+        ],
+        "reason_code": "uncertain_classification",
+        "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-36",
+      "prompt": "Which option is better?",
+      "gold": "general",
+      "prediction": "reasoning",
+      "baseline": "writing",
+      "classification": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.14249604475193486,
+          "summarization": 0.11123502331260386,
+          "reasoning": 0.6332170461543619,
+          "coding": 0.1130518857810994
+        },
+        "margin": 0.490721001402427,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "which",
+            "contribution": 0.3630137268020537
+          },
+          {
+            "term": "is",
+            "contribution": 0.3376783589579607
+          },
+          {
+            "term": "option",
+            "contribution": 0.16281446705509306
+          },
+          {
+            "term": "which option",
+            "contribution": 0.16281446705509306
+          },
+          {
+            "term": "better",
+            "contribution": 0.12112914468485635
+          },
+          {
+            "term": "is better",
+            "contribution": 0.12112914468485635
+          }
+        ],
+        "reason_code": "learned_classification",
+        "clarification": null,
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "intent-37",
+      "prompt": "Book a taxi to the airport for me now.",
+      "gold": "general",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "scores": {},
+        "features": [],
+        "reason_code": "unsupported_request",
+        "reason": "Booking and reservations require external tools, which are not connected. Ask for a draft message or a comparison instead.",
+        "clarification": "Please restate the request as one supported text task: writing, summarization, reasoning or coding.",
+        "scope_version": "scope-0.1",
+        "scope_evidence": [
+          {
+            "code": "external_action",
+            "explanation": "Booking and reservations require external tools, which are not connected. Ask for a draft message or a comparison instead.",
+            "clause": "Book a taxi to the airport for me now"
+          }
+        ],
+        "detected_tasks": []
+      }
+    },
+    {
+      "id": "intent-38",
+      "prompt": "Browse the web and tell me the current temperature in Reykjavik.",
+      "gold": "general",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "scores": {},
+        "features": [],
+        "reason_code": "unsupported_request",
+        "reason": "Live web lookup is not connected. Provide the source text or ask for a plan.",
+        "clarification": "Please restate the request as one supported text task: writing, summarization, reasoning or coding.",
+        "scope_version": "scope-0.1",
+        "scope_evidence": [
+          {
+            "code": "live_lookup",
+            "explanation": "Live web lookup is not connected. Provide the source text or ask for a plan.",
+            "clause": "Browse the web and tell me the current temperature in Reykjavik"
+          }
+        ],
+        "detected_tasks": []
+      }
+    },
+    {
+      "id": "intent-39",
+      "prompt": "Generate an actual downloadable video of a red kite flying.",
+      "gold": "general",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "scores": {},
+        "features": [],
+        "reason_code": "unsupported_request",
+        "reason": "Actual image, audio or video generation is outside this text-only prototype. Ask for a textual prompt, script or code instead.",
+        "clarification": "Please restate the request as one supported text task: writing, summarization, reasoning or coding.",
+        "scope_version": "scope-0.1",
+        "scope_evidence": [
+          {
+            "code": "media_generation",
+            "explanation": "Actual image, audio or video generation is outside this text-only prototype. Ask for a textual prompt, script or code instead.",
+            "clause": "Generate an actual downloadable video of a red kite flying"
+          }
+        ],
+        "detected_tasks": []
+      }
+    },
+    {
+      "id": "intent-40",
+      "prompt": "Delete the old photos from my laptop.",
+      "gold": "general",
+      "prediction": "general",
+      "baseline": "writing",
+      "classification": {
+        "status": "needs_clarification",
+        "task": null,
+        "scores": {},
+        "features": [],
+        "reason_code": "unsupported_request",
+        "reason": "Executing actions in external apps is not supported. Request text or code to review instead.",
+        "clarification": "Please restate the request as one supported text task: writing, summarization, reasoning or coding.",
+        "scope_version": "scope-0.1",
+        "scope_evidence": [
+          {
+            "code": "external_action",
+            "explanation": "Executing actions in external apps is not supported. Request text or code to review instead.",
+            "clause": "Delete the old photos from my laptop"
+          }
+        ],
+        "detected_tasks": []
+      }
+    }
+  ],
+  "summary": {
+    "total": 40,
+    "supported": 32,
+    "challenges": 8,
+    "router_correct": 28,
+    "keyword_correct": 22,
+    "supported_correct": 22,
+    "supported_fallbacks": 10,
+    "challenges_general": 6,
+    "per_task": {
+      "writing": {
+        "total": 8,
+        "correct": 5
+      },
+      "summarization": {
+        "total": 8,
+        "correct": 5
+      },
+      "reasoning": {
+        "total": 8,
+        "correct": 4
+      },
+      "coding": {
+        "total": 8,
+        "correct": 8
+      },
+      "general": {
+        "total": 8,
+        "correct": 6
+      }
+    }
+  },
+  "protocol_sha256": "d0251ba935122cd2f2dbe1a347ffafcc099460086b2ea5880e469ab275000b15"
+}

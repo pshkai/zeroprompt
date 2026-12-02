@@ -1,164 +1,43 @@
-ZEROPROMPT PRESENTER GUIDE
-8 minutes including demonstration, then 2 minutes Q&A.
-Presentation listed for 11 December 2026; confirm final LMS arrangements.
+ZEROPROMPT EXAM RELEASE 1.0 - PRESENTER GUIDE
+8 minutes including demonstration, then 2 minutes of questions.
+Presentation listed for 11 December 2026; confirm the LMS arrangements.
+
+0:00-0:25 Kylie: Introduce the one current application and its purpose.
+0:25-1:10 Kylie: Explain implemented scope and unmeasured proposal targets.
+1:10-2:15 Kai: Explain TF-IDF/logistic regression, hard constraints, authored
+ranking, explicit provider execution and actual model attribution.
+2:15-3:45 Kai: Show Auto arithmetic, route explanation and a budget block.
+3:45-5:05 Kass: Explain 40 intent cases and baseline: 28/40 versus 22/40.
+Ten supported requests fell back. General routing is not answer correctness.
+5:05-6:15 Kass: Explain 24 live cases: 23 expected workflows, 19 answers,
+16/20 strict answer assertions, four expected blocks. Fable was over budget;
+code had unwanted Markdown fences; two correct limitation responses failed
+ASCII wording checks. Keep all failures in the original denominator.
+6:15-7:15 Kass: Privacy, uncertainty, checker limits and human review.
+7:15-8:00 Kylie: Achievements, team contributions and next priorities.
 
 BEFORE CLASS
-Use the PDF in this Submission_Ready folder. The editable deck is saved separately.
-Extract the reproducible ZIP, run python verify_package.py, then launch port 8771.
-Configure private keys outside the project. Check credits, internet and both local caps.
-Start a new chat with Auto, all desired models enabled, all origins and $0.050 request budget.
-Open Recorded_Demo.html in a separate tab. It is explicitly a recording, never a live substitute.
-Keep terminals containing keys and credential files closed during screen sharing.
-Rehearse once together; the schedule below is a plan, not a measured team rehearsal.
+Extract the reproducible ZIP and run python verify_package.py.
+Configure private provider keys outside the package. Check remaining caps.
+Run python launch_local.py --port 8771 and open http://127.0.0.1:8771.
+Use Auto, quality, all enabled models and a $0.05 request budget.
+Demo prompt: Calculate the cost of seven tickets at 48 baht each after a
+25 percent discount. Return only the number.
+Saved outcome: reasoning, Qwen, 252. New answers and availability may differ.
+Then choose Opus, reduce request budget to $0.001 and show the blocked result.
+For an offline backup open Recorded_Demo.html; identify it as a recording.
+Do not display keys or credential files. Rehearse all eight minutes together.
 
-SLIDE 1 / 0:00–0:25 / Kylie
-ZeroPrompt
-Kylie, 25 seconds. Introduce ZeroPrompt by K³, Kai, Kass and Kylie. Explain the problem of choosing among models. This is the final connected proof of concept, with evidence clearly separated by version.
-
-SLIDE 2 / 0:25–1:10 / Kylie
-The proposal and the final scope
-Kylie, 45 seconds. Recall the midterm problem: choosing among services costs effort. Explain that live answers are now implemented, while proposal targets remain unmeasured. Do not claim a cost-saving benchmark.
-
-SLIDE 3 / 1:10–2:15 / Kai
-How the routing mechanism works
-Kai, 65 seconds. Explain TF-IDF unigrams/bigrams, fixed classifier weights and score/margin thresholds. The current connected flow uses general fallback instead of claiming confident intent when the classifier abstains. The learned component recognizes intent; it does not learn which provider is best. GPT stays direct, other slots use OpenRouter. Source: report section 2.
-
-SLIDE 4 / 2:15–3:45 / Kai
-Live demonstration
-Kai, 90 seconds including demo. Use localhost port 8771. Show Auto and send the displayed code prompt once. Show model identity and route reason. For the blocked case, manually choose Opus and lower the per-request budget to its $0.001 minimum; send the same prompt. This budget cannot cover the reservation, so no generation is sent. Restore Auto and $0.050 after the demo. Never show credentials. If network fails, open Recorded_Demo.html and explicitly identify it as a recording, using live-14 and the zero-budget API case blocked-01; explain the zero-budget test was via API, while UI minimum is $0.001.
-
-SLIDE 5 / 3:45–5:05 / Kass
-Frozen v3 routing evaluation
-Kass, 80 seconds. 80 supported and 40 challenge cases. Identical text for keyword, learned-only and hybrid. One editorial reviewer also helped draft examples; no independent agreement. Hybrid 75/120, only two better than learned-only. Conditional 50/53 accepted supported accuracy hides 27 abstentions. Explain denominators. Frozen original selector uses illustrative profiles; its 24/24 result is separate from current API ranking. Macro F1: .514, .670, .677. Source: report section 3.
-
-SLIDE 6 / 5:05–6:15 / Kass
-Connected release checks
-Kass, 70 seconds. Protocol saved before initial calls. Ten of sixteen initial generation requests succeeded; all four expected blocks passed. Diagnosed reasoning-required endpoints, removed incompatible option, then reran same cases at 1024 output tokens. All 12 models now returned at least one answer. Checks are intentionally narrow: exact arithmetic, JSON, source facts and AST, not independent quality scoring. Run2 conservative usage total $0.035873542; failed reservations additional. Do not call this held-out general accuracy.
-
-SLIDE 7 / 6:15–7:15 / Kass
-Failure cases and responsible AI
-Kass, 60 seconds. Explain at least two failures, not just success. Origin means model-developer origin, not data residency. Keys outside submission; use nonsensitive prompts. English authored data and one editorial review limit validity. No fairness, adversarial safety or production guarantee. The isolated extractor 0.6 failed 96-case validation and remains unintegrated. API caps do not cover fees or unrelated applications.
-
-SLIDE 8 / 7:15–8:00 / Kylie
-What we achieved and learned
-Kylie, 45 seconds. AI assistance supported implementation, synthetic examples, tests and writing; the team must understand and own the explanation. The working AI is learned intent plus constraint-based decision-making; external pretrained models generate answers. Savings remain unmeasured. Invite questions; all members answer within their area and can explain the system. Total planned talk and demo: 8 minutes, followed by 2 minutes Q&A.
-
-Q&A PREPARATION
-What did you train? A TF–IDF and logistic-regression intent classifier on 192 authored examples, not an LLM.
-Is selection learned? Intent is learned. Eligibility and provider ranking are authored deterministic rules.
-Can it handle any prompt? It accepts free-form text; uncertain intent uses general fallback. This does not guarantee correctness or supported capabilities.
-What does 62.5% mean? Correct task-or-clarification decisions on the earlier frozen 120-case router; it is not current LLM answer accuracy.
-What does 20/20 mean? Expected workflows on a small repeated development set after fixing API parameter compatibility. Sixteen answers also passed narrow assertions.
-Why two runs? Six endpoints rejected disabling required reasoning. We preserved initial errors, fixed the adapter and reran the same cases with a larger output limit.
-Did every model answer? Each of the 12 mapped models returned at least one answer in run2; access can change later.
-Did you prove cost savings? No. A matched single-model quality/cost baseline and timed user study remain future work.
-Can the professor run it free? Offline verification, saved metrics and recorded demo need no key. New live answers require their own provider access and credits.
-Where do prompts go? Intent processing is local; generation sends prompt/history to OpenAI or OpenRouter and its serving provider.
-Why keep the failed extractor? It shows what did not generalize; it is isolated and never promoted into the runtime.
-What assistance was used? AI assistance supported coding, synthetic examples, editorial review, testing and writing. The team is responsible for understanding and checking the work.
-What comes next? Independent labels, a fresh final evaluation, broader intent coverage and matched single-model comparisons.
-
-SLIDE TEXT FOR ACCESSIBILITY AND REHEARSAL
-Slide 1
-ZeroPrompt
-Learned intent, constrained routing, real answers
-K³ · Kai · Kass · Kylie
-128-331 Artificial Intelligence
-Final project · 11 December 2026
-
-Slide 2
-The proposal and the final scope
-Source: K³ midterm proposal, slides 3, 6–9; final report section 1
-One place to ask, choose a model and understand the choice
-Implemented
-Four learned English task families
-Real text generation across 12 model slots
-Budget and preference constraints
-Original interface and route explanation
-Not established
-Best model for every prompt
-25% lower spending
-30% less setup time
-Browsing, images or outside actions
-
-Slide 3
-How the routing mechanism works
-Source: hybrid_router.py; connected_runtime.py; openrouter_adapter.py; profiles 1.1
-1
-Learn intent
-TF–IDF + logistic regression; 192 authored examples
-2
-Apply constraints
-Availability, enabled models, origin, context and cost
-3
-Choose and call
-Authored ranking → OpenAI or explicit OpenRouter model
-4
-Explain the result
-Actual model ID, answer, selection reason and usage
-Uncertain intent becomes a disclosed general-text route. Ranking is rule-based.
-
-Slide 4
-Live demonstration
-A live API call needs internet and credits. Recorded_Demo.html is the clearly labeled backup.
-“Write a Python function add(a, b) that returns a + b.
-Return only code without markdown.”
-1  Select Auto and send the prompt
-2  Open the route explanation and show the actual model
-3  Select Opus, set budget to $0.001, and show the blocked result
-The saved check routed coding to DeepSeek. Live wording and availability may vary.
-
-Slide 5
-Frozen v3 routing evaluation
-Source: evaluation/results-v3-run1/summary.json and selector-results.json; 120 authored English requests
-75 / 120
-62.5% overall correctness
-
-27 unnecessary clarifications
-15 challenges accepted
-Historical selector: 24/24 scenarios passed. These scores do not evaluate the live connected version.
-
-Slide 6
-Connected release checks
-Source: verification/connected-release-run1/ and connected-release-run2/; 2 December 2026
-20 / 20
-expected workflow outcomes
-after the compatibility fix
-12 explicit model selections
-4 Auto requests
-4 expected constraints/errors
-16 / 16 narrow answer checks
-Facts · arithmetic · JSON · simple code
-Initial run: 14/20. Six endpoints rejected disabled reasoning.
-Same cases rerun; output budget also increased from 256 to 1,024.
-Regression evidence, not general accuracy. Auto used general fallback on 2 of 4 requests.
-
-Slide 7
-Failure cases and responsible AI
-Sources: frozen raw decisions; connected run records; final report sections 3–4
-Intent errors
-Encoder tests → writing; current train delays → reasoning in v3
-Coverage limits
-2/4 connected Auto cases used general fallback; intent remains uncertain
-Privacy and cost
-Prompts leave the computer. Separate local caps: OpenAI $2, OpenRouter $1
-Human review
-No browsing or outside actions. Generated answers can still be wrong
-
-Slide 8
-What we achieved and learned
-Team-confirmed responsibilities; source and AI-assistance disclosures are in the report and package
-The request-to-answer flow works.
-Intent coverage and model-quality evidence remain the next priorities.
-Kai
-Architecture, classifier,
-backend and reproducibility
-Kass
-Labels, baselines, evaluation
-and responsible AI
-Kylie
-Interface, demonstration,
-report and presentation
-Next: independent labels, fresh evaluation and matched cost/quality comparisons
-
-Chart data on slide 5: keyword 51/120; learned-only 73/120; hybrid 75/120.
+Q&A
+What is learned? Intent weights from 192 authored examples, not a new LLM.
+Is model quality learned? No. Model preferences are authored selection policy.
+What does 70% mean? Task/general decisions on these 40 authored requests.
+Why not 100%? Ten supported requests fell back and two challenges were labeled.
+What does 23/24 mean? Workflow outcomes, including correct expected blocks;
+it does not mean 95.8% of arbitrary answers are correct.
+Does every library model work? Eleven returned an answer in this run; Fable
+was budget-blocked. Provider access and model availability can change.
+Can the professor inspect it free? Yes: offline tests, saved metrics and the
+recording. New generated answers require their own key, access and credits.
+Did we prove savings? No. A matched single-model study and timed user trial
+remain future work. No universal quality or safety claim is made.

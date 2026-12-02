@@ -1,36 +1,21 @@
-ZEROPROMPT FINAL SUBMISSION
-Use the files in this folder, not the older submission folder.
+ZEROPROMPT EXAM RELEASE 1.0
 
-FOUR REQUIRED ITEMS
-1. ZeroPrompt_Final_Presentation.pdf: 8 slides for an 8-minute talk/demo.
-2. ZeroPrompt_Final_Report.pdf: 5-page report. Editable DOCX also supplied.
-3. ZeroPrompt_Reproducible.zip: current code, fixed classifier, data, frozen
-   results, connected checks, no-key verification, setup and recorded demo.
-4. ZeroPrompt_Contribution_Statement.pdf: 1 page. Editable DOCX also supplied.
+Submit these four current items:
+1. ZeroPrompt_Final_Presentation.pdf (8 slides)
+2. ZeroPrompt_Final_Report.pdf (5 pages)
+3. ZeroPrompt_Reproducible.zip (one current app, model and evaluation)
+4. ZeroPrompt_Contribution_Statement.pdf (1 page)
 
-SUPPORTING FILES
-ZeroPrompt_Presenter_Guide.txt: speaking schedule, demo and Q&A preparation.
-ZeroPrompt_Verification.json: observed package and reproduction checks.
-SHA256SUMS.txt: hashes for top-level files.
+Editable report/contribution files and the presenter guide are included.
+The slide source is the existing ZeroPrompt Final Presentation deck.
+Use only this release. It contains no alternate implementations or older
+model/evaluation snapshots. The current test failures remain disclosed.
 
-RUBRIC MAP
-Progress (20%): report 1 and 5; slides 2 and 8.
-Technical AI understanding (30%): report 2; slides 3Ã¢â‚¬â€œ4; runnable source and tests.
-Evaluation and interpretation (30%): report 3Ã¢â‚¬â€œ4; slides 5Ã¢â‚¬â€œ7; raw records/protocols.
-Presentation, responsible AI, contributions (20%): slides 1Ã¢â‚¬â€œ8, report 4Ã¢â‚¬â€œ5,
-contribution statement and presenter guide.
+Current evidence: 40 intent cases, 24 live workflow cases, keyword baseline,
+raw outputs, strict scoring and documented checker limitations.
+Verify freely with python verify_package.py after extracting the ZIP.
+No keys are included. Live generation requires your own provider access.
 
-IMPORTANT DISTINCTIONS
-Frozen v3 62.5% is historical task-or-clarification correctness, not current
-end-to-end answer quality. Current connected run passed 20/20 expected workflows
-after an API compatibility fix; it is a small repeated development regression.
-All 12 mapped models returned answers in that run, but availability can change.
-No API keys are supplied. Offline verification is free; live answers need the
-reviewer's own provider access/credits. The recorded backup is clearly labeled.
-
-BEFORE SUBMISSION
-Read the report and rehearse all speaking/demo steps together. Confirm the LMS
-deadline and upload format. The course guideline lists presentation on
-11 December 2026, approximately 8 minutes plus 2 minutes of questions; final
-arrangements and submission deadline are announced through the LMS.
-No LMS upload, grade guarantee or completed human rehearsal is claimed.
+Confirm the deadline and upload format in the LMS. Approximately 8 minutes
+presentation/demo plus 2 minutes questions; listed date 11 December 2026.
+A human team rehearsal and the LMS upload remain your responsibility.
