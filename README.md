@@ -10,13 +10,13 @@
 
 ZeroPrompt is an AI routing project by K³. It brings a multi-provider model library into one conversational interface, using a locally trained intent classifier and explicit constraints to select a model and explain the decision.
 
-**Exam release 1.0** is the single current implementation. It returns generated answers through OpenAI or an explicitly selected OpenRouter model. There is no prepared-answer bank. The public Pages site shows the same interface without a hosted generation backend; recorded answers are labeled saved evidence.
+**Exam release 1.1** is the single current implementation. It returns generated answers through OpenAI or an explicitly selected OpenRouter model. There is no prepared-answer bank. The public Pages site shows the same interface without a hosted generation backend; recorded answers are labeled saved evidence.
 
 ## What it does
 
 | Capability | Implementation |
 | --- | --- |
-| Understand task intent | TF–IDF and logistic regression trained on 192 English examples across four task families |
+| Understand task intent | TF–IDF and logistic regression trained on 256 English examples across four task families |
 | Respect preferences | Enabled models, provider channel, developer origin, context and request budget |
 | Choose a model | Authored task preferences, reserved cost and deterministic tie-breaking |
 | Return an answer | Direct OpenAI execution for GPT models; explicit model IDs through OpenRouter for the remaining slots |
@@ -27,18 +27,20 @@ ZeroPrompt is an AI routing project by K³. It brings a multi-provider model lib
 
 The 12 mapped slots include GPT-5.4, GPT-5.4 mini, Claude Opus 5.5, Claude Fable 5, Gemini 4 Argon, Qwen3.8 Flash, Kimi K3, Muse Wonder, DeepSeek V4.1 Flash, Grok 4.7, GLM 5.3 and MiMo-V2.6-Pro. Provider access, availability and the selected budget determine eligibility. Model ranking is authored policy, not a learned or independently measured quality guarantee.
 
-The current live evaluation attempted all 12 slots. Eleven returned answers; Fable was blocked because its reserved cost exceeded the request budget. No claim is made that every model is always available or affordable under every setting.
+All 12 mapped models returned answers in the current live evaluation. Fable used an explicitly predeclared $0.10 request budget; the normal $0.05 budget can still correctly block it. Provider access and availability can change.
 
 ## Current evaluation
 
 | Check | Result | Meaning |
 | --- | --- | --- |
-| Intent/general decisions | 28/40 (70%) | Four supported task categories plus general handling; keyword baseline 22/40 (55%) |
-| Live workflows | 23/24 expected outcomes | One attempted run of manual selection, Auto routing, challenges and constraints |
-| Strict answer assertions | 16/20 | Narrow facts, arithmetic, JSON, code and wording checks; 19 answers were generated |
+| Intent/general decisions | 55/60 (91.7%) | Four supported task categories plus general handling; keyword baseline 32/60 (53.3%) |
+| Live workflows | 24/24 expected outcomes | One attempted run of manual selection, Auto routing, challenges and constraints |
+| Strict answer assertions | 19/20 | Narrow facts, arithmetic, JSON, code and wording checks; 20 answers were generated |
 | Expected constraint/error cases | 4/4 | Zero budget, disabled models, conflicting manual preference and invalid output limit |
 
-The sample is authored and received one editorial review. Ten supported intent requests fell back. The strict live checks include two false negatives caused by curly apostrophes, one code-format failure and one budget-blocked answer. All remain in the reported denominator. These figures do not establish universal accuracy, optimal model selection or spending savings. [Read the protocol and full results](evaluation/RESULTS.md).
+The sample is authored and editorially reviewed. Five supported intent requests fell back. Three short clarification requests overlap unit tests; excluding them gives 52/57 correct router decisions versus 32/57 for the keyword baseline. One live clarification requested missing text as an instruction rather than a question and failed the strict punctuation check. All outcomes remain disclosed. These figures do not establish universal accuracy, optimal model choice or spending savings. [Read the protocol and full results](evaluation/RESULTS.md).
+
+The classifier uses operation-focused learned features and unchanged confidence thresholds. A narrowly scoped formatter removes a single enclosing code fence only when raw code was requested, retaining the original provider output. Evaluation checks normalize Unicode apostrophes and enforce JSON value types. These changes preserve the interface and spending caps.
 
 ## Project materials
 

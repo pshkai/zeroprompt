@@ -18,7 +18,8 @@ class ServerTests(unittest.TestCase):
         req=urllib.request.Request(self.url+path,data=body,headers=headers)
         try:
             with urllib.request.urlopen(req) as response:return response.status,json.load(response)
-        except urllib.error.HTTPError as error:return error.code,json.load(error)
+        except urllib.error.HTTPError as error:
+            with error:return error.code,json.load(error)
     def test_both_route_paths_use_one_runtime(self):
         with patch.object(server,'execute',return_value={'status':'selected','answer':'mock transport check'}) as execute:
             for path in ['/route','/ui/route']:
@@ -32,7 +33,7 @@ class ServerTests(unittest.TestCase):
             execute.assert_not_called()
     def test_health_and_interface(self):
         with urllib.request.urlopen(self.url+'/health') as response:
-            health=json.load(response);self.assertEqual(health['version'],'exam-1.0')
+            health=json.load(response);self.assertEqual(health['version'],'exam-1.1')
         with urllib.request.urlopen(self.url+'/') as response:
             self.assertIn(b'pshkai.business@gmail.com',response.read())
 

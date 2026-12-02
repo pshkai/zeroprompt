@@ -5,10 +5,11 @@ from contextlib import contextmanager
 import json,os,sqlite3,threading,time,urllib.request,urllib.error,uuid
 import openrouter_adapter as openrouter
 from request_validation import validate_options
+from output_format import normalize_answer
 
 STATE=Path.home()/'.zeroprompt'
 LIMIT=2_000_000_000  # nano-USD; never floats for spending decisions
-VERSION='exam-1.0'
+VERSION='exam-1.1'
 # Standard API rates verified 2026-12-02; nano-USD/token. No tools, long-context
 # pricing, priority tier, or regional endpoint is used by this implementation.
 MODELS={
@@ -178,7 +179,14 @@ def execute(request,classifier,ledger=None):
     ranked=sorted((r for r in rows if r['eligible']),key=lambda r:(-r['score'],r['reservation'],r['id']))
     for rank,row in enumerate(ranked,1):row['rank']=rank
     winner=next((r for r in ranked if r['id']==manual),None) if manual else next(iter(ranked),None)
-    if winner is None:return dict(base,status='no_match',explanation='No connected model meets your settings. Review enabled models, provider preference and request budget. No substitute was called.',candidates=rows)
+    if winner is None:
+        reason='No connected model meets your settings. Review enabled models, provider preference and request budget.'
+        if manual:
+            blocked=next(r for r in rows if r['id']==manual)
+            reason+=' Manual selection: '+', '.join(blocked['reasons'])+'.'
+            if 'estimated_budget_exceeded' in blocked['reasons']:
+                reason+=f" Reserved cost ${blocked['estimated_cost_usd']:.5f} exceeds your ${budget} request budget; explicitly raise the request budget or choose a cheaper model."
+        return dict(base,status='no_match',explanation=reason+' No substitute was called.',candidates=rows)
     model=models[winner['id']];channel=model.get('provider','openai');key=keys[channel]
     ledger=ledger or (router_ledger() if channel=='openrouter' else Ledger())
     try:reservation=ledger.reserve(model['model'],winner['reservation'])
@@ -210,6 +218,8 @@ def execute(request,classifier,ledger=None):
     answer='\n'.join(parts).strip()
     if not answer or response.get('status')!='completed':
         return dict(base,status='generation_error',explanation='The model did not complete an answer within the request limit. Usage was accounted; no automatic retry or fixed answer was substituted.')
+    raw_answer=answer
+    answer,normalization=normalize_answer(prompt,answer)
     reason=('Explicit manual selection.' if manual else
         'Quality priority prefers the larger connected model for coding/reasoning.' if winner['id']=='astra' else
         'The smaller connected model is preferred for this task/priority and lower cost.')
@@ -221,4 +231,5 @@ def execute(request,classifier,ledger=None):
         explanation=f"Selected {model['name']} ({model['model']}). "+reason+' Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.',
         execution=dict(provider=channel,model=response['model'],response_id=response.get('id'),seconds=round(time.monotonic()-start,3),
             input_tokens=input_tokens,output_tokens=output_tokens,cost_upper_usd=actual/1e9,verified_answer=False,
-            budget=ledger.balance()))
+            budget=ledger.balance(),output_normalization=normalization,
+            raw_answer=raw_answer if normalization else None))

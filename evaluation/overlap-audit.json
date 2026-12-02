@@ -1,0 +1,11 @@
+{
+  "exact_unit_test_overlaps": [
+    "intent-50",
+    "intent-59",
+    "intent-60"
+  ],
+  "nonoverlap_cases": 57,
+  "nonoverlap_router_correct": 52,
+  "nonoverlap_keyword_correct": 32,
+  "note": "Post-run provenance audit. All 60 original results retained. These cases are not a wholly independent held-out benchmark; related semantic families also remain."
+}

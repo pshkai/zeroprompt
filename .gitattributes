@@ -8,3 +8,4 @@ submission/** -text
 *.png binary
 *.jpg binary
 evaluate_exam.py -text
+development/** -text

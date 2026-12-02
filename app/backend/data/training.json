@@ -1,5 +1,5 @@
 {
-  "provenance": "AI-assisted development examples, reviewed against the labeling guide; team approval pending. Not held-out evaluation data.",
+  "provenance": "256 AI-assisted authored development examples; editorial label review. No independent annotation claimed. Current evaluation and known regression requests excluded from training.",
   "language": "English",
   "examples": [
     {
@@ -1446,6 +1446,454 @@
       "source": "ai_assisted_development",
       "review_status": "assistant_reviewed_team_review_pending",
       "batch": "coverage_revision_2026-11-28"
+    },
+    {
+      "id": "writing-expanded-01",
+      "label": "writing",
+      "text": "Create a welcoming announcement for a community chess tournament.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-02",
+      "label": "writing",
+      "text": "Give me five catchy slogans for a bicycle repair business.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-03",
+      "label": "writing",
+      "text": "Help me word a courteous reminder about an overdue invoice.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-04",
+      "label": "writing",
+      "text": "Turn these facts into a heartfelt anniversary greeting.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-05",
+      "label": "writing",
+      "text": "Draft dialogue between a gardener and a curious visitor.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-06",
+      "label": "writing",
+      "text": "Write an upbeat invitation to Sora for a ceramics exhibition on 7 March at 11:10 in Gallery K9.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-07",
+      "label": "writing",
+      "text": "Please compose a brief note thanking a volunteer for sorting donations.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-08",
+      "label": "writing",
+      "text": "Rewrite my request in a more diplomatic tone without changing its meaning.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-09",
+      "label": "writing",
+      "text": "Invent an original bedtime tale about a quiet mountain.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-10",
+      "label": "writing",
+      "text": "Make this paragraph sound confident and professional.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-11",
+      "label": "writing",
+      "text": "Produce a humorous caption for a photo of a sleeping puppy.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-12",
+      "label": "writing",
+      "text": "Could you suggest an engaging title for my newsletter?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-13",
+      "label": "writing",
+      "text": "Help phrase a sincere apology for arriving late to a practice session.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-14",
+      "label": "writing",
+      "text": "Craft a short speech congratulating the graduating class.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-15",
+      "label": "writing",
+      "text": "Transform these bullet points into a persuasive product description.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "writing-expanded-16",
+      "label": "writing",
+      "text": "Prepare three subject lines for an email announcing a gallery opening.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-01",
+      "label": "summarization",
+      "text": "Reduce this passage to the essential factual points.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-02",
+      "label": "summarization",
+      "text": "Compress the supplied article into a compact overview.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-03",
+      "label": "summarization",
+      "text": "Give a factual recap of the attached-in-text meeting notes.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-04",
+      "label": "summarization",
+      "text": "In one sentence, report the final arrangements stated below.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-05",
+      "label": "summarization",
+      "text": "Summarize this message using only its stated facts: Collection starts at noon. Bring a receipt.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-06",
+      "label": "summarization",
+      "text": "Produce a concise synopsis of the supplied account.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-07",
+      "label": "summarization",
+      "text": "Extract the main events from this narrative without adding interpretation.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-08",
+      "label": "summarization",
+      "text": "Strip the passage down to its core information.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-09",
+      "label": "summarization",
+      "text": "Condense these instructions into a shorter factual description.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-10",
+      "label": "summarization",
+      "text": "Prepare an executive summary of the provided report.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-11",
+      "label": "summarization",
+      "text": "List the decisions recorded in the following transcript.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-12",
+      "label": "summarization",
+      "text": "What are the key points in this text? SOURCE: A bridge closed. Repairs begin Tuesday.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-13",
+      "label": "summarization",
+      "text": "Boil down this update to two informative sentences.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-14",
+      "label": "summarization",
+      "text": "Restate only the dates and locations explicitly given in this notice.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-15",
+      "label": "summarization",
+      "text": "Give me the gist of this paragraph, without inventing details.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "summarization-expanded-16",
+      "label": "summarization",
+      "text": "Summarize the corrected schedule and omit the superseded location.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-01",
+      "label": "reasoning",
+      "text": "A reservoir contains 210 litres. Water leaves at 14 litres per minute. How many minutes until empty?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-02",
+      "label": "reasoning",
+      "text": "If all silver tokens are square and no square tokens float, could a silver token float?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-03",
+      "label": "reasoning",
+      "text": "Which costs less for twelve visits: 70 baht each or a 650 baht pass?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-04",
+      "label": "reasoning",
+      "text": "We can take a 40 kilometre road at 80 kilometres per hour or a 24 kilometre road at 40. Which is faster?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-05",
+      "label": "reasoning",
+      "text": "Explain why repeated measurements tend to reduce random error.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-06",
+      "label": "reasoning",
+      "text": "How many tiles are needed for a floor measuring 8 by 11 metres if each tile covers one square metre?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-07",
+      "label": "reasoning",
+      "text": "Assess the tradeoffs between studying daily and doing one long session.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-08",
+      "label": "reasoning",
+      "text": "Is this argument valid: every rose is a flower, so every flower is a rose?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-09",
+      "label": "reasoning",
+      "text": "Calculate the final bill for 16 meals at 75 baht after a 12 percent discount.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-10",
+      "label": "reasoning",
+      "text": "Work out the probability of rolling an even number on a fair six-sided die.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-11",
+      "label": "reasoning",
+      "text": "Help decide between two plans using the costs and benefits supplied.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-12",
+      "label": "reasoning",
+      "text": "A vehicle travels 135 kilometres in three hours. Find its average speed.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-13",
+      "label": "reasoning",
+      "text": "How much change comes from 1000 baht after paying 645 baht?",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-14",
+      "label": "reasoning",
+      "text": "Explain the logical flaw in assuming that correlation proves causation.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-15",
+      "label": "reasoning",
+      "text": "Rank these two proposals by the explicit criteria of cost and travel time.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "reasoning-expanded-16",
+      "label": "reasoning",
+      "text": "Given a fixed 800 baht budget, compare the following lunch options.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-01",
+      "label": "coding",
+      "text": "Provide unit tests for a function that converts kilograms to grams.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-02",
+      "label": "coding",
+      "text": "Create CSS for a responsive two-column layout with a narrow gap.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-03",
+      "label": "coding",
+      "text": "Explain what this Python expression evaluates to: sorted([9, 1, 6]).",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-04",
+      "label": "coding",
+      "text": "Help diagnose why this JavaScript callback never executes.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-05",
+      "label": "coding",
+      "text": "Implement SQL that returns employees hired after a supplied date.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-06",
+      "label": "coding",
+      "text": "Refactor a loop into a readable Python comprehension.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-07",
+      "label": "coding",
+      "text": "Generate a Python function that converts minutes into seconds.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-08",
+      "label": "coding",
+      "text": "Write a test suite for a parser, including malformed input.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-09",
+      "label": "coding",
+      "text": "Fix the syntax error in this HTML form.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-10",
+      "label": "coding",
+      "text": "Create a JavaScript predicate for positive integers.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-11",
+      "label": "coding",
+      "text": "Explain how this regular expression matches email-like text.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-12",
+      "label": "coding",
+      "text": "Implement a small command-line argument parser in Python.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-13",
+      "label": "coding",
+      "text": "Review the following code for an off-by-one error.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-14",
+      "label": "coding",
+      "text": "Write a SQL join to combine customers and invoices.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-15",
+      "label": "coding",
+      "text": "Build a Python function returning the minimum of a nonempty list.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
+    },
+    {
+      "id": "coding-expanded-16",
+      "label": "coding",
+      "text": "Convert this recursive function into an iterative implementation.",
+      "source": "ai_assisted_development",
+      "review_status": "editorial_reviewed"
     }
   ],
   "revision": "2026-11-28-r2",

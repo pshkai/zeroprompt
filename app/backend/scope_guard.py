@@ -49,11 +49,11 @@ def unsupported(clause):
 def explicit_task(clause):
     # These cues detect distinct requested operations only; accepted classification
     # still comes from the learned model. Topic words alone are not task commands.
-    prose = re.search(r"\b(?:email|letter|poem|story|caption|invitation|announcement|blog|article|speech|message|description|narration|lyrics|outline)\b", clause, re.I)
+    prose = re.search(r"\b(?:email|letter|poem|story|caption|invitation|announcement|greeting|slogan|blog|article|speech|message|description|narration|lyrics|outline)\b", clause, re.I)
     code = re.search(r"\b(?:code|function|program|script|app|application|sql|python|javascript|html|css)\b", clause, re.I)
     if re.match(r"^(?:summari[sz]e|condense|recap|extract)\b", clause, re.I) or re.match(r"^write\s+(?:a\s+)?(?:brief\s+)?summary\b", clause, re.I):
         return "summarization"
-    if re.match(r"^(?:write|draft|compose|rewrite)\b", clause, re.I) and prose and (not code or prose.start() < code.start()):
+    if re.match(r"^(?:write|draft|compose|rewrite|create|generate|craft|turn|transform)\b", clause, re.I) and prose and (not code or prose.start() < code.start()):
         return "writing"
     if re.match(r"^(?:debug|refactor|implement)\b", clause, re.I):
         return "coding"
@@ -65,6 +65,8 @@ def explicit_task(clause):
         return "summarization"
     if re.match(r"^(?:calculate|compute|solve|compare|evaluate|analy[sz]e)\b", clause, re.I):
         return "reasoning"
+    if re.match(r"^explain\s+why\b",clause,re.I) and not code:
+        return "reasoning"
     if re.match(r"^(?:write|draft|compose|rewrite)\b", clause, re.I):
         return "writing"
     return None
@@ -72,6 +74,12 @@ def explicit_task(clause):
 
 def check_scope(text):
     parts = clauses(text)
+    # A bare referent or unnamed comparison supplies no usable task context.
+    # Match complete requests, so "fix this Python function: ..." is not blocked.
+    if re.fullmatch(r"\s*(?:please\s+)?(?:(?:fix|improve|change|explain|do)\s+(?:it|this|that)(?:\s+for me)?|which\s+(?:(?:one|option)\s+)?is\s+(?:better|best)|what\s+should\s+i\s+choose)[.!?\s]*", text, re.I):
+        return dict(status='needs_clarification',task=None,scores={},features=[],
+                    reason_code='missing_intent',reason='The requested object or comparison options are missing.',
+                    clarification='Please provide the item or options you want help with.',scope_version=SCOPE_VERSION)
     hits = []
     tasks = []
     for part in parts:

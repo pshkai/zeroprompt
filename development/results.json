@@ -1,0 +1,205 @@
+{
+  "kind": "seen development regression; not fresh accuracy",
+  "rows": [
+    {
+      "id": "intent-01",
+      "gold": "writing",
+      "prediction": "writing"
+    },
+    {
+      "id": "intent-02",
+      "gold": "writing",
+      "prediction": "writing"
+    },
+    {
+      "id": "intent-03",
+      "gold": "writing",
+      "prediction": "writing"
+    },
+    {
+      "id": "intent-04",
+      "gold": "writing",
+      "prediction": "writing"
+    },
+    {
+      "id": "intent-05",
+      "gold": "writing",
+      "prediction": "writing"
+    },
+    {
+      "id": "intent-06",
+      "gold": "writing",
+      "prediction": "writing"
+    },
+    {
+      "id": "intent-07",
+      "gold": "writing",
+      "prediction": "writing"
+    },
+    {
+      "id": "intent-08",
+      "gold": "writing",
+      "prediction": "writing"
+    },
+    {
+      "id": "intent-09",
+      "gold": "summarization",
+      "prediction": "summarization"
+    },
+    {
+      "id": "intent-10",
+      "gold": "summarization",
+      "prediction": "summarization"
+    },
+    {
+      "id": "intent-11",
+      "gold": "summarization",
+      "prediction": "summarization"
+    },
+    {
+      "id": "intent-12",
+      "gold": "summarization",
+      "prediction": "summarization"
+    },
+    {
+      "id": "intent-13",
+      "gold": "summarization",
+      "prediction": "summarization"
+    },
+    {
+      "id": "intent-14",
+      "gold": "summarization",
+      "prediction": "summarization"
+    },
+    {
+      "id": "intent-15",
+      "gold": "summarization",
+      "prediction": "summarization"
+    },
+    {
+      "id": "intent-16",
+      "gold": "summarization",
+      "prediction": "summarization"
+    },
+    {
+      "id": "intent-17",
+      "gold": "reasoning",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "intent-18",
+      "gold": "reasoning",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "intent-19",
+      "gold": "reasoning",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "intent-20",
+      "gold": "reasoning",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "intent-21",
+      "gold": "reasoning",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "intent-22",
+      "gold": "reasoning",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "intent-23",
+      "gold": "reasoning",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "intent-24",
+      "gold": "reasoning",
+      "prediction": "reasoning"
+    },
+    {
+      "id": "intent-25",
+      "gold": "coding",
+      "prediction": "coding"
+    },
+    {
+      "id": "intent-26",
+      "gold": "coding",
+      "prediction": "coding"
+    },
+    {
+      "id": "intent-27",
+      "gold": "coding",
+      "prediction": "coding"
+    },
+    {
+      "id": "intent-28",
+      "gold": "coding",
+      "prediction": "coding"
+    },
+    {
+      "id": "intent-29",
+      "gold": "coding",
+      "prediction": "coding"
+    },
+    {
+      "id": "intent-30",
+      "gold": "coding",
+      "prediction": "coding"
+    },
+    {
+      "id": "intent-31",
+      "gold": "coding",
+      "prediction": "coding"
+    },
+    {
+      "id": "intent-32",
+      "gold": "coding",
+      "prediction": "coding"
+    },
+    {
+      "id": "intent-33",
+      "gold": "general",
+      "prediction": "general"
+    },
+    {
+      "id": "intent-34",
+      "gold": "general",
+      "prediction": "general"
+    },
+    {
+      "id": "intent-35",
+      "gold": "general",
+      "prediction": "general"
+    },
+    {
+      "id": "intent-36",
+      "gold": "general",
+      "prediction": "general"
+    },
+    {
+      "id": "intent-37",
+      "gold": "general",
+      "prediction": "general"
+    },
+    {
+      "id": "intent-38",
+      "gold": "general",
+      "prediction": "general"
+    },
+    {
+      "id": "intent-39",
+      "gold": "general",
+      "prediction": "general"
+    },
+    {
+      "id": "intent-40",
+      "gold": "general",
+      "prediction": "general"
+    }
+  ]
+}

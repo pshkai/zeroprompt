@@ -1,4 +1,4 @@
-# ZeroPrompt exam release 1.0
+# ZeroPrompt exam release 1.1
 
 Use the one application under `app/`. Python 3.10+ and a modern browser are required. No GPU, local model download or runtime pip packages are needed. On macOS/Linux use `python3` if needed.
 
@@ -18,15 +18,15 @@ Use the one application under `app/`. Python 3.10+ and a modern browser are requ
 4. Inspect the route explanation for the actual model, classification, cost and remaining budget.
 5. Stop with Ctrl+C. Use another port if 8771 is already occupied.
 
-Live generation needs internet, credits and provider access. One configured provider is enough for its models. The model library does not guarantee eligibility: Fable's reserved cost exceeded $0.05 in the evaluation. To use a more expensive model, deliberately increase the request budget within the existing total cap. Never reset the ledgers to bypass a cap.
+Live generation needs internet, credits and provider access. One configured provider is enough for its models. The model library does not guarantee eligibility: Fable can require more than the default $0.05 reservation; its evaluation case explicitly used $0.10. To use a more expensive model, deliberately increase the request budget within the existing total cap. Never reset the ledgers to bypass a cap.
 
 Credentials and spending ledgers stay in the current user's home `.zeroprompt` directory, outside the project. Application totals are OpenAI $2 and OpenRouter $1. These are not account-wide billing guarantees. No team keys are distributed.
 
 ## Evidence and reproduction
 
-`RELEASE.json` identifies the one release. `evaluation/protocol.json` defines the 40 intent cases and 24 live cases before scoring; `intent.json` and `live.json` retain all outcomes. `evaluate_exam.py` is the exact original harness; `verify_saved_results.py` recomputes its summaries without API calls. The harness refuses to overwrite saved results. Use verification for marking, not a paid rerun.
+`RELEASE.json` identifies the one release. `evaluation/protocol.json` defines the 60 intent cases and 24 live cases before scoring; `intent.json` and `live.json` retain all outcomes. `evaluate_exam.py` is the exact original harness; `verify_saved_results.py` recomputes its summaries without API calls. The harness refuses to overwrite saved results. Use verification for marking, not a paid rerun.
 
-The pre-run manifest captured application files. Verification enforces exact evaluated backend/data and harness bytes; documentation and a frontend download cleanup were finished after scoring. The packaged manifest protects all shipped files. No classifier, threshold, selection or generation policy changed after evaluation.
+The pre-run manifest captures backend code and data. Verification checks those exact bytes and the evaluation harness; the package manifest protects all shipped files. Documentation and recorded-demo pages are generated after scoring. The classifier and runtime were not tuned after evaluation. The protocol has no exact training/development request duplicates, but the post-run overlap audit identifies three exact unit-test duplicates; report this limitation.
 
 `/route` and `/ui/route` both call the same connected runtime. `/classify` is a free local classifier endpoint. GitHub Pages serves this frontend without the local API; it cannot generate answers by itself.
 

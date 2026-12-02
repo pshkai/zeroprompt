@@ -7,7 +7,8 @@ import json
 import math
 from pathlib import Path
 import re
-from scope_guard import check_scope
+import unicodedata
+from scope_guard import check_scope, clauses, explicit_task
 
 ROOT = Path(__file__).resolve().parent
 LABELS = ["writing", "summarization", "reasoning", "coding"]
@@ -16,12 +17,23 @@ VERSION = "hybrid-0.1"
 
 def instruction(text):
     # Optional explicit boundary for data to summarize; not a security boundary.
-    return re.split(r"\bSOURCE\s*:", text, maxsplit=1, flags=re.I)[0].strip()
+    text = unicodedata.normalize('NFKC', text).replace('\u2019', "'")
+    text = re.split(r"\bSOURCE\s*:", text, maxsplit=1, flags=re.I)[0].strip()
+    # Output-format clauses and supplied source bodies should not overwhelm the
+    # requested operation. These boundaries are heuristics, not a security filter.
+    text = re.split(r"\b(?:return only|respond only|use fewer than|keep it under)\b", text, maxsplit=1, flags=re.I)[0]
+    if re.search(r"\b(?:summari[sz]e|condense|recap|synopsis|compress)\b", text, re.I):
+        text = text.split(':', 1)[0]
+    return text.strip()
 
 
 def features(text):
-    words = re.findall(r"[a-z]+(?:'[a-z]+)?|\d+", instruction(text).lower())
-    return words + [a + " " + b for a, b in zip(words, words[1:])]
+    head=instruction(text)
+    words = re.findall(r"[a-z]+(?:'[a-z]+)?|\d+", head.lower())
+    hints={explicit_task(c) for c in clauses(head)}-{None}
+    # An engineered operation cue is a learned feature, not a forced label.
+    cue=['operation:'+next(iter(hints))]*3 if len(hints)==1 else []
+    return words + [a + " " + b for a, b in zip(words, words[1:])] + ['lead:'+w for w in words[:8]] + cue
 
 
 def vector(text, vocabulary, idf):

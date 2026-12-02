@@ -1,43 +1,45 @@
-ZEROPROMPT EXAM RELEASE 1.0 - PRESENTER GUIDE
+ZEROPROMPT EXAM RELEASE 1.1 - PRESENTER GUIDE
 8 minutes including demonstration, then 2 minutes of questions.
-Presentation listed for 11 December 2026; confirm the LMS arrangements.
+Presentation listed for 11 December 2026; confirm LMS arrangements.
 
-0:00-0:25 Kylie: Introduce the one current application and its purpose.
-0:25-1:10 Kylie: Explain implemented scope and unmeasured proposal targets.
-1:10-2:15 Kai: Explain TF-IDF/logistic regression, hard constraints, authored
-ranking, explicit provider execution and actual model attribution.
-2:15-3:45 Kai: Show Auto arithmetic, route explanation and a budget block.
-3:45-5:05 Kass: Explain 40 intent cases and baseline: 28/40 versus 22/40.
-Ten supported requests fell back. General routing is not answer correctness.
-5:05-6:15 Kass: Explain 24 live cases: 23 expected workflows, 19 answers,
-16/20 strict answer assertions, four expected blocks. Fable was over budget;
-code had unwanted Markdown fences; two correct limitation responses failed
-ASCII wording checks. Keep all failures in the original denominator.
+0:00-0:25 Kylie: Introduce the current application and its purpose.
+0:25-1:10 Kylie: Implemented scope and unmeasured proposal targets.
+1:10-2:15 Kai: TF-IDF/logistic regression, 256 examples, operation features,
+constraints, authored ranking, explicit APIs and actual model attribution.
+2:15-3:45 Kai: Demonstrate Auto arithmetic, explanation and a budget block.
+3:45-5:05 Kass: 60 authored intent cases: 55/60 versus keyword 32/60.
+Disclose three unit-test overlaps: excluding them gives 52/57 versus 32/57.
+Five supported requests fell back; all 12 challenges deferred to general.
+5:05-6:15 Kass: 24/24 workflows, 20 answers, 19/20 strict answer checks,
+four expected blocks and all 12 model IDs returning answers. One response
+requested missing text without a question mark; retain that strict failure.
 6:15-7:15 Kass: Privacy, uncertainty, checker limits and human review.
-7:15-8:00 Kylie: Achievements, team contributions and next priorities.
+7:15-8:00 Kylie: Achievements, contributions and next priorities.
 
 BEFORE CLASS
 Extract the reproducible ZIP and run python verify_package.py.
 Configure private provider keys outside the package. Check remaining caps.
 Run python launch_local.py --port 8771 and open http://127.0.0.1:8771.
 Use Auto, quality, all enabled models and a $0.05 request budget.
-Demo prompt: Calculate the cost of seven tickets at 48 baht each after a
-25 percent discount. Return only the number.
-Saved outcome: reasoning, Qwen, 252. New answers and availability may differ.
+Prompt: Calculate the total for eleven notebooks at 32 baht each after a
+25 percent discount. Return only the final price as digits.
+Saved outcome: reasoning, Qwen, 264. New answers and availability may differ.
 Then choose Opus, reduce request budget to $0.001 and show the blocked result.
-For an offline backup open Recorded_Demo.html; identify it as a recording.
-Do not display keys or credential files. Rehearse all eight minutes together.
+Offline backup: open Recorded_Demo.html and identify it as recorded evidence.
+Never display keys. Rehearse all eight minutes together.
 
 Q&A
-What is learned? Intent weights from 192 authored examples, not a new LLM.
+What is learned? Intent weights from 256 authored examples, not a new LLM.
 Is model quality learned? No. Model preferences are authored selection policy.
-What does 70% mean? Task/general decisions on these 40 authored requests.
-Why not 100%? Ten supported requests fell back and two challenges were labeled.
-What does 23/24 mean? Workflow outcomes, including correct expected blocks;
-it does not mean 95.8% of arbitrary answers are correct.
-Does every library model work? Eleven returned an answer in this run; Fable
-was budget-blocked. Provider access and model availability can change.
-Can the professor inspect it free? Yes: offline tests, saved metrics and the
-recording. New generated answers require their own key, access and credits.
-Did we prove savings? No. A matched single-model study and timed user trial
-remain future work. No universal quality or safety claim is made.
+What does 91.7% mean? Task/general decisions on 60 authored requests;
+91.2% after excluding three unit-test overlaps. This is not an independent
+benchmark or universal accuracy. Review was AI-assisted editorial review.
+Why not 100%? Five supported requests conservatively fell back to general.
+What does 24/24 mean? Expected workflows, including four correct blocks.
+Does every library model work? All 12 answered in this run. Access can change.
+Fable used a predeclared $0.10 request budget; default cases used $0.05.
+Total application caps remain OpenAI $2 and OpenRouter $1, not reset.
+Can the professor inspect it free? Yes: offline tests, evidence and recording.
+New answers require their own key, provider access and credits.
+Did we prove savings? No. Matched quality/cost comparisons and user studies
+remain future work. No universal quality, safety or savings claim is made.

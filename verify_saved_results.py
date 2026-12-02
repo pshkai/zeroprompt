@@ -14,7 +14,7 @@ def verify():
     a=json.loads((ROOT/'evaluation/intent.json').read_text(encoding='utf-8'))
     b=json.loads((ROOT/'evaluation/live.json').read_text(encoding='utf-8'))
     assert a['protocol_sha256']==b['protocol_sha256']==m['protocol_sha256']
-    assert len(a['rows'])==len(p['intent_cases'])==40
+    assert len(a['rows'])==len(p['intent_cases'])==60
     for c,row in zip(p['intent_cases'],a['rows']):
         assert (c['id'],c['prompt'],c['gold'])==(row['id'],row['prompt'],row['gold'])
         assert row['prediction']==(row['classification'].get('task') or 'general')
@@ -27,6 +27,12 @@ def verify():
         assert bool(passed)==row['workflow_passed']
         if 'check' in c:assert answer_check(row['response'].get('answer',''),c['check'])==row['answer_passed']
     assert summarize_live(b['rows'])==b['summary']
-    print('PASS: runtime hashes and 40 intent / 24 live records verified. No provider calls.')
+    audit=json.loads((ROOT/'evaluation/overlap-audit.json').read_text())
+    excluded=set(audit['exact_unit_test_overlaps'])
+    remaining=[row for row in a['rows'] if row['id'] not in excluded]
+    assert len(remaining)==audit['nonoverlap_cases']
+    assert sum(row['gold']==row['prediction'] for row in remaining)==audit['nonoverlap_router_correct']
+    assert sum(row['gold']==row['baseline'] for row in remaining)==audit['nonoverlap_keyword_correct']
+    print('PASS: runtime hashes and 60 intent / 24 live records verified. No provider calls.')
 
 if __name__=='__main__':verify()

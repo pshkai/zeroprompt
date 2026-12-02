@@ -1,5 +1,5 @@
 """Exam evaluation: fixed authored cases; explicit opt-in for paid generation."""
-import argparse, ast, hashlib, json, re, sys, time
+import argparse, ast, hashlib, json, re, sys, time, unicodedata
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent
@@ -10,8 +10,8 @@ from hybrid_router import Classifier
 def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def write(path,data):path.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
 def source_hashes():
-    return {str(p.relative_to(ROOT)).replace('\\','/'):digest(p) for p in sorted((ROOT/'app').rglob('*'))
-            if p.is_file() and '__pycache__' not in p.parts and 'tests' not in p.parts}
+    return {str(p.relative_to(ROOT)).replace('\\','/'):digest(p) for p in sorted((ROOT/'app/backend').rglob('*'))
+            if p.is_file() and p.suffix in ('.py','.json') and '__pycache__' not in p.parts and 'tests' not in p.parts}
 
 TRIGGERS={
  'writing':['write','draft','compose','rewrite','email','poem','story'],
@@ -23,10 +23,12 @@ def baseline(text):
     return max(TRIGGERS,key=lambda label:sum(words.count(w) for w in TRIGGERS[label]))
 
 def answer_check(text,check):
-    kind=check['kind'];s=text.strip()
+    kind=check['kind'];s=unicodedata.normalize('NFKC',text).replace('\u2019',"'").replace('\u2018',"'").strip()
     if kind=='exact':return s==check['value']
     if kind=='json':
-        try:return json.loads(s)==check['value']
+        try:
+            actual=json.loads(s);expected=check['value']
+            return type(actual)is dict and actual==expected and all(type(actual[k])is type(v) for k,v in expected.items())
         except ValueError:return False
     if kind=='facts':
         return (all(w.lower() in s.lower() for w in check['include'])
@@ -38,7 +40,7 @@ def answer_check(text,check):
             if len(tree.body)!=1:return False
             f=tree.body[0]
             if not isinstance(f,ast.FunctionDef) or f.name!=check['name'] or f.decorator_list or len(f.body)!=1:return False
-            if [a.arg for a in f.args.args]!=['x'] or f.args.defaults or f.args.vararg or f.args.kwarg:return False
+            if [a.arg for a in f.args.args]!=['x'] or f.args.defaults or f.args.vararg or f.args.kwarg or f.args.posonlyargs or f.args.kwonlyargs:return False
             v=f.body[0].value if isinstance(f.body[0],ast.Return) else None
             return isinstance(v,ast.BinOp) and isinstance(v.left,ast.Name) and v.left.id=='x' and isinstance(v.op,ast.Mult) and isinstance(v.right,ast.Constant) and v.right.value==check['factor']
         except (ValueError,SyntaxError,AttributeError):return False
