@@ -1,0 +1,21 @@
+{
+  "dist/assets/confusion-matrix.png": "7eaf1be3751c97112b2de47a1bc641f5d71398d1923044efa6b12404fb1b22a5",
+  "dist/assets/cursor-link.svg": "88bfecf9cc6b8f02278f541ac1ab1caec24c2150130a46ed2356e7caf0145ff3",
+  "dist/assets/cursor-text.svg": "da3bced684d72839f720bbdd2ff7c9869606392344f5bac6976566b3c382af5b",
+  "dist/assets/cursor.svg": "99f9db58e3a343d33da263c51dd4547a692e6ff44e227018bf00399f91fd05e5",
+  "dist/assets/logos/claude-color.svg": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+  "dist/assets/logos/deepseek-color.svg": "deba5f98a5c1796e20fcac3149bcd7eb8a32f0bdd04d048819400b1f28bd1439",
+  "dist/assets/logos/gemini-color.svg": "8ab0a9bafec11f7e69bcb9fc4ffd8f1bc927d1ddcbbb6ff36dee5ae8b5a9d602",
+  "dist/assets/logos/grok.svg": "9175fc90c22655160231976c849f25a03b888d7cc0e04c5f1b987b659bb07c95",
+  "dist/assets/logos/kimi-color.svg": "0bdb95375d7c6e90a1850e91cd36770da2bc98fa33ec2d783f4a8fed027da85f",
+  "dist/assets/logos/LICENSE": "add9d7531d1b21646317a8958e38fc727506fa39d24bdecb44154d943c82753a",
+  "dist/assets/logos/meta-color.svg": "adf9f2c1a646ccd3a37ca8c2e7e5985d64630cd633f4b95fba393d1d44e0578c",
+  "dist/assets/logos/openai.svg": "a595df6b423920c67a7f8f73c063e4bfb72d415948097b6cac063a2366bb5186",
+  "dist/assets/logos/qwen-color.svg": "a158a0e3ed5b541e4f91384ece02c3acf0a0d81b7b11a46d77bafb248b09e32c",
+  "dist/assets/logos/SOURCES.md": "0c91f5d45445d43d25c8cfb95a148d189ae91d7dbac8e48469b20bc94517afeb",
+  "dist/assets/logos/xiaomimimo.svg": "b04ad7dad52af2212c4567daf0ee6856f2c4625c92c680a27f9880295d558b71",
+  "dist/assets/logos/zai.svg": "e748cb5108ce37b116d7a5ba97d37e0ae97eadf6849b0de11afb248e244a01e1",
+  "dist/favicon.svg": "1dbbc2c9234bb768d11f01e175e82d769656b4509a119391ad9a575ab572b9b8",
+  "dist/index.html": "52c7a747aec1ea4c4776f226cdc85dba679abbcf300c5b9d43e2389dc6e4bd5c",
+  "dist/style.css": "aa55dbd33ed456459f199f506aac3fbab85987903cf35aa03eeef9a3c52e3f0f"
+}

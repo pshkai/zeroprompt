@@ -1,0 +1,39 @@
+{
+  "method": "single editorial review of six observed field mismatches; no historical annotation changes",
+  "interpretation": {
+    "data_origin": "Provenance of facts or source material used by the operation, not every literal constraint in an output specification. A stated supplied-source reference does not prove that its contents are present.",
+    "context": "Missing source material for a clear rewrite is an execution parameter gap, not an unknown operation. Keep task routing available."
+  },
+  "cases": [
+    {
+      "id": "scope-seed-005",
+      "field": "data_origin",
+      "finding": "Inline pack prices are supplied facts."
+    },
+    {
+      "id": "scope-seed-013",
+      "field": "data_origin",
+      "finding": "The quoted scene line constrains generated output; it is not a factual source to transform."
+    },
+    {
+      "id": "scope-seed-021",
+      "field": "context",
+      "finding": "Rewrite operation is clear but paragraph content is absent."
+    },
+    {
+      "id": "scope-seed-027",
+      "field": "data_origin",
+      "finding": "Inline monthly plan prices are supplied facts."
+    },
+    {
+      "id": "scope-expand-005",
+      "field": "data_origin",
+      "finding": "Labeled inline fares are supplied facts."
+    },
+    {
+      "id": "scope-expand-023",
+      "field": "context",
+      "finding": "Rewrite operation is clear but invitation content is absent."
+    }
+  ]
+}

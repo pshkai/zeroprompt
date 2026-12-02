@@ -1,0 +1,7 @@
+{
+  "profile_version": "illustrative-profiles-v1",
+  "policy_version": "illustrative-selection-v1",
+  "sha256": "2385440dd2c7b465b7368cb79bf773b526bb81f779efc8bd7df85c263352945b",
+  "created_date": "2026-11-28",
+  "note": "Versioned authored fixture snapshot; checksum detects accidental edits, not an authenticated signature."
+}

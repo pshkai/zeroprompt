@@ -1,0 +1,55 @@
+{
+  "status": "design_only_no_new_candidate_or_run",
+  "version": "scope-experiment-plan-1",
+  "date_local": "2026-11-29",
+  "timezone": "Asia/Bangkok",
+  "free_local_only": true,
+  "protected_components": [
+    "UI",
+    "original runtime",
+    "task classifier and training artifact",
+    "classifier thresholds",
+    "selector and profiles",
+    "frozen v3 inputs and results",
+    "all previous candidates and validation evidence"
+  ],
+  "future_comparators": [
+    "original runtime",
+    "candidate 0.4",
+    "compositional scope rules",
+    "compositional scope with auxiliary learned detector"
+  ],
+  "data_policy": {
+    "observed_batches": "diagnostic or explicitly declared training/development only",
+    "split_unit": "semantic/template family including paraphrases and contrast pairs",
+    "calibration": "training/development only, never fresh validation",
+    "fresh_batch": "author/review after candidate selection; freeze before first inference",
+    "label_review": "disclosed editorial review; no invented independent agreement"
+  },
+  "planned_validation_counts": {
+    "supported": 48,
+    "deferred_operation": 12,
+    "missing_operation_or_reference": 12,
+    "independent_cross_family_outputs": 12,
+    "unsupported": 12
+  },
+  "metrics": [
+    "guard action correctness",
+    "supported false blocks",
+    "challenge recall overall and by family",
+    "reason correctness overall and conditional on guard detection",
+    "question-target suitability with disclosed editorial review",
+    "classifier rescues of guard misses",
+    "final correctness and supported coverage",
+    "errors and fallback rate"
+  ],
+  "screen": {
+    "challenge_guard_recall_min": 0.75,
+    "each_challenge_family_guard_recall_min": 0.75,
+    "new_supported_guard_blocks_vs_original_max": 0,
+    "full_correct_at_least_original": true,
+    "full_supported_correct_at_least_original": true,
+    "execution_errors_max": 0
+  },
+  "note": "Prospective development screen, not statistical proof or authorization to integrate. Counts and criteria fixed before inference; report all failures and all configurations. Reason/question metrics are diagnostic in this first design, with no claimed validated threshold. No fresh cases authored or predictions generated in this package."
+}

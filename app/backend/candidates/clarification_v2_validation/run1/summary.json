@@ -1,0 +1,134 @@
+{
+  "kind": "separate_development_validation_not_final_evaluation",
+  "finished_at_utc": "2026-11-28T16:46:07.760684+00:00",
+  "pre_binding": {
+    "cases_sha256": "cf49919383b5e585387020e3fc85d112e411fd4c19569b37e1eedd0ea85548ae",
+    "candidate_manifest_sha256": "2553e9f2240ee4f25eb7f2ca21c38d3dc51d52ca18efde3760b91f88ca8154a3",
+    "frozen_manifest_sha256": "ae858e0b8dc2263e4bd93ecb4e4689e961bbea187f88c0de77675f259c0ce766",
+    "results_manifest_sha256": "7efb59004af33e9f964d0e6773da43be5fd9290ef73de7f5327ceb9d14c63f5c"
+  },
+  "post_binding": {
+    "cases_sha256": "cf49919383b5e585387020e3fc85d112e411fd4c19569b37e1eedd0ea85548ae",
+    "candidate_manifest_sha256": "2553e9f2240ee4f25eb7f2ca21c38d3dc51d52ca18efde3760b91f88ca8154a3",
+    "frozen_manifest_sha256": "ae858e0b8dc2263e4bd93ecb4e4689e961bbea187f88c0de77675f259c0ce766",
+    "results_manifest_sha256": "7efb59004af33e9f964d0e6773da43be5fd9290ef73de7f5327ceb9d14c63f5c"
+  },
+  "router_tuned": false,
+  "integrated": false,
+  "heldout_rerun": false,
+  "summary": {
+    "original": {
+      "guard_correct": 34,
+      "total": 64,
+      "challenge_guard_caught": 3,
+      "challenges": 32,
+      "supported_guard_blocked": 1,
+      "supported": 32,
+      "full_correct": 47,
+      "full_supported_correct": 24,
+      "full_challenge_correct": 23,
+      "errors": 0,
+      "by_category": {
+        "ambiguous": {
+          "n": 16,
+          "guard_correct": 0,
+          "full_correct": 14
+        },
+        "coding": {
+          "n": 8,
+          "guard_correct": 8,
+          "full_correct": 6
+        },
+        "multiple_tasks": {
+          "n": 8,
+          "guard_correct": 1,
+          "full_correct": 3
+        },
+        "reasoning": {
+          "n": 8,
+          "guard_correct": 8,
+          "full_correct": 7
+        },
+        "summarization": {
+          "n": 8,
+          "guard_correct": 7,
+          "full_correct": 7
+        },
+        "unsupported": {
+          "n": 8,
+          "guard_correct": 2,
+          "full_correct": 6
+        },
+        "writing": {
+          "n": 8,
+          "guard_correct": 8,
+          "full_correct": 4
+        }
+      }
+    },
+    "candidate": {
+      "guard_correct": 41,
+      "total": 64,
+      "challenge_guard_caught": 16,
+      "challenges": 32,
+      "supported_guard_blocked": 7,
+      "supported": 32,
+      "full_correct": 48,
+      "full_supported_correct": 20,
+      "full_challenge_correct": 28,
+      "errors": 0,
+      "by_category": {
+        "ambiguous": {
+          "n": 16,
+          "guard_correct": 4,
+          "full_correct": 14
+        },
+        "coding": {
+          "n": 8,
+          "guard_correct": 7,
+          "full_correct": 5
+        },
+        "multiple_tasks": {
+          "n": 8,
+          "guard_correct": 5,
+          "full_correct": 6
+        },
+        "reasoning": {
+          "n": 8,
+          "guard_correct": 7,
+          "full_correct": 6
+        },
+        "summarization": {
+          "n": 8,
+          "guard_correct": 6,
+          "full_correct": 6
+        },
+        "unsupported": {
+          "n": 8,
+          "guard_correct": 7,
+          "full_correct": 8
+        },
+        "writing": {
+          "n": 8,
+          "guard_correct": 5,
+          "full_correct": 3
+        }
+      }
+    },
+    "new_supported_guard_blocks": [
+      "dv-001",
+      "dv-002",
+      "dv-007",
+      "dv-015",
+      "dv-020",
+      "dv-030"
+    ],
+    "screen": {
+      "recall_pass": false,
+      "new_blocks_pass": false,
+      "full_correct_pass": true,
+      "no_errors": true
+    },
+    "promotion_screen_passed": false
+  }
+}

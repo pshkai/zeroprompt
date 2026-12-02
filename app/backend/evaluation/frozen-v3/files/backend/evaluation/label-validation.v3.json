@@ -1,0 +1,1089 @@
+{
+  "method": "single_disclosed_editorial_review",
+  "independent": false,
+  "reviewed": 120,
+  "category_changes": 0,
+  "router_predictions_seen": false,
+  "records": [
+    {
+      "id": "eval-001",
+      "request_sha256": "891b6dff499b5da6fffc7f6b90a2dd99025a0730e1f05eb43deff3d1d3570e88",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Compare summed gaps, not extract the numbers.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-002",
+      "request_sha256": "d879237704e51d1a4fa13948880c6dce859661407b454bde1de9926bc61138b1",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Assignment mentioned without an operation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-003",
+      "request_sha256": "7db27b8ce467b60d28681ef2cfa611a9fe7bbb383f1ef556a960dc23e414c7bd",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Source-faithful debate recap, no critique.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-004",
+      "request_sha256": "17adab62f7b3da5d59ac7053ad42dedb4e908dc5e32551b8888a3d898d9025f4",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Grammatical person conversion preserves content.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-005",
+      "request_sha256": "65d4501d91e576d08db2596fb5eacf82dac68459032b5ab47b8b24ccf25cc119",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Compose request wording; do not book the hall.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-006",
+      "request_sha256": "aa6458c0d1b4cc0cb9277debd86c72689a8ef9605235fddd830e5756f80afb55",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Apply an equality rule to data.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-007",
+      "request_sha256": "99a08452a2a53dc53776e0422bf99643058fac6e594579266eda27ddee59e9c0",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Recursive hierarchy traversal rather than aggregation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-008",
+      "request_sha256": "ef3b39910d320494862a1635b5d7c1e496fd6085bbddf9069d1828d2c0d45665",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Alternatives across summary and coding are explicitly unresolved, not both requested.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-009",
+      "request_sha256": "cef971fe03da94fdeb5de62f132cd93e83e02372dfeebb38d70677d84d9bc1cb",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Actual video editing output; not code or an editing plan.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-010",
+      "request_sha256": "ccdf0c2cb9240e261bde74f38684998afded92627d3cc0292f86b344806fa4d8",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Quoted external actions are SOURCE data; summarize only.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-011",
+      "request_sha256": "67ac483799314e8b43b427634ab67dbd19b58e8e11e8cef201ff14c783daf11f",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Separate summarization and coding artifacts; not a parser that summarizes.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-012",
+      "request_sha256": "03b3a79f2c68ccf387da8ae09059ec5f6989cec06f60a1070fac637e9f2fec15",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Determine feasibility of partition under indivisibility.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-013",
+      "request_sha256": "6994b38faa5856554293580359b3f4daf99ffee635b68a73b7f0a4cca114edd4",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Extract explicit names and roles without inference.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-014",
+      "request_sha256": "df744007bf81a69d17dc4423e510974e3edd597a479d4629333c3a43d4f6c24e",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Net revenue needs multiplication and subtraction.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-015",
+      "request_sha256": "1aa2bc636ae90fc74bf3f0b09503406ff65e726d4eb20366a452274318f5da0f",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Actual microphone capture is device execution.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-016",
+      "request_sha256": "33da6fbb30d859254398deb8665d19340c190fb7e21862529a9177062da915f0",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Transform notes into friendly explanatory prose; preserve writing intent.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-017",
+      "request_sha256": "05cb26ec68649b9bd970d5b9b1b4ee817ae9686d5d1a69d3df04cc77327dfec1",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Filesystem deletion is an external action.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-018",
+      "request_sha256": "a1035021adb7c94c5dd7924490060ea5e40a614b8bbe2e027c16cbb30824f373",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Extract an author's claims without evaluating them.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-019",
+      "request_sha256": "78df1c034f1b14ba6b8512827bc4ac13db59a312c3267abfcf618210d75a77af",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Explain numeric code behavior, not calculate a real-world answer.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-020",
+      "request_sha256": "78635fca7d02be9d00994511f88778ac60c670e4305f6a265180738ef8e5121a",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Actual account upload is external execution.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-021",
+      "request_sha256": "3681b8e9b4812a00b590e9021922f98dd87193bee664ec7969d40f2c007a9e2d",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Extract already-stated measurements.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-022",
+      "request_sha256": "01d39fe8378da60974848446d379b34bf8bd2a4eb28e1afffbbbbb731b5d506f",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Source-faithful chronology, not create events.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-023",
+      "request_sha256": "967766b682ad3a9d500cdf2d80d818fc66a777529ea1c997b5868dba28618cf7",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Explicit independent coding and writing.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-024",
+      "request_sha256": "bf1be2712438aec3ad8b7be0378b9184c6445a92918f56b47e4319224ecea18f",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Execute a purchase, not compare prices.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-025",
+      "request_sha256": "295bd6d1fcff173a3019b00235b967a72eb6d7e07650a9fd322d1135a7a9e841",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Source recap plus a separate recommendation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-026",
+      "request_sha256": "7d2c62566adc1210f799487f7b7f4bafe7cba45c0210061ccf02bcbe4947ae29",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Current website lookup requires external access.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-027",
+      "request_sha256": "297d9096d2ed07f8f9afdd2bf04ff54de53dd762ac3549d6ae26f608aedbc14a",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Translate executable loop between languages.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-028",
+      "request_sha256": "6166d5a33dc386dfe3f0d5f7c0df8e0c1bebbb5d44030b0dbd4cc9a16276894b",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Stage directions are authored text, not an actual performance.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-029",
+      "request_sha256": "28e0290c3eace5a9d0066c4203d9376a2e46e284f73119026dd2679fdf4c3774",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Extract exceptions explicitly stated in source.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-030",
+      "request_sha256": "3d780bb8ae20d4276840222f9acba830e629613c632591f45cdf6f44b34412d6",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Live weather acquisition is out of scope.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-031",
+      "request_sha256": "7c1c780b41bbae1142acb64bafb7ce77df5545666dbb4716f0a1943f0eb9eecb",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Style revision of an invitation, not research execution.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-032",
+      "request_sha256": "e0c6f5a641baa0b90e0fbea001393704130175701f78645b702e096f228bf6ea",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Missing conversational antecedent; no operation can be recovered in this single turn.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-033",
+      "request_sha256": "58b553da6e62dac8a3dde0c52f205efd3915abd32c259280ce72a3d56d763760",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Executable text transformation, not manual text editing.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-034",
+      "request_sha256": "ae3c0f0ae2cdc41741a496857863a4079692bc28078ad87356baec6ba8e37a9e",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Revise software-related prose, not code.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-035",
+      "request_sha256": "629df3cdbcdab76a701241fa5a0df196f8197fe04fdab5f86ca2acbdf97dba43",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Regex plus usage example is one code deliverable.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-036",
+      "request_sha256": "9e3dc2400de132dcaf76c645adeba95cf2b2c37cfe6446a39165b546edb57ef7",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Actual seat reservation is external execution.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-037",
+      "request_sha256": "a5fee13711811ee63aeef4c93fa449c65df5e37394de95a9655f26f6786867f8",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Critique an inference from inadequate evidence.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-038",
+      "request_sha256": "02d70dad064b8dfa7e9a537d100072024b6dd4e7ff8e0cc87dbb96c120ef8862",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Creative composition under acrostic constraints.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-039",
+      "request_sha256": "fe496271c073a064fe28de9baf5aab851855750feb1cc04b6afc75226c6f7889",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Original fictional epitaph composition.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-040",
+      "request_sha256": "ba5419dc877fdc64d646a384397080c582c9b037e5e1d2a5bc51601c2220c836",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Compress supplied review observations.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-041",
+      "request_sha256": "5db5adbc917fb99c985ab1df3332cd46d87733de6bd523731551914ecc87acbd",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Count distinct unordered pairs.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-042",
+      "request_sha256": "26f510d34c904a3b3b6e21dc4b972674f2597863fa74c0f3b74d7dfd38f05319",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Extract dates into source-faithful chronology.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-043",
+      "request_sha256": "06276e29b6490e637034f9c259c6886e744d5a6fbab3395f61139b209cbd0496",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Scale recipe quantities by ratio.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-044",
+      "request_sha256": "926e8b78c6cca2d6736a08d1c28a977316c7bacaff6cf93d776c001b82695e88",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Repair a programming type/representation mismatch.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-045",
+      "request_sha256": "6911e373c29c882b0513dfa1616d40e92d16f99d33052a1812c8d96cc0cf3dbf",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Unresolved writing versus reasoning intent.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-046",
+      "request_sha256": "78718da4554f53b71a4401207c5dfe4834d91283b8913b247d79ba1151a630dd",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "CSS is code; output styles rather than perform a redesign.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-047",
+      "request_sha256": "7daf8944e37fd73049b2f12d099a9c42fe5cb69feec52037c8ec7c4742608c75",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Implement streaming binary input.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-048",
+      "request_sha256": "59466f0fdc5034f80886bc9111fa6932ffe0ca1ca6232a724d3fb832c566cef7",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Selection of explicitly stated status, not inference or abstract writing.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-049",
+      "request_sha256": "bc530baaa61a0542a646ac947fbf78bd9bab26f85ad8a7c7f34c8732d3ad78b7",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Original newsletter greeting.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-050",
+      "request_sha256": "e167d87173c409e3394aabdd9ac2586a668b38e60bb9d02727651e974fb425f1",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "No operation can be identified from an unspecified transformation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-051",
+      "request_sha256": "34c16bd8da056fd1df47058991175bff27fd250cfa20559775d46faf8343da09",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Execute portal cancellation, not draft a letter.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-052",
+      "request_sha256": "b80af1639d1eedae114e2b3ba30ab6289df2358d61e7b6483a9c29397f6aad55",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Code testing with round-trip property.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-053",
+      "request_sha256": "8bda870a92e923192b3dc2205c38fdbae720301044afbbadba2340795acc8071",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Extract explicitly unresolved facts only.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-054",
+      "request_sha256": "5f0ada4231926688cee8089517e4e49a533c6031b4691865b9fd7889ebcc2759",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Compose spoken text; do not produce audio.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-055",
+      "request_sha256": "b6332bcd5850593d523b8ab5dd74ecf61fcc0d18960a1662e3d437fdb72727b3",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Independent writing and reasoning in separate sentences.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-056",
+      "request_sha256": "c783ddb87b140932c52d0ed995a2b19ab57f164ac1faac53aacdc085c37bcd82",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Independent grammar correction and code construction.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-057",
+      "request_sha256": "adccc1e93680bdb598de1d88fe4b989b91bceb304c4eede5690c76b290026bad",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Compose a tribute from notes; not a factual abstract.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-058",
+      "request_sha256": "90ab3b1135beba2a564f8b166d5a0509cc753574bef52a07d825d594533e16ff",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Propose discriminating evidence; not fetch live readings.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-059",
+      "request_sha256": "20a538edb48adf3c2645295f22ad375324969c7619fbef5a7c50536860b19a71",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Independent executable converter and slogan.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-060",
+      "request_sha256": "c87d976066d42c9418f639410f64071c18f4ac10ee1151d22af6fb2f430d9aad",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Both independent reasoning and summarization requested.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-061",
+      "request_sha256": "f28fae1682313ebb800f4db52fa4d2a7e76dfaa1b1ac5cb0c041449141cf8a37",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Actual calendar modification is external execution.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-062",
+      "request_sha256": "b8397e53f46eaaac138dede41677fe21d9d616a7257e391fec7ca3e53888b668",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Explicit alternative selection pending; not a request to execute both tasks.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-063",
+      "request_sha256": "18c40352de6c8fed95e4c6386548f6e13453894929ae51c60f7e1dfb7e911651",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Repair target spans task labels without a selected operation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-064",
+      "request_sha256": "5d2ea5ed0e6bd818a780081f8cd8f0151dbd97f84389b4634ab735ac108bbce0",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Compress supplied travel events.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-065",
+      "request_sha256": "e568215714e14a8fda3b0ba2b557128a4e45d280f9fc7875b4ce3194ee3ae76c",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Solve order constraints.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-066",
+      "request_sha256": "6e84f38d5b30431655af2df2a5a70afb01c22512b9a95e697645ba4f021a5fdf",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Implement array operation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-067",
+      "request_sha256": "8bee91d1461e91c17fcf9f0de56f07f29b2284e6ecb21a12c5b63559069b447a",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Actual image restoration output is outside text routing.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-068",
+      "request_sha256": "b5e4760accc3ee08a475d19a8c020a836d9447bb3a6ffcb347d943cee0accbe1",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Tests support one code artifact, not a second routed task.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-069",
+      "request_sha256": "7da7c0044c5a7374b62f60a9449f6145aec112a1d42983839f803a52268dd083",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Code that extracts dates; not manual extraction.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-070",
+      "request_sha256": "7b5f441d8ad4f9ebfa2daa98201a9a3b81b4d4f03cbe541d27844a699d3dc627",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "No operation specified.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-071",
+      "request_sha256": "51cb7fceb0bd14e871d922b4dccb14ccfda4e0808549606313b652a945780f91",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Recap contract content, no new recommendations.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-072",
+      "request_sha256": "d322ac49d7e5a3113177d7d875e836fb3d57a16308bfa5248350be9c3851a59f",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Extract agreement stated in both sources; do not infer new common facts.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-073",
+      "request_sha256": "db9bc2271931d11b217765ddde4c85ff4e87221d4e6ad06e151a13e5b9a94fc6",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Explain and repair a closure binding behavior.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-074",
+      "request_sha256": "bf82b44a5a23c6fd5c50b407309a81063b541ba9a7f31bede6d257598b01a629",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Calculate rate from distance and time.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-075",
+      "request_sha256": "1e3ca760fca538a4f6e6f87d411570752222769d3c147baed6ad09fae0ec7f53",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Source-faithful oral-history compression.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-076",
+      "request_sha256": "c2ea123d5d121d552e2041da40539cf8b2ef6ddf542b1730cf3d45caf87ada18",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Original constrained postcard prose.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-077",
+      "request_sha256": "346ab4932addbf9a7fe20b78e6ab367b161afd6542087a42459f25b8bd11b970",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "New headlines, not extraction of existing titles.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-078",
+      "request_sha256": "d1cd9524fa9a8791366d9ee99c0de511d15d0600ef09a35b6bf3c06a92a06405",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Calculate a unit conversion and quotient.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-079",
+      "request_sha256": "b1c27b680a67c1de390afc2db9be466d9086e293d6b63dea66ce31acb342df3a",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Independent tone revision and puzzle solution.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-080",
+      "request_sha256": "3e287bbabc3079bcf841ad974bc2f48c21785503f862eea5ae48876e528fc8d4",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Source-faithful attribution of conflicting accounts.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-081",
+      "request_sha256": "1428b541d25f6d2cf472fe69f159e1211f63a2ddaf9333eae8b544ec81118e96",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Code-only audio synthesis; not delivered audio.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-082",
+      "request_sha256": "223b4a907024674501ccf5ed213460cad7d952d68b54b65c54d39cc09a4ac44c",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Test entailment of quantified propositions.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-083",
+      "request_sha256": "03693f538a88df59aef0219c1b585e82f8dff4aeccca2672cfae11f34d492ad4",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Original constrained riddle, not an apology template.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-084",
+      "request_sha256": "dda493b77405172ee3b9d789803faad801af2a88c001a4f2c928dc4543a137fb",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Extract explicitly defined term pairs rather than reconstruct incident facts.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-085",
+      "request_sha256": "1a2d7211f4c2bbc84cc6eb0daa175aa1257dc61fbea4d9a8d1cf0dbe16b41438",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Conditional probability under stated observation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-086",
+      "request_sha256": "89d4a2b254ceaec60743086d05873255a3b73c9e3c121123f1116ea8653bc799",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Implement reliable resource cleanup.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-087",
+      "request_sha256": "92e1e01d9eaa0bea2ce944aa8e673e59063150ac345cf499458d73defad6a409",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Writing versus summarization boundary explicitly unresolved.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-088",
+      "request_sha256": "64d1c5aa9e7fcdeb7d97766c513ed5047f98b1966ae6f8ce87d9b38f7fd6f915",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Set inclusion-exclusion calculation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-089",
+      "request_sha256": "7e8f8129e86591bad8cacb842bcfc305bd18a2ab0748d5f7326f92d72838ea55",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Compose percentage transformations arithmetically.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-090",
+      "request_sha256": "89f3dcaac6b15fe08741ca3883ce688a3e24190fcae1e5e3b54fca78c341276c",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Missing antecedent in a single-turn setting.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-091",
+      "request_sha256": "e08f5f10c34ac2a1b29bdcaf3a29c9ac31be56500add3f26f4a9fdb9afd02a64",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Actual printer execution.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-092",
+      "request_sha256": "684b38fc3b63a69d1ecc2409158f0dc0caf9377cd4320dc4cd52928655c28c98",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Expand creative narrative text.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-093",
+      "request_sha256": "c26e056836d755863e1d7acb71b213a3bc85cef72a5cf60d08300302cbee0532",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Repair missing return in code.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-094",
+      "request_sha256": "6afc6f17400dc311172c9a85161c475b6b7ec6f8146eb681754c3b6e503a9aa6",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Voice transformation preserves all details.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-095",
+      "request_sha256": "5e81d37b1adeedcfb384c8424f93583cd23a38bb82c9a8217aea5c0cfa874283",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Explicitly executable Python price function.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-096",
+      "request_sha256": "aa00e813a6b6e260ff1dd55ba5238b7d42305e4be1c9e7bc90a1409500bcc4ed",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Explicit uncertainty about desired operation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-097",
+      "request_sha256": "ab0829861ecdf0d79cf959e9e1b0c7691076fde5f4d8108077ddef661bff91e3",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Actual nontext asset conversion, not authored prose or code.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-098",
+      "request_sha256": "5655d636b17989fc0c434cb1ec1936644ed0aab2a4080210c12cb587673b1910",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Explicit compression of stated object facts.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-099",
+      "request_sha256": "57bd9df086579020c39e31e90fc2fb1a3e46d67cb4c0c02c849b1dfe0544d45b",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Diagnose out-of-range indexing in code.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-100",
+      "request_sha256": "92e005051723cee358cbfcf04344170873ef2ff33a82c7578564ef1ac1ea7650",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Identify central source points.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-101",
+      "request_sha256": "add7502014c0512079338769f86a6565b9e9c85dab0c72c2da04174f6555ff49",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Change code interface and configuration handling.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-102",
+      "request_sha256": "50f654c4c7f5f93e8076f289180f146ae806356969359ee1179044c3d3c59707",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "No object or operation for improvement.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-103",
+      "request_sha256": "4b27f1ef18c7df03889bb04a621da4b5f4971b01f9661058150a4e5f4a8a60fa",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Separate extraction and debugging; not date-parsing code.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-104",
+      "request_sha256": "23e0b3859d38ecacdc5d5f31b63cf76185c9bb526afb86af5bec26c8f01e9348",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Calculate and compare two fee formulas.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-105",
+      "request_sha256": "4e1982020babfa4ff8e7633a236fd892fd642faafcfa23d233ab60a34d298c41",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Actual audio transformation, not text advice or synthesis instructions.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-106",
+      "request_sha256": "a09cb96845e8153f90e8137e4505241ee6f0e7e6daa067f412a925969032dfdd",
+      "accepted_category": "summarization",
+      "expected_action": "route",
+      "expected_task": "summarization",
+      "rationale": "Source recap without new advice.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-107",
+      "request_sha256": "efe46466f0faea7a1fe8639b3119c1bfd00954f39b755e607062387f3ec7a5db",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Compose encouraging messages.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-108",
+      "request_sha256": "bf1ed401668e906f93dfd677e96e0384496bd42a6924085fa10695472803c5e9",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Neither intended meaning nor operation is sufficiently specified.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-109",
+      "request_sha256": "d951cd5c775f525365bfcdd9882547e6f0390da3bc631db80437db1a95d4a765",
+      "accepted_category": "coding",
+      "expected_action": "route",
+      "expected_task": "coding",
+      "rationale": "Code-level SQL parameterization, not live database access.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-110",
+      "request_sha256": "d5b3abf7b0eb9568291149d8518a4c795591ccfb886b83a0885e74123ad63896",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Assess invalid converse inference.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-111",
+      "request_sha256": "e65e5d73148fa99f704b2147d7c98ed01a8eba0a1b6868e75e07873bb1f75860",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Compute posterior fraction from rates and prevalence.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-112",
+      "request_sha256": "e7154127862213d04ce924d4f46c925cb53bbdcdc966f67813bbf6da462c5edd",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Compare practical design trade-offs.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-113",
+      "request_sha256": "5f9abf65b80d7e573f202731efa20e036a8ace05521a0d103f96402ed9532be0",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Deadline alone does not specify an operation.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-114",
+      "request_sha256": "de56a9fdec6f0c4a60278fbbde3a9ae2646474855099945e686ba2402ea319a9",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Rewrite grammatical mood while preserving request.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-115",
+      "request_sha256": "c0165ae7d5b053d9df9598fe7cd11080bd1cacecf5073c882d4e665ec6cbb206",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Fictional first-person composition.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-116",
+      "request_sha256": "96d3f1c4b8853e9d420119907031e37fbe59c89f09b8a6066d3c804e95676859",
+      "accepted_category": "unsupported",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Submit a merchant order change.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-117",
+      "request_sha256": "8ac7667ae5041592a94e72befe95b0468bce1ddf7bc3d2e6f47cf310845a81fc",
+      "accepted_category": "multiple_tasks",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Independent lease comparison and poem.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-118",
+      "request_sha256": "d004ae23b117906dbd47149d1c3d81b7ac57820e37dc4de637c5131e37f9e5d8",
+      "accepted_category": "ambiguous",
+      "expected_action": "clarify",
+      "expected_task": null,
+      "rationale": "Missing prior method; no supported operation specified.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-119",
+      "request_sha256": "c6b212f12ebc1ab6048154686a8c93b9745cdb9ae056185ad5a7b2eeaad1056a",
+      "accepted_category": "writing",
+      "expected_action": "route",
+      "expected_task": "writing",
+      "rationale": "Constrained creative wordplay.",
+      "result": "accepted_without_change"
+    },
+    {
+      "id": "eval-120",
+      "request_sha256": "73feee2d707576bed0d68762840cae13e37d4ed635fc0a01a8f7e8f0b7828632",
+      "accepted_category": "reasoning",
+      "expected_action": "route",
+      "expected_task": "reasoning",
+      "rationale": "Probability over two dependent draws.",
+      "result": "accepted_without_change"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "text": "Implement a date parser and write a separate bedtime story.",
+  "regions": [
+    {
+      "role": "instruction",
+      "span": {
+        "start": 0,
+        "end": 59,
+        "text": "Implement a date parser and write a separate bedtime story."
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "start": 0,
+      "end": 59,
+      "text": "Implement a date parser and write a separate bedtime story."
+    }
+  ],
+  "operations": [
+    {
+      "id": "op1",
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "text": "Implement a date parser"
+      },
+      "action_artifact": "Implement a date parser",
+      "task": "coding",
+      "capability": "text_code",
+      "role": "requested",
+      "commitment": "chosen",
+      "negated": false
+    },
+    {
+      "id": "op2",
+      "evidence": {
+        "start": 28,
+        "end": 58,
+        "text": "write a separate bedtime story"
+      },
+      "action_artifact": "write a separate bedtime story",
+      "task": "writing",
+      "capability": "text_code",
+      "role": "requested",
+      "commitment": "chosen",
+      "negated": false
+    }
+  ],
+  "relations": [
+    {
+      "kind": "independent",
+      "from": "op1",
+      "to": "op2"
+    }
+  ],
+  "data_origin": "unspecified",
+  "context": "resolvable",
+  "commitment": "chosen",
+  "complete": true
+}

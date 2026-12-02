@@ -1,0 +1,14 @@
+{
+  "version": "evaluation-harness-v1",
+  "purpose": "Prepared before any held-out predictions",
+  "frozen_manifest_sha256": "ae858e0b8dc2263e4bd93ecb4e4689e961bbea187f88c0de77675f259c0ce766",
+  "files_sha256": {
+    "baselines.py": "d25ec06089ccbdc10860506e506469d0dda7f3be63ad05b9b0f8cdc338552f08",
+    "integrity.py": "ee3c14338217a923c6bd8cdc2047311fd2c1d999a014e2b47bc2bd251cac924c",
+    "metrics.py": "0a66f1425f9b6bcbd0d800e85e5339c9366248e7952d9ab6f142b70a2eb40cb1",
+    "oracle.py": "ff6b452bbf7208fa6aec06d1348a533345a5f8f132aa79fb2a32850d34475a1c",
+    "runner.py": "346e764d556d9aaa3c6739cc09cc0aea8aa10cbf1f3ccd2674c332524c1a2a71",
+    "selector-scenarios.json": "22b1fe336269fa2c62e26647970ca12a33681cae08ab2111e758b32b5db189cf",
+    "test_harness.py": "3353118236342c828661ce65f48a61621423d411d544ca107cb2f1373eb55c53"
+  }
+}

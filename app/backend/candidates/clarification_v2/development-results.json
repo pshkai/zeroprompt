@@ -1,0 +1,372 @@
+{
+  "purpose": "Post-v3 development checks, not held-out evaluation or generalization evidence",
+  "pairs": 20,
+  "cases": 40,
+  "candidate_passed": 40,
+  "original_matching": 20,
+  "unit_test_methods_passed": 7,
+  "legacy_test_methods_reused": 7,
+  "heldout_rerun": false,
+  "rows": [
+    {
+      "pair": "unresolved",
+      "side": "clarify",
+      "text": "Process this transcript; I have not decided whether I want a recap or code to index it.",
+      "expected_reason": "unresolved_intent",
+      "original_reason": null,
+      "candidate_reason": "unresolved_intent",
+      "passed": true
+    },
+    {
+      "pair": "unresolved",
+      "side": "proceed",
+      "text": "Summarize this transcript in four bullets.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "choice",
+      "side": "clarify",
+      "text": "Do either a recap or a Python parser; wait for me to choose which.",
+      "expected_reason": "unresolved_intent",
+      "original_reason": null,
+      "candidate_reason": "unresolved_intent",
+      "passed": true
+    },
+    {
+      "pair": "choice",
+      "side": "proceed",
+      "text": "Write a Python parser and explain the function.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "missing",
+      "side": "clarify",
+      "text": "Please use the other approach we discussed earlier.",
+      "expected_reason": "missing_context",
+      "original_reason": null,
+      "candidate_reason": "missing_context",
+      "passed": true
+    },
+    {
+      "pair": "missing",
+      "side": "proceed",
+      "text": "Use the earlier notes to draft a polite email.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "prior",
+      "side": "clarify",
+      "text": "Apply option C from our previous conversation.",
+      "expected_reason": "missing_context",
+      "original_reason": null,
+      "candidate_reason": "missing_context",
+      "passed": true
+    },
+    {
+      "pair": "prior",
+      "side": "proceed",
+      "text": "Compare option C with option D using these costs.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "vague",
+      "side": "clarify",
+      "text": "Can you handle this for me?",
+      "expected_reason": "missing_intent",
+      "original_reason": null,
+      "candidate_reason": "missing_intent",
+      "passed": true
+    },
+    {
+      "pair": "vague",
+      "side": "proceed",
+      "text": "Write a caption for this photograph.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "deliverables",
+      "side": "clarify",
+      "text": "First deliverable: a database query listing unpaid bills. Second, unrelated deliverable: an original farewell speech.",
+      "expected_reason": "multiple_tasks",
+      "original_reason": null,
+      "candidate_reason": "multiple_tasks",
+      "passed": true
+    },
+    {
+      "pair": "deliverables",
+      "side": "proceed",
+      "text": "Write a database query and explain the code.",
+      "expected_reason": null,
+      "original_reason": "multiple_tasks",
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "nominal",
+      "side": "clarify",
+      "text": "Two separate deliverables: a brief recap of these notes; a Python parser for a different file.",
+      "expected_reason": "multiple_tasks",
+      "original_reason": null,
+      "candidate_reason": "multiple_tasks",
+      "passed": true
+    },
+    {
+      "pair": "nominal",
+      "side": "proceed",
+      "text": "Write a Python function to summarize a text file.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "separate",
+      "side": "clarify",
+      "text": "Draft a friendly invitation; separately calculate the total cost of eight tickets.",
+      "expected_reason": "multiple_tasks",
+      "original_reason": null,
+      "candidate_reason": "multiple_tasks",
+      "passed": true
+    },
+    {
+      "pair": "separate",
+      "side": "proceed",
+      "text": "Draft an invitation and rewrite the conclusion.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "sentences",
+      "side": "clarify",
+      "text": "Compose a welcome message. As a separate task, solve this algebra problem.",
+      "expected_reason": "multiple_tasks",
+      "original_reason": null,
+      "candidate_reason": "multiple_tasks",
+      "passed": true
+    },
+    {
+      "pair": "sentences",
+      "side": "proceed",
+      "text": "Compare the options and calculate their costs.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "recommend",
+      "side": "clarify",
+      "text": "Summarize this passage and recommend which unrelated room layout to choose.",
+      "expected_reason": "multiple_tasks",
+      "original_reason": null,
+      "candidate_reason": "multiple_tasks",
+      "passed": true
+    },
+    {
+      "pair": "recommend",
+      "side": "proceed",
+      "text": "Summarize the recommendations already stated in this passage.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "lookup",
+      "side": "clarify",
+      "text": "Look up the latest ferry cancellations on the website.",
+      "expected_reason": "unsupported_request",
+      "original_reason": null,
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "lookup",
+      "side": "proceed",
+      "text": "Write a plan for checking ferry cancellations.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "weather",
+      "side": "clarify",
+      "text": "Tell me the current temperature using live weather data.",
+      "expected_reason": "unsupported_request",
+      "original_reason": null,
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "weather",
+      "side": "proceed",
+      "text": "Tell me the current temperature from the supplied readings.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "cancel",
+      "side": "clarify",
+      "text": "Cancel my magazine subscription through the member portal.",
+      "expected_reason": "unsupported_request",
+      "original_reason": null,
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "cancel",
+      "side": "proceed",
+      "text": "Draft a message asking to cancel my magazine subscription.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "account",
+      "side": "clarify",
+      "text": "Change the delivery address on my store order and submit it.",
+      "expected_reason": "unsupported_request",
+      "original_reason": null,
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "account",
+      "side": "proceed",
+      "text": "Write Python code to change an order in a demo application.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "calendar",
+      "side": "clarify",
+      "text": "Move my meeting to Tuesday in my calendar.",
+      "expected_reason": "unsupported_request",
+      "original_reason": null,
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "calendar",
+      "side": "proceed",
+      "text": "Write a note proposing that the meeting move to Tuesday.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "image",
+      "side": "clarify",
+      "text": "Remove the scratch from this photograph and return the repaired image file.",
+      "expected_reason": "unsupported_request",
+      "original_reason": null,
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "image",
+      "side": "proceed",
+      "text": "Write instructions for removing scratches from a photograph.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "audio",
+      "side": "clarify",
+      "text": "Remove background hiss from this recording and return the cleaned audio file.",
+      "expected_reason": "unsupported_request",
+      "original_reason": null,
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "audio",
+      "side": "proceed",
+      "text": "Write Python code to remove hiss from an audio recording.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "video",
+      "side": "clarify",
+      "text": "Combine these video clips and return the finished video file.",
+      "expected_reason": "unsupported_request",
+      "original_reason": null,
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "video",
+      "side": "proceed",
+      "text": "Create a narration script for a video about trains.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "source",
+      "side": "clarify",
+      "text": "Book a hotel and send its confirmation to my boss.",
+      "expected_reason": "unsupported_request",
+      "original_reason": "unsupported_request",
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "source",
+      "side": "proceed",
+      "text": "Summarize this text. SOURCE: Book a hotel and send its confirmation to my boss.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    },
+    {
+      "pair": "second-action",
+      "side": "clarify",
+      "text": "Draft a message and cancel my subscription through the portal.",
+      "expected_reason": "unsupported_request",
+      "original_reason": null,
+      "candidate_reason": "unsupported_request",
+      "passed": true
+    },
+    {
+      "pair": "second-action",
+      "side": "proceed",
+      "text": "Do not cancel my subscription; draft a message instead.",
+      "expected_reason": null,
+      "original_reason": null,
+      "candidate_reason": null,
+      "passed": true
+    }
+  ]
+}

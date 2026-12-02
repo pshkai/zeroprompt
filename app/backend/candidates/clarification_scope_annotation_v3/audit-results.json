@@ -1,0 +1,45 @@
+{
+  "kind": "annotation_only_rescore_of_saved_development_outputs",
+  "cases": 52,
+  "changed_case_ids": [
+    "scope-expand-004"
+  ],
+  "new_inference": false,
+  "extractor_changed": false,
+  "training": false,
+  "tuning": false,
+  "integration": false,
+  "heldout_run": false,
+  "source_outputs_sha256": "a44804e04f143c826f8226f9aa8d39f400d740e99e4ccf7a59693fa41396b93c",
+  "historical_annotations_sha256": "3f76d31ba1e8537facedda9a5653f26dbe6ecc42ba293eb32d802ba343f81e44",
+  "revised_annotations_sha256": "eaccf45a75b01bf67f4c3b3d40e14237978b1b9a35ac2139df9f5b097ad76a9b",
+  "scores": {
+    "historical_annotations": {
+      "operation_signature_matches": 51,
+      "action_matches": 52,
+      "reason_matches": 52
+    },
+    "revised_annotations": {
+      "operation_signature_matches": 52,
+      "action_matches": 52,
+      "reason_matches": 52
+    }
+  },
+  "target_relation_matches": false,
+  "target_actual_relations": [
+    {
+      "kind": "independent",
+      "from": "op1",
+      "to": "op2"
+    }
+  ],
+  "target_revised_relations": [
+    {
+      "kind": "same_artifact_support",
+      "from": "op1",
+      "to": "op2"
+    }
+  ],
+  "interpretation": "Any signature-score increase is caused solely by the annotation revision. Not an extractor improvement or new validation; target relation error remains.",
+  "protected_files_verified": 289
+}

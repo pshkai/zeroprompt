@@ -1,0 +1,14 @@
+{
+  "run": "heldout-v3-run1",
+  "frozen_manifest_sha256": "ae858e0b8dc2263e4bd93ecb4e4689e961bbea187f88c0de77675f259c0ce766",
+  "harness_manifest_sha256": "f36f389ddc4888165dbac7ddf9cc973e7c5284c0cfc741a3519024f14a87d088",
+  "files_sha256": {
+    "metadata.json": "cd33398ea567c887a3750db70d227827960380fbbbed90606e1abc434e92c08f",
+    "raw.jsonl": "fab0fe1a1271818a4e3778e272dad8c47d8ce57c75a124b6bfee9fe42d758a5f",
+    "summary.json": "fcad7c3d873c31e416315dba110828231676765d7eb2462e10712ed651eb1143",
+    "timing.json": "2d775cb5925eebd46b3e3140346b3cca0dc27f82938a5f6efb5d74f4eb92db5e",
+    "selector-results.json": "e40ebd0ea05adf81c8d411c0046e8464d010ab5a72496f260cf2b6e5fe66c288",
+    "RESULTS.md": "76fdd520ea70083348fe431816c1d09ce083c427aa727c4f7cf94d16b479c9ba",
+    "results-audit.json": "7b132c9a7824f4b598ff50310e65d979bae94d761b2729a384dfc231a6263b68"
+  }
+}

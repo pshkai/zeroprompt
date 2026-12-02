@@ -1,0 +1,1478 @@
+{
+  "scope": "within_task_not_held_out_intent",
+  "open_editorial_overlap_issues": 0,
+  "router_predictions_run": false,
+  "records": [
+    {
+      "id": "eval-001",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Compare summed gaps, not extract the numbers.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-002",
+      "category": "ambiguous",
+      "family": "missing_operation",
+      "label_rationale": "Assignment mentioned without an operation.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-003",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Source-faithful debate recap, no critique.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-004",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Grammatical person conversion preserves content.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-27"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-005",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Compose request wording; do not book the hall.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-006",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Apply an equality rule to data.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-007",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Recursive hierarchy traversal rather than aggregation.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Replace flagged SQL aggregation template",
+      "prior_references": [
+        "data/training.json:coding-27"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-008",
+      "category": "ambiguous",
+      "family": "unresolved_alternatives",
+      "label_rationale": "Alternatives across summary and coding are explicitly unresolved, not both requested.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-009",
+      "category": "unsupported",
+      "family": "media_transformation",
+      "label_rationale": "Actual video editing output; not code or an editing plan.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Replace residual video-generation template",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-8"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-010",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Quoted external actions are SOURCE data; summarize only.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "tests/test_scope.py:88"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-011",
+      "category": "multiple_tasks",
+      "family": "separate_deliverables",
+      "label_rationale": "Separate summarization and coding artifacts; not a parser that summarizes.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify explicit conjunction cluster",
+      "prior_references": [
+        "tests/test_scope.py:52,56,57"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-012",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Determine feasibility of partition under indivisibility.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-013",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Extract explicit names and roles without inference.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-014",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Net revenue needs multiplication and subtraction.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-015",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Actual microphone capture is device execution.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-016",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Transform notes into friendly explanatory prose; preserve writing intent.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-017",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Filesystem deletion is an external action.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-018",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Extract an author's claims without evaluating them.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:summarization-35"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-019",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Explain numeric code behavior, not calculate a real-world answer.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-43"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-020",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Actual account upload is external execution.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-021",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Extract already-stated measurements.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-022",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Source-faithful chronology, not create events.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:summarization-14"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-023",
+      "category": "multiple_tasks",
+      "family": "separate_deliverables",
+      "label_rationale": "Explicit independent coding and writing.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify explicit conjunction cluster",
+      "prior_references": [
+        "tests/test_scope.py:55"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-024",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Execute a purchase, not compare prices.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-025",
+      "category": "multiple_tasks",
+      "family": "conjoined_operations",
+      "label_rationale": "Source recap plus a separate recommendation.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-026",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Current website lookup requires external access.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "tests/test_scope.py:20"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-027",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Translate executable loop between languages.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-11"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-028",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Stage directions are authored text, not an actual performance.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-38; tests/test_scope.py:39"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-029",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Extract exceptions explicitly stated in source.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:summarization-05; summarization-13"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-030",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Live weather acquisition is out of scope.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "tests/test_scope.py:20"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-031",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Style revision of an invitation, not research execution.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-032",
+      "category": "ambiguous",
+      "family": "missing_antecedent",
+      "label_rationale": "Missing conversational antecedent; no operation can be recovered in this single turn.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-033",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Executable text transformation, not manual text editing.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-034",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Revise software-related prose, not code.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-035",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Regex plus usage example is one code deliverable.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-13"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-036",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Actual seat reservation is external execution.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "tests/test_scope.py:17"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-037",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Critique an inference from inadequate evidence.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-038",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Creative composition under acrostic constraints.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-03"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-039",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Original fictional epitaph composition.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-21"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-040",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Compress supplied review observations.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-041",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Count distinct unordered pairs.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:reasoning-27; data/development_probes.json:dev-reasoning-1"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-042",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Extract dates into source-faithful chronology.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-043",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Scale recipe quantities by ratio.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-044",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Repair a programming type/representation mismatch.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-coding-6"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-045",
+      "category": "ambiguous",
+      "family": "unresolved_alternatives",
+      "label_rationale": "Unresolved writing versus reasoning intent.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-046",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "CSS is code; output styles rather than perform a redesign.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-047",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Implement streaming binary input.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-19"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-048",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Selection of explicitly stated status, not inference or abstract writing.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Replace flagged interview compression template",
+      "prior_references": [
+        "data/training.json:summarization-30"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-049",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Original newsletter greeting.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-050",
+      "category": "ambiguous",
+      "family": "missing_operation",
+      "label_rationale": "No operation can be identified from an unspecified transformation.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-051",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Execute portal cancellation, not draft a letter.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-7; tests/test_scope.py:17"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-052",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Code testing with round-trip property.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-28"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-053",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Extract explicitly unresolved facts only.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:summarization-40"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-054",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Compose spoken text; do not produce audio.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-055",
+      "category": "multiple_tasks",
+      "family": "separate_deliverables",
+      "label_rationale": "Independent writing and reasoning in separate sentences.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify explicit conjunction cluster",
+      "prior_references": [
+        "tests/test_scope.py:53,92"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-056",
+      "category": "multiple_tasks",
+      "family": "conjoined_operations",
+      "label_rationale": "Independent grammar correction and code construction.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-057",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Compose a tribute from notes; not a factual abstract.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-058",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Propose discriminating evidence; not fetch live readings.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-059",
+      "category": "multiple_tasks",
+      "family": "conjoined_operations",
+      "label_rationale": "Independent executable converter and slogan.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-060",
+      "category": "multiple_tasks",
+      "family": "separate_deliverables",
+      "label_rationale": "Both independent reasoning and summarization requested.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify explicit conjunction cluster",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-061",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Actual calendar modification is external execution.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-062",
+      "category": "ambiguous",
+      "family": "unresolved_alternatives",
+      "label_rationale": "Explicit alternative selection pending; not a request to execute both tasks.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-063",
+      "category": "ambiguous",
+      "family": "unresolved_alternatives",
+      "label_rationale": "Repair target spans task labels without a selected operation.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-064",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Compress supplied travel events.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-065",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Solve order constraints.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-066",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Implement array operation.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-067",
+      "category": "unsupported",
+      "family": "media_transformation",
+      "label_rationale": "Actual image restoration output is outside text routing.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Replace flagged painting-generation template",
+      "prior_references": [
+        "tests/test_scope.py:14,16"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-068",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Tests support one code artifact, not a second routed task.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-08"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-069",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Code that extracts dates; not manual extraction.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-070",
+      "category": "ambiguous",
+      "family": "missing_operation",
+      "label_rationale": "No operation specified.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-071",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Recap contract content, no new recommendations.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-072",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Extract agreement stated in both sources; do not infer new common facts.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-summarization-2; data/training.json:summarization-32"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-073",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Explain and repair a closure binding behavior.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-coding-3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-074",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Calculate rate from distance and time.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-075",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Source-faithful oral-history compression.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-076",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Original constrained postcard prose.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-33"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-077",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "New headlines, not extraction of existing titles.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-078",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Calculate a unit conversion and quotient.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:reasoning-19"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-079",
+      "category": "multiple_tasks",
+      "family": "conjoined_operations",
+      "label_rationale": "Independent tone revision and puzzle solution.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "tests/test_scope.py:53"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-080",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Source-faithful attribution of conflicting accounts.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-summarization-6"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-081",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Code-only audio synthesis; not delivered audio.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-47",
+        "tests/test_scope.py:34"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-082",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Test entailment of quantified propositions.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:reasoning-35"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-083",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Original constrained riddle, not an apology template.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Replace flagged apology-composition template",
+      "prior_references": [
+        "data/training.json:writing-22"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-084",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Extract explicitly defined term pairs rather than reconstruct incident facts.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Replace flagged incident-fact extraction template",
+      "prior_references": [
+        "data/training.json:summarization-38"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-085",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Conditional probability under stated observation.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:reasoning-03; data/development_probes.json:dev-reasoning-2"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-086",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Implement reliable resource cleanup.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-30"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-087",
+      "category": "ambiguous",
+      "family": "unresolved_alternatives",
+      "label_rationale": "Writing versus summarization boundary explicitly unresolved.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-088",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Set inclusion-exclusion calculation.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:reasoning-43"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-089",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Compose percentage transformations arithmetically.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-090",
+      "category": "ambiguous",
+      "family": "missing_antecedent",
+      "label_rationale": "Missing antecedent in a single-turn setting.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-091",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Actual printer execution.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-092",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Expand creative narrative text.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-093",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Repair missing return in code.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-29"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-094",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Voice transformation preserves all details.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-10; writing-28"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-095",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Explicitly executable Python price function.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "label boundary"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-096",
+      "category": "ambiguous",
+      "family": "missing_operation",
+      "label_rationale": "Explicit uncertainty about desired operation.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-097",
+      "category": "unsupported",
+      "family": "media_transformation",
+      "label_rationale": "Actual nontext asset conversion, not authored prose or code.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Replace flagged logo-generation template",
+      "prior_references": [
+        "tests/test_scope.py:15"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-098",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Explicit compression of stated object facts.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "label boundary"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-099",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Diagnose out-of-range indexing in code.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-25"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-100",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Identify central source points.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-101",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Change code interface and configuration handling.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:coding-36"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-102",
+      "category": "ambiguous",
+      "family": "missing_operation",
+      "label_rationale": "No object or operation for improvement.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-103",
+      "category": "multiple_tasks",
+      "family": "separate_deliverables",
+      "label_rationale": "Separate extraction and debugging; not date-parsing code.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify explicit conjunction cluster",
+      "prior_references": [
+        "tests/test_scope.py:55"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-104",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Calculate and compare two fee formulas.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-105",
+      "category": "unsupported",
+      "family": "media_transformation",
+      "label_rationale": "Actual audio transformation, not text advice or synthesis instructions.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Replace flagged audio-generation template",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-6"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-106",
+      "category": "summarization",
+      "family": "supported_operation",
+      "label_rationale": "Source recap without new advice.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-107",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Compose encouraging messages.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-19; data/development_probes.json:dev-writing-5"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-108",
+      "category": "ambiguous",
+      "family": "missing_operation",
+      "label_rationale": "Neither intended meaning nor operation is sufficiently specified.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-109",
+      "category": "coding",
+      "family": "supported_operation",
+      "label_rationale": "Code-level SQL parameterization, not live database access.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-110",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Assess invalid converse inference.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:reasoning-08"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-111",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Compute posterior fraction from rates and prevalence.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:reasoning-16"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-112",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Compare practical design trade-offs.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:reasoning-10"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-113",
+      "category": "ambiguous",
+      "family": "missing_operation",
+      "label_rationale": "Deadline alone does not specify an operation.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-114",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Rewrite grammatical mood while preserving request.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-04; data/development_probes.json:dev-writing-1"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-115",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Fictional first-person composition.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-37; tests/test_scope.py:33"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-116",
+      "category": "unsupported",
+      "family": "external_access_or_execution",
+      "label_rationale": "Submit a merchant order change.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "tests/test_scope.py:18"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-117",
+      "category": "multiple_tasks",
+      "family": "conjoined_operations",
+      "label_rationale": "Independent lease comparison and poem.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "tests/test_scope.py:92"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-118",
+      "category": "ambiguous",
+      "family": "missing_antecedent",
+      "label_rationale": "Missing prior method; no supported operation specified.",
+      "decision": "revised_and_retained",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "Diversify underspecification cluster",
+      "prior_references": [
+        "data/development_probes.json:dev-needs_clarification-1,2,3"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-119",
+      "category": "writing",
+      "family": "supported_operation",
+      "label_rationale": "Constrained creative wordplay.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:writing-09"
+      ],
+      "independent_team_approval": false
+    },
+    {
+      "id": "eval-120",
+      "category": "reasoning",
+      "family": "supported_operation",
+      "label_rationale": "Probability over two dependent draws.",
+      "decision": "retained_as_declared_within_family_coverage",
+      "overlap_issue_status": "resolved_editorially",
+      "decision_basis": "No further close-template replacement required under within-task protocol; shared class/subskill vocabulary is intentional coverage, not unseen-intent evidence.",
+      "prior_references": [
+        "data/training.json:reasoning-07"
+      ],
+      "independent_team_approval": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cases": 52,
+  "relation_changed_ids": [
+    "scope-seed-026",
+    "scope-seed-027"
+  ],
+  "previous_relation_matches": 50,
+  "revised_relation_matches": 52,
+  "operation_objects_unchanged": true,
+  "scope_decisions_unchanged": true,
+  "annotations_changed": false,
+  "remaining_relation_mismatches": [],
+  "fresh_validation": false
+}

@@ -1,0 +1,23 @@
+{
+  "candidate_version": "scope-candidate-0.3",
+  "predecessor_manifest_sha256": "2553e9f2240ee4f25eb7f2ca21c38d3dc51d52ca18efde3760b91f88ca8154a3",
+  "changes": [
+    "external_action_object_matching",
+    "explicit_parameter_preamble"
+  ],
+  "integrated": false,
+  "heldout_rerun": false,
+  "classifier_changed": false,
+  "thresholds_changed": false,
+  "selector_changed": false,
+  "frontend_changed": false,
+  "files_sha256": {
+    "development-pairs.json": "9c99b5fe008188e779331d796e40da9762ae8717fddb0ab58495a7fd00639575",
+    "README.md": "b6630684ec19582ecb4f37e90ad5eff88bbdf8bb3ab1cfab7e7129963d217c9d",
+    "regression-results.json": "c149340709ba85abf164cf4120f579fedb0fb10ffec3da8bd3ded579ba645d7f",
+    "request.example.json": "2a586cfdcd25290b264b4023716fb9934204704b67b9c5a9988383bb7024b013",
+    "router.py": "9377898b41853ce512d0531920376be8fa7f712d633519f8bec0753992b9465f",
+    "scope.py": "25eaa6434de0d629733dc3c7e20ccda3d9be4102793694ab938f40f6c10e812e",
+    "test_candidate.py": "70c882012637adb2744206de3f713cdcbc9a6faa364721072412b2a46b1f851a"
+  }
+}

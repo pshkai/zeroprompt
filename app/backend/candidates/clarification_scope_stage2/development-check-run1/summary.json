@@ -1,0 +1,38 @@
+{
+  "kind": "observed_development_diagnostic_not_validation",
+  "cases": 52,
+  "action_correct": 47,
+  "reason_correct": 47,
+  "oracle_frame_policy_correct": 52,
+  "operation_signature_exact": 37,
+  "frame_fields_correct": {
+    "data_origin": 48,
+    "context": 47,
+    "commitment": 48
+  },
+  "errors": 0,
+  "unresolved": [
+    "scope-seed-007",
+    "scope-seed-017",
+    "scope-seed-023",
+    "scope-expand-023"
+  ],
+  "action_mismatch_ids": [
+    "scope-seed-007",
+    "scope-seed-017",
+    "scope-seed-023",
+    "scope-seed-024",
+    "scope-expand-023"
+  ],
+  "reason_mismatch_ids": [
+    "scope-seed-007",
+    "scope-seed-017",
+    "scope-seed-023",
+    "scope-seed-024",
+    "scope-expand-023"
+  ],
+  "trained": false,
+  "tuned": false,
+  "integrated": false,
+  "heldout_run": false
+}

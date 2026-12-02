@@ -1,0 +1,16 @@
+{
+  "purpose": "Observed-development operation-fact revision regression; unchanged historical labels",
+  "files_sha256": {
+    "annotations.json": "3f76d31ba1e8537facedda9a5653f26dbe6ecc42ba293eb32d802ba343f81e44",
+    "fact-review.json": "0c9c66b1ac7e2d8a5861e6d7b68a488073d5e8d85c8b3352501df9f68f9d9205",
+    "extractor.py": "3fa00f8cd872a1a51d88281e75173c3b1767bf1725f16c44a2450febeb9f530a",
+    "analyze.py": "ba55539aa6a22dd483e1f8d95e6a66d75cd502fddd3d61609e7168ee9e48a009",
+    "scope_contract.py": "840c73483afeae124bb824e68a1ca40f88fd359a4bcc6adb724b119f35a1cef7",
+    "policy.py": "5033704bea203c06360d7e934337142772a05ed8559df9e531798585fdbb7b4e",
+    "test_stage2.py": "4e15180995b8266c19cd772197315d153d037fc4a91db4a83f7d72e79142390b",
+    "test_completeness.py": "ef969816e73aa15c38990bd2931b554705da313efbcefb4497aae47724676d07",
+    "test_operation_facts.py": "7deeb13546a3c675ed90936fbe177a00d03c3a8e640eee3ab8264960aa020a4d",
+    "check_development.py": "495b96a5fd462bc1941bd3702bed1fec41a4ab1eb73dddb742b640e1ac2ff829",
+    "preservation.json": "8f746feaea1e81995d4147e22a75ee6425dfa636bb4352912672fef2e0406ffa"
+  }
+}

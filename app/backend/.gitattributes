@@ -1,0 +1,4 @@
+# Keep checksummed profile bytes stable across Windows/Linux checkouts.
+data/demo_registry.json -text
+data/catalog_registry.json -text
+data/profiles/*.json -text

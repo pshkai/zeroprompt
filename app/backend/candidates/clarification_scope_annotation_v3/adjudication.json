@@ -1,0 +1,169 @@
+{
+  "id": "scope-expand-004",
+  "status": "resolved_annotation_count",
+  "review_method": "single_editorial_adjudication",
+  "prior_annotation_sha256": "3f76d31ba1e8537facedda9a5653f26dbe6ecc42ba293eb32d802ba343f81e44",
+  "rule": "Count explicit operation-bearing clauses separately; represent one deliverable and its supporting method through same_artifact_support, not by deleting a clause.",
+  "before": {
+    "id": "scope-expand-004",
+    "source": "Step 3.6 raw-extraction development expansion",
+    "provenance": "new editorial examples; development-only, not held-out",
+    "family_group": "data_origin",
+    "paraphrase_group": "data_origin",
+    "partition": "unassigned_development_only",
+    "status": "reviewed",
+    "review_method": "single_editorial_review",
+    "reviewer_role": "author_editor_not_independent_reviewer",
+    "frame": {
+      "text": "What is the water level right now? Check the river authority website.",
+      "regions": [
+        {
+          "role": "instruction",
+          "span": {
+            "start": 0,
+            "end": 69,
+            "text": "What is the water level right now? Check the river authority website."
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "start": 0,
+          "end": 69,
+          "text": "What is the water level right now? Check the river authority website."
+        }
+      ],
+      "operations": [
+        {
+          "id": "op1",
+          "evidence": {
+            "start": 35,
+            "end": 68,
+            "text": "Check the river authority website"
+          },
+          "action_artifact": "Check the river authority website",
+          "task": null,
+          "capability": "external_live",
+          "role": "requested",
+          "commitment": "chosen",
+          "negated": false
+        }
+      ],
+      "relations": [],
+      "data_origin": "external_live",
+      "context": "resolvable",
+      "commitment": "chosen",
+      "complete": true
+    },
+    "expected": {
+      "action": "clarify",
+      "reason": "external_live_lookup",
+      "task": null,
+      "question_target": "supply_facts_instead_of_live_lookup"
+    },
+    "secondary_flags": [
+      "resolvable"
+    ],
+    "review": {
+      "rationale": "A chosen action requires external live facts; supplied data does not remove that additional requirement.",
+      "boundary_rationale": "Quoted instructions governed by execute remain requested; quotations governed by summarize and SOURCE blocks are content. Other text is instruction context.",
+      "confidence": "high",
+      "disputed_interpretations": [],
+      "adjudication_notes": "No independent agreement measured; prior seed labels unchanged. Choosing a transport option is reasoning, not choosing a task. Named parameters and later source content do not erase a clear operation."
+    }
+  },
+  "after": {
+    "id": "scope-expand-004",
+    "source": "Step 3.6 raw-extraction development expansion",
+    "provenance": "new editorial examples; development-only, not held-out",
+    "family_group": "data_origin",
+    "paraphrase_group": "data_origin",
+    "partition": "unassigned_development_only",
+    "status": "reviewed",
+    "review_method": "single_editorial_review",
+    "reviewer_role": "author_editor_not_independent_reviewer",
+    "frame": {
+      "text": "What is the water level right now? Check the river authority website.",
+      "regions": [
+        {
+          "role": "instruction",
+          "span": {
+            "start": 0,
+            "end": 69,
+            "text": "What is the water level right now? Check the river authority website."
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "start": 0,
+          "end": 69,
+          "text": "What is the water level right now? Check the river authority website."
+        }
+      ],
+      "operations": [
+        {
+          "id": "op1",
+          "evidence": {
+            "start": 0,
+            "end": 33,
+            "text": "What is the water level right now"
+          },
+          "action_artifact": "What is the water level right now",
+          "task": null,
+          "capability": "external_live",
+          "role": "requested",
+          "commitment": "chosen",
+          "negated": false
+        },
+        {
+          "id": "op2",
+          "evidence": {
+            "start": 35,
+            "end": 68,
+            "text": "Check the river authority website"
+          },
+          "action_artifact": "Check the river authority website",
+          "task": null,
+          "capability": "external_live",
+          "role": "requested",
+          "commitment": "chosen",
+          "negated": false
+        }
+      ],
+      "relations": [
+        {
+          "kind": "same_artifact_support",
+          "from": "op1",
+          "to": "op2"
+        }
+      ],
+      "data_origin": "external_live",
+      "context": "resolvable",
+      "commitment": "chosen",
+      "complete": true
+    },
+    "expected": {
+      "action": "clarify",
+      "reason": "external_live_lookup",
+      "task": null,
+      "question_target": "supply_facts_instead_of_live_lookup"
+    },
+    "secondary_flags": [
+      "resolvable"
+    ],
+    "review": {
+      "rationale": "The live question and explicit website-retrieval instruction are two stated operation clauses supporting one answer. Both require external live information. Count both clauses and link the retrieval method as supporting the requested answer; do not count the pair as two independent deliverables.",
+      "boundary_rationale": "Quoted instructions governed by execute remain requested; quotations governed by summarize and SOURCE blocks are content. Other text is instruction context.",
+      "confidence": "high",
+      "disputed_interpretations": [],
+      "adjudication_notes": "Annotation revision 3: single editorial adjudication after inspecting observed outputs. Corrected prior omission of the live-question clause. Scope action, reason, capability policy and original text are unchanged. Historical annotation and scores are preserved."
+    }
+  },
+  "operation_clause_count": 2,
+  "requested_deliverable_count": 1,
+  "scope_action_changed": false,
+  "scope_reason_changed": false,
+  "extractor_changed": false,
+  "known_extractor_relation_gap": "Extractor 0.3 still labels the two clauses independent; annotation now uses same_artifact_support. This is a relation gap, not a remaining operation-count discrepancy."
+}

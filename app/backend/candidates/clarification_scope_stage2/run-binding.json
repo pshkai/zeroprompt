@@ -1,0 +1,15 @@
+{
+  "purpose": "Lock first implementation for one observed-development diagnostic; not fresh validation",
+  "no_post_result_tuning": true,
+  "files_sha256": {
+    "annotations.json": "3f76d31ba1e8537facedda9a5653f26dbe6ecc42ba293eb32d802ba343f81e44",
+    "annotation-review.json": "e025af0e7ced3f5bf2a9bd13d8c3e4eac0b3a6fb8b708d508bb936316a8b6b84",
+    "extractor.py": "e5f42f3ebdc1b6854720945e507eb52f7babeb6957ad7f195736221d8e08cdf2",
+    "analyze.py": "ba55539aa6a22dd483e1f8d95e6a66d75cd502fddd3d61609e7168ee9e48a009",
+    "scope_contract.py": "840c73483afeae124bb824e68a1ca40f88fd359a4bcc6adb724b119f35a1cef7",
+    "policy.py": "5033704bea203c06360d7e934337142772a05ed8559df9e531798585fdbb7b4e",
+    "test_stage2.py": "4e15180995b8266c19cd772197315d153d037fc4a91db4a83f7d72e79142390b",
+    "check_development.py": "e3249329069f11e325f5ec102034e71198ea090a835b5ffc258194c74ffb0b04",
+    "preservation.json": "e59a064136bbc8629511994e77f7794514a025f112b4210b162f20801dae175d"
+  }
+}

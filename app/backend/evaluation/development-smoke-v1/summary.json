@@ -1,0 +1,887 @@
+{
+  "keyword": {
+    "confusion": {
+      "writing": {
+        "writing": 1,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "summarization": {
+        "writing": 0,
+        "summarization": 1,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "reasoning": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 1,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "coding": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 1,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "ambiguous": {
+        "writing": 1,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "unsupported": {
+        "writing": 1,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "multiple_tasks": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 1,
+        "clarification": 0,
+        "system_error": 0
+      }
+    },
+    "per_task": {
+      "writing": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 3,
+          "value": 0.3333333333333333,
+          "wilson95": [
+            0.06149194472039621,
+            0.7923403991979522
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 0.5
+      },
+      "summarization": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 1.0
+      },
+      "reasoning": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 1.0
+      },
+      "coding": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5,
+          "wilson95": [
+            0.09453120573423074,
+            0.9054687942657693
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 0.6666666666666666
+      }
+    },
+    "macro_f1": 0.7916666666666666,
+    "supported_accuracy": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "supported_coverage": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "accepted_task_accuracy": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "clarification_recall": {
+      "numerator": 0,
+      "denominator": 3,
+      "value": 0.0,
+      "wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ]
+    },
+    "unnecessary_clarification": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0,
+      "wilson95": [
+        0,
+        0.4898908364545973
+      ]
+    },
+    "incorrect_acceptance": {
+      "numerator": 3,
+      "denominator": 3,
+      "value": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ]
+    },
+    "overall_correctness": {
+      "numerator": 4,
+      "denominator": 7,
+      "value": 0.5714285714285714,
+      "wilson95": [
+        0.2504583645276572,
+        0.8417801447485302
+      ]
+    },
+    "system_errors": 0,
+    "clarification_by_subtype": {
+      "ambiguous": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "wilson95": [
+          0,
+          0.7934506856227626
+        ]
+      },
+      "unsupported": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "wilson95": [
+          0,
+          0.7934506856227626
+        ]
+      },
+      "multiple_tasks": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "wilson95": [
+          0,
+          0.7934506856227626
+        ]
+      }
+    },
+    "family_breakdown": {
+      "development": {
+        "numerator": 4,
+        "denominator": 7,
+        "value": 0.5714285714285714,
+        "wilson95": [
+          0.2504583645276572,
+          0.8417801447485302
+        ]
+      }
+    },
+    "conventions": "Undefined proportions are null. Absent task predictions use precision 0 for F1. Intervals are descriptive for a clustered synthetic sample."
+  },
+  "learned_only": {
+    "confusion": {
+      "writing": {
+        "writing": 1,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "summarization": {
+        "writing": 0,
+        "summarization": 1,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "reasoning": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 1,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "coding": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 1,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "ambiguous": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 1,
+        "system_error": 0
+      },
+      "unsupported": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 1,
+        "system_error": 0
+      },
+      "multiple_tasks": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 1,
+        "clarification": 0,
+        "system_error": 0
+      }
+    },
+    "per_task": {
+      "writing": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 1.0
+      },
+      "summarization": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 1.0
+      },
+      "reasoning": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 1.0
+      },
+      "coding": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5,
+          "wilson95": [
+            0.09453120573423074,
+            0.9054687942657693
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 0.6666666666666666
+      }
+    },
+    "macro_f1": 0.9166666666666666,
+    "supported_accuracy": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "supported_coverage": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "accepted_task_accuracy": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "clarification_recall": {
+      "numerator": 2,
+      "denominator": 3,
+      "value": 0.6666666666666666,
+      "wilson95": [
+        0.2076596008020477,
+        0.9385080552796037
+      ]
+    },
+    "unnecessary_clarification": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0,
+      "wilson95": [
+        0,
+        0.4898908364545973
+      ]
+    },
+    "incorrect_acceptance": {
+      "numerator": 1,
+      "denominator": 3,
+      "value": 0.3333333333333333,
+      "wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ]
+    },
+    "overall_correctness": {
+      "numerator": 6,
+      "denominator": 7,
+      "value": 0.8571428571428571,
+      "wilson95": [
+        0.4868721707256811,
+        0.9743203756552565
+      ]
+    },
+    "system_errors": 0,
+    "clarification_by_subtype": {
+      "ambiguous": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson95": [
+          0.20654931437723745,
+          1
+        ]
+      },
+      "unsupported": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson95": [
+          0.20654931437723745,
+          1
+        ]
+      },
+      "multiple_tasks": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "wilson95": [
+          0,
+          0.7934506856227626
+        ]
+      }
+    },
+    "family_breakdown": {
+      "development": {
+        "numerator": 6,
+        "denominator": 7,
+        "value": 0.8571428571428571,
+        "wilson95": [
+          0.4868721707256811,
+          0.9743203756552565
+        ]
+      }
+    },
+    "conventions": "Undefined proportions are null. Absent task predictions use precision 0 for F1. Intervals are descriptive for a clustered synthetic sample."
+  },
+  "hybrid": {
+    "confusion": {
+      "writing": {
+        "writing": 1,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "summarization": {
+        "writing": 0,
+        "summarization": 1,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "reasoning": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 1,
+        "coding": 0,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "coding": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 1,
+        "clarification": 0,
+        "system_error": 0
+      },
+      "ambiguous": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 1,
+        "system_error": 0
+      },
+      "unsupported": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 1,
+        "system_error": 0
+      },
+      "multiple_tasks": {
+        "writing": 0,
+        "summarization": 0,
+        "reasoning": 0,
+        "coding": 0,
+        "clarification": 1,
+        "system_error": 0
+      }
+    },
+    "per_task": {
+      "writing": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 1.0
+      },
+      "summarization": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 1.0
+      },
+      "reasoning": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 1.0
+      },
+      "coding": {
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654931437723745,
+            1
+          ]
+        },
+        "f1": 1.0
+      }
+    },
+    "macro_f1": 1.0,
+    "supported_accuracy": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "supported_coverage": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "accepted_task_accuracy": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "clarification_recall": {
+      "numerator": 3,
+      "denominator": 3,
+      "value": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1
+      ]
+    },
+    "unnecessary_clarification": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0,
+      "wilson95": [
+        0,
+        0.4898908364545973
+      ]
+    },
+    "incorrect_acceptance": {
+      "numerator": 0,
+      "denominator": 3,
+      "value": 0.0,
+      "wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ]
+    },
+    "overall_correctness": {
+      "numerator": 7,
+      "denominator": 7,
+      "value": 1.0,
+      "wilson95": [
+        0.6456695649333126,
+        1
+      ]
+    },
+    "system_errors": 0,
+    "clarification_by_subtype": {
+      "ambiguous": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson95": [
+          0.20654931437723745,
+          1
+        ]
+      },
+      "unsupported": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson95": [
+          0.20654931437723745,
+          1
+        ]
+      },
+      "multiple_tasks": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "wilson95": [
+          0.20654931437723745,
+          1
+        ]
+      }
+    },
+    "family_breakdown": {
+      "development": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1.0,
+        "wilson95": [
+          0.6456695649333126,
+          1
+        ]
+      }
+    },
+    "conventions": "Undefined proportions are null. Absent task predictions use precision 0 for F1. Intervals are descriptive for a clustered synthetic sample."
+  },
+  "paired": {
+    "keyword": {
+      "overall": {
+        "fixed": 3,
+        "worsened": 0,
+        "total": 7
+      },
+      "by_category": {
+        "writing": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "summarization": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "reasoning": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "coding": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "ambiguous": {
+          "fixed": 1,
+          "worsened": 0,
+          "total": 1
+        },
+        "unsupported": {
+          "fixed": 1,
+          "worsened": 0,
+          "total": 1
+        },
+        "multiple_tasks": {
+          "fixed": 1,
+          "worsened": 0,
+          "total": 1
+        }
+      }
+    },
+    "learned_only": {
+      "overall": {
+        "fixed": 1,
+        "worsened": 0,
+        "total": 7
+      },
+      "by_category": {
+        "writing": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "summarization": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "reasoning": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "coding": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "ambiguous": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "unsupported": {
+          "fixed": 0,
+          "worsened": 0,
+          "total": 1
+        },
+        "multiple_tasks": {
+          "fixed": 1,
+          "worsened": 0,
+          "total": 1
+        }
+      }
+    }
+  },
+  "end_to_end_correctness": {
+    "numerator": 7,
+    "denominator": 7,
+    "value": 1.0,
+    "wilson95": [
+      0.6456695649333126,
+      1
+    ]
+  },
+  "policy_checks": [
+    {
+      "id": "dev-1",
+      "issues": []
+    },
+    {
+      "id": "dev-2",
+      "issues": []
+    },
+    {
+      "id": "dev-3",
+      "issues": []
+    },
+    {
+      "id": "dev-4",
+      "issues": []
+    },
+    {
+      "id": "dev-5",
+      "issues": []
+    },
+    {
+      "id": "dev-6",
+      "issues": []
+    },
+    {
+      "id": "dev-7",
+      "issues": []
+    }
+  ]
+}

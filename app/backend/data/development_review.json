@@ -1,0 +1,448 @@
+{
+  "purpose": "Visible development diagnostics, not held-out evaluation or generalization evidence.",
+  "scope_version": "scope-0.1",
+  "scope_sha256": "8ef60b7f9a8fe4db8aeb780768cf3101e09a72e1c2e5828184b89c52baa4e68f",
+  "training_scope_flags": [],
+  "training_count": 192,
+  "counts": {
+    "writing": 48,
+    "summarization": 48,
+    "reasoning": 48,
+    "coding": 48
+  },
+  "training_sha256": "1552bc7033514ae7e355afcb15fdd00818e89b7c4782b28bfd9760b67b7c97d0",
+  "probe_sha256": "29bf2c2dd170c2664e900673986dd7a3c522c086c1635514d6ba990644bfd4c6",
+  "model_sha256": "d80a6a39247be5e18204d5d4769f05dc845f0d6273f49aab7aea7137d8858acd",
+  "before": {
+    "supported_correct": 18,
+    "supported_total": 24,
+    "supported_wrong": 0,
+    "supported_abstained": 6,
+    "challenge_abstained": 3,
+    "challenge_total": 8
+  },
+  "after": {
+    "supported_correct": 19,
+    "supported_total": 24,
+    "supported_wrong": 0,
+    "supported_abstained": 5,
+    "challenge_abstained": 8,
+    "challenge_total": 8
+  },
+  "results": [
+    {
+      "id": "dev-writing-1",
+      "expected": "writing",
+      "text": "Please soften this message to my landlord without changing what I am asking.",
+      "before": "needs_clarification",
+      "after": "writing",
+      "after_scores": {
+        "writing": 0.4908863558518941,
+        "summarization": 0.19255788262559623,
+        "reasoning": 0.16398366159734515,
+        "coding": 0.1525720999251646
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-writing-2",
+      "expected": "writing",
+      "text": "Compose an invitation to a coding workshop for beginners.",
+      "before": "writing",
+      "after": "writing",
+      "after_scores": {
+        "writing": 0.9018994113994427,
+        "summarization": 0.024064778156637344,
+        "reasoning": 0.03098248751460961,
+        "coding": 0.043053322929310224
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-writing-3",
+      "expected": "writing",
+      "text": "I need an email requesting access to the research lab.",
+      "before": "needs_clarification",
+      "after": "writing",
+      "after_scores": {
+        "writing": 0.5217334500050845,
+        "summarization": 0.17137322166737537,
+        "reasoning": 0.1580341341278484,
+        "coding": 0.1488591941996917
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-writing-4",
+      "expected": "writing",
+      "text": "Turn my rough outline into a welcome speech for new students.",
+      "before": "writing",
+      "after": "writing",
+      "after_scores": {
+        "writing": 0.6823689060820427,
+        "summarization": 0.141196720481149,
+        "reasoning": 0.0769861654458988,
+        "coding": 0.09944820799090946
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-writing-5",
+      "expected": "writing",
+      "text": "Make a caption describing the robot in this photo.",
+      "before": "needs_clarification",
+      "after": "needs_clarification",
+      "after_scores": {
+        "writing": 0.27639884855457764,
+        "summarization": 0.31672455242153114,
+        "reasoning": 0.16566035250726746,
+        "coding": 0.24121624651662377
+      },
+      "after_reason_code": "uncertain_classification"
+    },
+    {
+      "id": "dev-writing-6",
+      "expected": "writing",
+      "text": "Rewrite the payment reminder so it sounds respectful.",
+      "before": "needs_clarification",
+      "after": "needs_clarification",
+      "after_scores": {
+        "writing": 0.35037154974145324,
+        "summarization": 0.1832467052889823,
+        "reasoning": 0.22275555264697128,
+        "coding": 0.24362619232259325
+      },
+      "after_reason_code": "uncertain_classification"
+    },
+    {
+      "id": "dev-summarization-1",
+      "expected": "summarization",
+      "text": "Tell me the gist of this long conversation in a few lines.",
+      "before": "summarization",
+      "after": "summarization",
+      "after_scores": {
+        "writing": 0.12582776561325779,
+        "summarization": 0.5781714141955108,
+        "reasoning": 0.09543180805993486,
+        "coding": 0.20056901213129666
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-summarization-2",
+      "expected": "summarization",
+      "text": "Give a compact recap of the coding tutorial provided below.",
+      "before": "summarization",
+      "after": "summarization",
+      "after_scores": {
+        "writing": 0.060944735731148274,
+        "summarization": 0.8019096327775159,
+        "reasoning": 0.07638625844468169,
+        "coding": 0.06075937304665408
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-summarization-3",
+      "expected": "summarization",
+      "text": "Extract only the decisions already recorded in these minutes.",
+      "before": "summarization",
+      "after": "summarization",
+      "after_scores": {
+        "writing": 0.08292510365961415,
+        "summarization": 0.5765707252676778,
+        "reasoning": 0.21549063828601142,
+        "coding": 0.12501353278669664
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-summarization-4",
+      "expected": "summarization",
+      "text": "Reduce this article about probability to its main claims.",
+      "before": "summarization",
+      "after": "summarization",
+      "after_scores": {
+        "writing": 0.15352757980499757,
+        "summarization": 0.5410036723327287,
+        "reasoning": 0.17345222414515984,
+        "coding": 0.13201652371711387
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-summarization-5",
+      "expected": "summarization",
+      "text": "What did the writer say about the project delay? Briefly recap the attached passage.",
+      "before": "summarization",
+      "after": "summarization",
+      "after_scores": {
+        "writing": 0.11937085643734772,
+        "summarization": 0.6616846996183483,
+        "reasoning": 0.13859966942084734,
+        "coding": 0.08034477452345656
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-summarization-6",
+      "expected": "summarization",
+      "text": "Give a brief digest of these customer messages without suggesting solutions.",
+      "before": "summarization",
+      "after": "summarization",
+      "after_scores": {
+        "writing": 0.10196563777722241,
+        "summarization": 0.702474576165167,
+        "reasoning": 0.12341140363641612,
+        "coding": 0.07214838242119449
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-reasoning-1",
+      "expected": "reasoning",
+      "text": "A shuttle has 18 seats and 53 people need a ride. How many trips are required?",
+      "before": "needs_clarification",
+      "after": "needs_clarification",
+      "after_scores": {
+        "writing": 0.2946946302789109,
+        "summarization": 0.11459713176808801,
+        "reasoning": 0.4102969060743054,
+        "coding": 0.1804113318786957
+      },
+      "after_reason_code": "uncertain_classification"
+    },
+    {
+      "id": "dev-reasoning-2",
+      "expected": "reasoning",
+      "text": "We can buy or rent a projector. Which option costs less under these figures?",
+      "before": "reasoning",
+      "after": "reasoning",
+      "after_scores": {
+        "writing": 0.12625596903894176,
+        "summarization": 0.08056127165863244,
+        "reasoning": 0.6847986898803312,
+        "coding": 0.1083840694220945
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-reasoning-3",
+      "expected": "reasoning",
+      "text": "Check whether the conclusion is consistent with both premises.",
+      "before": "reasoning",
+      "after": "reasoning",
+      "after_scores": {
+        "writing": 0.05897980298183893,
+        "summarization": 0.06928729098138717,
+        "reasoning": 0.8088845547950555,
+        "coding": 0.06284835124171832
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-reasoning-4",
+      "expected": "reasoning",
+      "text": "Compare the two schedules and choose the one that avoids overlapping meetings.",
+      "before": "reasoning",
+      "after": "reasoning",
+      "after_scores": {
+        "writing": 0.06057120421362853,
+        "summarization": 0.11156451181683166,
+        "reasoning": 0.6751468723997905,
+        "coding": 0.15271741156974925
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-reasoning-5",
+      "expected": "reasoning",
+      "text": "Does this proposed explanation follow from the evidence supplied?",
+      "before": "reasoning",
+      "after": "needs_clarification",
+      "after_scores": {
+        "writing": 0.08359020822446385,
+        "summarization": 0.3271788010122445,
+        "reasoning": 0.4403658331704547,
+        "coding": 0.14886515759283692
+      },
+      "after_reason_code": "uncertain_classification"
+    },
+    {
+      "id": "dev-reasoning-6",
+      "expected": "reasoning",
+      "text": "Work through this puzzle and justify which box contains the prize.",
+      "before": "reasoning",
+      "after": "reasoning",
+      "after_scores": {
+        "writing": 0.0877024305889479,
+        "summarization": 0.12127970293649071,
+        "reasoning": 0.6841182365917955,
+        "coding": 0.10689962988276588
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-coding-1",
+      "expected": "coding",
+      "text": "My script crashes when the list is empty. Help me fix the Python code.",
+      "before": "coding",
+      "after": "coding",
+      "after_scores": {
+        "writing": 0.1729848979052528,
+        "summarization": 0.10587999564216574,
+        "reasoning": 0.13810794313659955,
+        "coding": 0.5830271633159819
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-coding-2",
+      "expected": "coding",
+      "text": "Create a JavaScript utility to summarize a list of numeric values.",
+      "before": "coding",
+      "after": "coding",
+      "after_scores": {
+        "writing": 0.16309357119772092,
+        "summarization": 0.1580868143903898,
+        "reasoning": 0.07124469837091345,
+        "coding": 0.6075749160409759
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-coding-3",
+      "expected": "coding",
+      "text": "Show why this recursive function never terminates.",
+      "before": "coding",
+      "after": "coding",
+      "after_scores": {
+        "writing": 0.09390644512660652,
+        "summarization": 0.11649090809937893,
+        "reasoning": 0.20355855335868187,
+        "coding": 0.5860440934153326
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-coding-4",
+      "expected": "coding",
+      "text": "Add automated checks for invalid arguments to this module.",
+      "before": "coding",
+      "after": "coding",
+      "after_scores": {
+        "writing": 0.21172866091099873,
+        "summarization": 0.09681089318681853,
+        "reasoning": 0.12127673177739128,
+        "coding": 0.5701837141247914
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-coding-5",
+      "expected": "coding",
+      "text": "Translate this SQL query into Python code.",
+      "before": "coding",
+      "after": "coding",
+      "after_scores": {
+        "writing": 0.030810859882275547,
+        "summarization": 0.04761797393956975,
+        "reasoning": 0.025857189424809007,
+        "coding": 0.8957139767533456
+      },
+      "after_reason_code": "learned_classification"
+    },
+    {
+      "id": "dev-coding-6",
+      "expected": "coding",
+      "text": "Find the off-by-one defect in the array indexing below.",
+      "before": "needs_clarification",
+      "after": "needs_clarification",
+      "after_scores": {
+        "writing": 0.07907000531429446,
+        "summarization": 0.20829755452210458,
+        "reasoning": 0.2947404079778904,
+        "coding": 0.4178920321857105
+      },
+      "after_reason_code": "uncertain_classification"
+    },
+    {
+      "id": "dev-needs_clarification-1",
+      "expected": "needs_clarification",
+      "text": "Can you help?",
+      "before": "needs_clarification",
+      "after": "needs_clarification",
+      "after_scores": {},
+      "after_reason_code": "missing_intent"
+    },
+    {
+      "id": "dev-needs_clarification-2",
+      "expected": "needs_clarification",
+      "text": "Do it.",
+      "before": "needs_clarification",
+      "after": "needs_clarification",
+      "after_scores": {},
+      "after_reason_code": "missing_intent"
+    },
+    {
+      "id": "dev-needs_clarification-3",
+      "expected": "needs_clarification",
+      "text": "This one please.",
+      "before": "coding",
+      "after": "needs_clarification",
+      "after_scores": {},
+      "after_reason_code": "missing_intent"
+    },
+    {
+      "id": "dev-needs_clarification-4",
+      "expected": "needs_clarification",
+      "text": "Summarize the report and also build a calculator app.",
+      "before": "summarization",
+      "after": "needs_clarification",
+      "after_scores": {},
+      "after_reason_code": "multiple_tasks"
+    },
+    {
+      "id": "dev-needs_clarification-5",
+      "expected": "needs_clarification",
+      "text": "Create a painting of a lighthouse.",
+      "before": "writing",
+      "after": "needs_clarification",
+      "after_scores": {},
+      "after_reason_code": "unsupported_request"
+    },
+    {
+      "id": "dev-needs_clarification-6",
+      "expected": "needs_clarification",
+      "text": "Generate a voice recording of this paragraph.",
+      "before": "needs_clarification",
+      "after": "needs_clarification",
+      "after_scores": {},
+      "after_reason_code": "unsupported_request"
+    },
+    {
+      "id": "dev-needs_clarification-7",
+      "expected": "needs_clarification",
+      "text": "Book a table at a restaurant tonight.",
+      "before": "writing",
+      "after": "needs_clarification",
+      "after_scores": {},
+      "after_reason_code": "unsupported_request"
+    },
+    {
+      "id": "dev-needs_clarification-8",
+      "expected": "needs_clarification",
+      "text": "Make an animated video of a flying robot.",
+      "before": "writing",
+      "after": "needs_clarification",
+      "after_scores": {},
+      "after_reason_code": "unsupported_request"
+    }
+  ],
+  "limitations": [
+    "No exact overlap does not establish semantic independence.",
+    "All probes are developer-visible and must be excluded from final evaluation.",
+    "Class balance does not establish real-world representativeness.",
+    "Rule-based scope checks are incomplete; four-class scores remain uncalibrated."
+  ]
+}

@@ -1,0 +1,10 @@
+# Preserve byte hashes for the frozen evidence and reproducible source snapshots.
+app/** -text
+verification/** -text
+submission/** -text
+
+*.pdf binary
+*.docx binary
+*.zip binary
+*.png binary
+*.jpg binary

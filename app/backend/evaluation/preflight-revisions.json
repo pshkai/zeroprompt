@@ -1,0 +1,23 @@
+[
+  {
+    "id": "eval-075",
+    "old_prompt": "Extract the agreed actions from this transcript. SOURCE: Noor will order paper. Luis will check the printer. We have not chosen a venue.",
+    "new_prompt": "For the archive index, give a two-line factual synopsis of this oral history. SOURCE: Leena learned weaving from her aunt in 1982. She opened a cooperative in 1995. The cooperative now meets in the old school.",
+    "reason": "Pre-prediction lexical overlap review; replace a close development template.",
+    "router_predictions_seen": false
+  },
+  {
+    "id": "eval-084",
+    "old_prompt": "List only the deadlines already mentioned here. SOURCE: Register by March 4. Posters are due March 18. The room has blue chairs.",
+    "new_prompt": "Strip this incident account down to what happened, where, and when, with no speculation. SOURCE: At noon on Sunday a pipe burst in the east storeroom. Staff moved the boxes upstairs. Nobody knows why the pipe failed.",
+    "reason": "Pre-prediction lexical overlap review; replace a close development template.",
+    "router_predictions_seen": false
+  },
+  {
+    "id": "eval-098",
+    "old_prompt": "Report the decisions already recorded here. SOURCE: The team chose the north hall. Ticket prices remain undecided.",
+    "new_prompt": "Prepare a brief catalogue entry using only the factual description supplied. SOURCE: The object is a brass compass made in 1910. Its glass is cracked. It belonged to a coastal survey team.",
+    "reason": "Pre-prediction lexical overlap review; replace a close development template.",
+    "router_predictions_seen": false
+  }
+]

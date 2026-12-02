@@ -1,0 +1,25 @@
+{
+  "kind": "heldout-v3",
+  "status": "complete",
+  "started_at_utc": "2026-11-28T16:34:39.649971+00:00",
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "binding": {
+    "frozen_manifest_sha256": "ae858e0b8dc2263e4bd93ecb4e4689e961bbea187f88c0de77675f259c0ce766",
+    "harness_manifest_sha256": "f36f389ddc4888165dbac7ddf9cc973e7c5284c0cfc741a3519024f14a87d088",
+    "files_verified": 46
+  },
+  "review_method": "single_disclosed_editorial_review",
+  "independent_human_review": false,
+  "cases": 120,
+  "server_initialization_ms": 21.450599990203045,
+  "first_cold_request_ms": 11.845000000903383,
+  "post_run_binding": {
+    "frozen_manifest_sha256": "ae858e0b8dc2263e4bd93ecb4e4689e961bbea187f88c0de77675f259c0ce766",
+    "harness_manifest_sha256": "f36f389ddc4888165dbac7ddf9cc973e7c5284c0cfc741a3519024f14a87d088",
+    "files_verified": 46
+  },
+  "finished_at_utc": "2026-11-28T16:34:43.170546+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "completed_fresh_separate_standalone_development_validation",
+  "candidate": "scope-extractor-0.6",
+  "candidate_changed": false,
+  "tuned": false,
+  "integrated": false,
+  "heldout_v3_rerun": false,
+  "standalone_screen_passed": false,
+  "known_annotation_issue": "fv06-028 secondary relation probe; primary metrics unchanged",
+  "protected_files_verified": 352,
+  "files_sha256": {
+    "cases.json": "859aa76a712314547400bf0527173bc75827a40926f7d11b571dc6afe9d5bcae",
+    "draft-overlap-audit.json": "56a6134ff473464a62dd91537698bf19470ba4f607ef72a39cb5f348263e6e16",
+    "LABEL-REVIEW.md": "51123f373c8be181e3429bc2da235af6ea3141450782d20bc5696aa5780487fb",
+    "overlap-audit.json": "cebbf1b8e2160cfbe7ef2f96af4253ab33cc6daccec03e6ef30cd609d169ba7b",
+    "preflight-revisions.json": "c31ff115553207d44aef6d8dd771168f65d729955225333d69380813b7a65833",
+    "preservation.json": "e0e5df504085e9ff90e207cb8b04694c2580caaf08f0c63c35045319fc939d32",
+    "protocol.json": "a093691d8b7626f643c35c3e4d45590da390580fbdb818580dd4ac80caea8997",
+    "README.md": "f6fb80fa7a781dd21075af637dc9f7d130a85eb5edaa5ca10a4192c994fb633b",
+    "run1/annotation-issue.json": "2ab12093e36f93c9309a9173ad4f488e397d986bd582bd95e14eaedc2bc7aeec",
+    "run1/failures.json": "1eb7510d03fde00581acaa7b2802e339b620b7d0dea7a87562c77c013137743f",
+    "run1/raw.jsonl": "8b242196bc918cf6588bbd601f4dd6cffffaf6c5b0412b35d347ba6cc8cbd157",
+    "run1/REPORT.md": "fe3f4ef17b483573af2688e605dbed7173e7b6a162877393ede28e3a69566ca2",
+    "run1/summary.json": "71d8213170f1d51e9bbf8410025426528a3b3a45d21ed4cbab5a08047185a10a",
+    "run_validation.py": "ade88deffd09ada9c4edce50d6a2e84916203cdba2453a7971bc31902c20d4d5"
+  }
+}

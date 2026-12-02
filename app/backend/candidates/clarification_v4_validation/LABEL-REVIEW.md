@@ -1,0 +1,9 @@
+# Pre-run editorial label review
+
+Reviewed before inference on 2026-11-29 (Asia/Bangkok). One editorial review; no independent human agreement measurement. All 64 expectations were set without querying either router on these requests. Case-level rationales are stored in cases.json.
+
+The four supported families each have eight cases. Challenges comprise 16 ambiguous, eight multiple-task and eight unsupported requests. Missing task parameters or content do not by themselves make the operation unclear: this evaluates routing intent, not answer generation. Fact extraction from supplied text is summarization; arithmetic, comparison and inference are reasoning. Code plus tests or explanation of the same artifact remains coding. Quoted external actions are content. Actually executing account operations, live retrieval and audio generation are unsupported. Missing previous operations and explicitly deferred operation choices require clarification. Independent outputs across task families require clarification.
+
+The lexical audit compares prompt-bearing JSON fields and Python test string literals across existing training, development, candidate and evaluation artifacts without running those inputs. Exact normalized duplicates: zero. Highest token-set Jaccard: 0.4167. The closest matches were reviewed; they share task families but are newly authored requests. No numerical similarity cutoff establishes independence. In particular, audio generation, vague requests, deferred choices and absent-context cases deliberately test known families with new wording. This is a separate development batch, not a claim of unseen task families or blind external evaluation. The author knows earlier failures and candidate behavior.
+
+Labels and data are locked by protocol hashes before inference. Report all failures without changing labels, tuning or integration. Previously observed development and frozen evaluation requests are never scored in this run.

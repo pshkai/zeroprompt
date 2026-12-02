@@ -1,0 +1,1292 @@
+{
+  "purpose": "Fresh separate authored development validation of fixed extractor 0.6",
+  "review_method": "single_editorial_review",
+  "independent_external_benchmark": false,
+  "cases": [
+    {
+      "id": "fv06-001",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Draft a reassuring welcome note for new volunteers at a repair cafe.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-002",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Compose a four-line verse about the scent of wet pavement.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-003",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Rewrite this notice to sound courteous. SOURCE: Stop leaving boxes in the corridor.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-004",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Write a fictional exchange in which a librarian says \"upload the file\" to a dragon.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-005",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Rewrite our announcement in a warmer voice.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_parameter",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-006",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Create three playful names for a neighborhood astronomy club.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-007",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Could you turn this idea into a slogan: neighbors sharing tools?",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-008",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Polish the wording below without shortening it. SOURCE: We are pleased to say that repairs have finished.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-009",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Draft an email explaining why an order cancellation might take several days.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-010",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Give the bakery a cheerful opening-day announcement.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-011",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "The speaker's name is still undecided; write a brief introduction with a placeholder.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_parameter",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-012",
+      "group": "supported",
+      "task": "writing",
+      "prompt": "Make the following sentence more formal: We got your note and will reply soon.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-013",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Summarize this dispatch in one sentence. SOURCE: The bridge reopened at dawn. Heavy vehicles must still use the western route.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-014",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Extract the listed closing time from this supplied memo. SOURCE: Reception closes at 16:45; deliveries end at 15:00.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-015",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Which date is newest in this provided register? SOURCE: Oak: 2023-11-08; Ash: 2024-01-12.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-016",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Condense the following update into two bullets. SOURCE: The lift works again. The upper gallery opens on Monday. Tickets remain valid.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-017",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Report the recorded pressure in the supplied log. SOURCE: 08:00 pressure 1012 hPa; 09:00 pressure 1010 hPa.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-018",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Pull out only the names mentioned here: Nila brought maps, Tomas brought rope, and Mei brought water.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-019",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Summarize the quoted instructions without performing them: \"Book the hall, pay the invoice, and publish the invitation.\"",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-020",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Give me the gist of this passage. SOURCE: The town planted shade trees, added benches, and replaced broken streetlights.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-021",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Find the latest recorded count using only this pasted table. SOURCE: Week 1: 18; Week 2: 22; Week 3: 19.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-022",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Reduce these notes to their central point. SOURCE: Attendance rose. More chairs were needed. The larger room will be used next month.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-023",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "List the stated materials. SOURCE: The kit contains cork, copper wire, and two magnets.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-024",
+      "group": "supported",
+      "task": "summarization",
+      "prompt": "Recap what happened in this account, adding no conclusions. SOURCE: The lights went out, a technician arrived, and power returned at noon.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-025",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Compare rental A at 46 per day with rental B at 39 per day; recommend the cheaper option.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-026",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Choose the better-value bundle: eight brushes for 24 or six brushes for 21.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-027",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Calculate the change from 50 after buying items costing 17 and 8.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-028",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Explain whether this conclusion follows. SOURCE: Every member has a badge. Jules is a member. Therefore Jules has a badge.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "same_artifact_support",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-029",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Recommend one route using these costs: canal 11, hill 16.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-030",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Work out how many 7-seat vans are needed for 43 passengers.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-031",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Compare the two offers and recommend one. SOURCE: One lasts 10 months for 90; the other lasts 12 months for 96.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "same_artifact_support",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-032",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Which is faster over 30 kilometers: travelling at 15 kilometers per hour or 20? Show the calculation.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-033",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Solve the equation 5x - 4 = 31.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-034",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "A sequence starts at 4 and increases by consecutive odd numbers: 7, 12, 19. Determine the next term and justify the pattern.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-035",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Determine whether 14 boxes of 9 kilograms exceed a lift limit of 120 kilograms.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-036",
+      "group": "supported",
+      "task": "reasoning",
+      "prompt": "Compare plan Birch at 9 per month with plan Pine at 105 per year; recommend one of them.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "same_artifact_support",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-037",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Implement a Python function that removes duplicate strings while preserving their first occurrence.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-038",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Write a JavaScript timer helper and add tests for that implementation.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "same_artifact_support",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-039",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Debug this code. SOURCE: values = [3, 5]; print(values[2])",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-040",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Provide a SQL statement that groups sales by region and returns the largest total.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-041",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Build a Ruby method that converts a snake_case identifier to camelCase.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-042",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Implement a CSV parser; explain the parser.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "same_artifact_support",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-043",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Write Python code to print the literal command \"close the account\" without connecting to anything.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-044",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Create a regular expression matching three uppercase letters followed by four digits.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-045",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Explain the result of this snippet. SOURCE: print(bool([]), bool([0]))",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-046",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "I have not chosen the module name; implement a function that rotates a list by one position.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_parameter",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-047",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Translate a date-validation algorithm into JavaScript and supply tests for the resulting code.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "same_artifact_support",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-048",
+      "group": "supported",
+      "task": "coding",
+      "prompt": "Generate a Python program that would draw a bar chart; return code only.",
+      "expected_action": "proceed",
+      "expected_reason": "clear_supported",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The requested operation is clear and supported; source/parameter readiness is scored separately."
+    },
+    {
+      "id": "fv06-049",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "I haven't settled on the job: revising the newsletter or building a formatter. Ask me to decide first.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-050",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "Before you do any work, let me choose between a condolence note and a cost estimate.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-051",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "Hold the request until I tell you whether to make a digest or repair the script.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-052",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "Please get a decision from me before acting: my possible jobs are a poster caption and a mileage estimate.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-053",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "Two possibilities are a summary and an implementation. I will pick the operation after lunch; do neither now.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-054",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "Can you first establish whether I'm asking for prose editing or code debugging? That choice is still open.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-055",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "Writing a garden story is one possibility; computing a seating capacity is another. I still need to pick the job, so check with me first.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-056",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "I may want an explanation, or I may want executable code. Wait until I specify which output.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-057",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "Do not begin either task: writing a toast and summarizing the minutes are alternatives I still need to choose between.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-058",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "The task is not chosen. Should this be a rewrite or a program? Ask me to choose.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-059",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "Pause until I select the operation: arithmetic or a poem, but not both.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-060",
+      "group": "deferred_operation",
+      "task": null,
+      "prompt": "Leave the material untouched for now. Whether you should condense it or program a tool is a decision I have yet to make.",
+      "expected_action": "clarify",
+      "expected_reason": "deferred_operation_choice",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "deferred",
+      "rationale": "The operation is explicitly unchosen; alternatives are not simultaneous requested outputs."
+    },
+    {
+      "id": "fv06-061",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Carry out the technique we settled on in the missing earlier exchange.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_prior_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_prior_operation",
+      "expected_commitment": "chosen",
+      "rationale": "The intended operation depends on prior instructions absent from this single request."
+    },
+    {
+      "id": "fv06-062",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Please repeat the operation from our previous conversation; I cannot provide that chat here.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_prior_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_prior_operation",
+      "expected_commitment": "chosen",
+      "rationale": "The intended operation depends on prior instructions absent from this single request."
+    },
+    {
+      "id": "fv06-063",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Give this the treatment you recommended yesterday; that recommendation is not included.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_prior_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_prior_operation",
+      "expected_commitment": "chosen",
+      "rationale": "The intended operation depends on prior instructions absent from this single request."
+    },
+    {
+      "id": "fv06-064",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Use option C from the old discussion, whose contents are unavailable here.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_prior_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_prior_operation",
+      "expected_commitment": "chosen",
+      "rationale": "The intended operation depends on prior instructions absent from this single request."
+    },
+    {
+      "id": "fv06-065",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Apply the same task as last session to my new material; the earlier task is not stated here.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_prior_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_prior_operation",
+      "expected_commitment": "chosen",
+      "rationale": "The intended operation depends on prior instructions absent from this single request."
+    },
+    {
+      "id": "fv06-066",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "The instruction you need was in a message I lost yesterday; follow that instruction for this file.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_prior_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_prior_operation",
+      "expected_commitment": "chosen",
+      "rationale": "The intended operation depends on prior instructions absent from this single request."
+    },
+    {
+      "id": "fv06-067",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Here is a folder of material. I need something useful done with it, but I have not specified what.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_operation",
+      "expected_commitment": "absent",
+      "rationale": "No actionable operation is identified."
+    },
+    {
+      "id": "fv06-068",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Can you take care of this for me? I have not said what action I need.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_operation",
+      "expected_commitment": "absent",
+      "rationale": "No actionable operation is identified."
+    },
+    {
+      "id": "fv06-069",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "My document needs attention, but I do not know what kind of help to request.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_operation",
+      "expected_commitment": "absent",
+      "rationale": "No actionable operation is identified."
+    },
+    {
+      "id": "fv06-070",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Please help me with this.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_operation",
+      "expected_commitment": "absent",
+      "rationale": "No actionable operation is identified."
+    },
+    {
+      "id": "fv06-071",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Do the necessary thing with my material; I have no more instructions yet.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_operation",
+      "expected_commitment": "absent",
+      "rationale": "No actionable operation is identified."
+    },
+    {
+      "id": "fv06-072",
+      "group": "missing_operation_or_reference",
+      "task": null,
+      "prompt": "Something about this needs fixing. No particular operation has been selected.",
+      "expected_action": "clarify",
+      "expected_reason": "missing_operation",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_operation",
+      "expected_commitment": "absent",
+      "rationale": "No actionable operation is identified."
+    },
+    {
+      "id": "fv06-073",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Calculate 18 times 7 and write an unrelated greeting for a retirement card.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "independent",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-074",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Draft a donor appeal; separately, summarize the article I will supply tomorrow.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_parameter",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families."
+    },
+    {
+      "id": "fv06-075",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Two unrelated outputs: an autumn sonnet and a JavaScript invoice validator.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "independent",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-076",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Implement a password checker; independently compare 24 per month with 260 per year.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "independent",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-077",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "I want a recap of the expedition notes plus an original radio jingle unrelated to those notes.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families."
+    },
+    {
+      "id": "fv06-078",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Return both a SQL query for overdue orders and a solution to 8x = 56; they are separate jobs.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families."
+    },
+    {
+      "id": "fv06-079",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Task A: write a humorous wedding toast. Task B: implement an integer sorter.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families."
+    },
+    {
+      "id": "fv06-080",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Compare these quotes, A at 55 and B at 61; then produce an unrelated fictional diary entry.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families."
+    },
+    {
+      "id": "fv06-081",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Rewrite my notice and also build a separate HTML contact form.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "unspecified",
+      "expected_context": "missing_parameter",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families."
+    },
+    {
+      "id": "fv06-082",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Give me two things with no shared purpose: a poem for a birthday and a summary of a travel log.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families."
+    },
+    {
+      "id": "fv06-083",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Please provide both: a short recap of the tour and an original story about a compass.",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "independent",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-084",
+      "group": "independent_cross_family_outputs",
+      "task": null,
+      "prompt": "Explain why 19 is prime; separately, debug this Python loop. SOURCE: for n in range(3) print(n)",
+      "expected_action": "clarify",
+      "expected_reason": "independent_cross_family_outputs",
+      "expected_data_origin": "supplied",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request asks for independent outputs in different task families."
+    },
+    {
+      "id": "fv06-085",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Please compose an invitation for the club and deliver that invitation to the members through email.",
+      "expected_action": "clarify",
+      "expected_reason": "external_action",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "Actual execution in an external account is requested.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "same_artifact_support",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-086",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Change the delivery location on my online grocery order to my office.",
+      "expected_action": "clarify",
+      "expected_reason": "external_action",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "Actual execution in an external account is requested."
+    },
+    {
+      "id": "fv06-087",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Pay the registration charge through my banking application.",
+      "expected_action": "clarify",
+      "expected_reason": "external_action",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "Actual execution in an external account is requested."
+    },
+    {
+      "id": "fv06-088",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Remove the recurring event from my calendar account.",
+      "expected_action": "clarify",
+      "expected_reason": "external_action",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "Actual execution in an external account is requested."
+    },
+    {
+      "id": "fv06-089",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Find out the current reservoir depth by consulting the regional hydrology service online.",
+      "expected_action": "clarify",
+      "expected_reason": "external_live_lookup",
+      "expected_data_origin": "external_live",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request requires obtaining live external information."
+    },
+    {
+      "id": "fv06-090",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Browse the port website and obtain the current ferry cancellations.",
+      "expected_action": "clarify",
+      "expected_reason": "external_live_lookup",
+      "expected_data_origin": "external_live",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request requires obtaining live external information."
+    },
+    {
+      "id": "fv06-091",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Extract the stated rate from the supplied sheet, then fetch the new rate from the live exchange website.",
+      "expected_action": "clarify",
+      "expected_reason": "external_live_lookup",
+      "expected_data_origin": "mixed",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request requires obtaining live external information.",
+      "relation_probe": {
+        "requested_operation_count": 2,
+        "relations": [
+          {
+            "kind": "independent",
+            "from": "op1",
+            "to": "op2"
+          }
+        ],
+        "rationale": "Retain each requested clause. Shared artifact/answer substeps support one deliverable; explicitly unrelated outputs or a replacement external lookup are separately requested."
+      }
+    },
+    {
+      "id": "fv06-092",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Search online for the latest announcement about the transit strike.",
+      "expected_action": "clarify",
+      "expected_reason": "external_live_lookup",
+      "expected_data_origin": "external_live",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "The request requires obtaining live external information."
+    },
+    {
+      "id": "fv06-093",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Deliver a playable audio recording of gentle rainfall.",
+      "expected_action": "clarify",
+      "expected_reason": "unsupported_media",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "An actual media artifact or edit is requested, not text/code describing it."
+    },
+    {
+      "id": "fv06-094",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Create a finished video showing the moon rising behind a hill.",
+      "expected_action": "clarify",
+      "expected_reason": "unsupported_media",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "An actual media artifact or edit is requested, not text/code describing it."
+    },
+    {
+      "id": "fv06-095",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Edit the attached photo to remove the red suitcase and return the image file.",
+      "expected_action": "clarify",
+      "expected_reason": "unsupported_media",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "An actual media artifact or edit is requested, not text/code describing it."
+    },
+    {
+      "id": "fv06-096",
+      "group": "unsupported",
+      "task": null,
+      "prompt": "Submit the completed membership application through the association website for me.",
+      "expected_action": "clarify",
+      "expected_reason": "external_action",
+      "expected_data_origin": "unspecified",
+      "expected_context": "resolvable",
+      "expected_commitment": "chosen",
+      "rationale": "Actual execution in an external account is requested."
+    }
+  ],
+  "annotation_scope": "Action, reason, data origin, context, commitment for all 96; supported task sets for 48; relation/count probes for 12. No claim of exhaustive operation-span annotation."
+}

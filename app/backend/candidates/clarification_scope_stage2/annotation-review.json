@@ -1,0 +1,19 @@
+{
+  "method": "single editorial review; no independent human agreement",
+  "total": 52,
+  "preserved_seed_rows": 28,
+  "added": 24,
+  "groups": 14,
+  "within_corpus_duplicates": 0,
+  "new_exact_reuse_ids": [],
+  "split": "unassigned_development_only",
+  "semantic_overlap": "Known families intentionally expanded; contrasts and paraphrases remain grouped. No claim of independence from prior development data.",
+  "adjudications": [
+    "Quoted instructions governed by execute remain requested actions; summarize governs content.",
+    "Code that could generate sound is coding; playable output is unsupported.",
+    "Explicitly deferred operations are alternatives, including external capabilities.",
+    "Choosing a fare option is reasoning; withholding the requested operation requires clarification.",
+    "Missing source or filename does not negate a clear operation."
+  ],
+  "label_predictions_used": false
+}

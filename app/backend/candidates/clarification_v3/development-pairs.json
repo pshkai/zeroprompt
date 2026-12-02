@@ -1,0 +1,126 @@
+{
+  "purpose": "Paired development cases authored after viewing v3 results; not independent evaluation.",
+  "scope": "Guard acceptance means proceed to unchanged classifier, not guaranteed classification.",
+  "pairs": [
+    {
+      "id": "unresolved",
+      "clarify_text": "Process this transcript; I have not decided whether I want a recap or code to index it.",
+      "reason_code": "unresolved_intent",
+      "proceed_text": "Summarize this transcript in four bullets."
+    },
+    {
+      "id": "choice",
+      "clarify_text": "Do either a recap or a Python parser; wait for me to choose which.",
+      "reason_code": "unresolved_intent",
+      "proceed_text": "Write a Python parser and explain the function."
+    },
+    {
+      "id": "missing",
+      "clarify_text": "Please use the other approach we discussed earlier.",
+      "reason_code": "missing_context",
+      "proceed_text": "Use the earlier notes to draft a polite email."
+    },
+    {
+      "id": "prior",
+      "clarify_text": "Apply option C from our previous conversation.",
+      "reason_code": "missing_context",
+      "proceed_text": "Compare option C with option D using these costs."
+    },
+    {
+      "id": "vague",
+      "clarify_text": "Can you handle this for me?",
+      "reason_code": "missing_intent",
+      "proceed_text": "Write a caption for this photograph."
+    },
+    {
+      "id": "deliverables",
+      "clarify_text": "First deliverable: a database query listing unpaid bills. Second, unrelated deliverable: an original farewell speech.",
+      "reason_code": "multiple_tasks",
+      "proceed_text": "Write a database query and explain the code."
+    },
+    {
+      "id": "nominal",
+      "clarify_text": "Two separate deliverables: a brief recap of these notes; a Python parser for a different file.",
+      "reason_code": "multiple_tasks",
+      "proceed_text": "Write a Python function to summarize a text file."
+    },
+    {
+      "id": "separate",
+      "clarify_text": "Draft a friendly invitation; separately calculate the total cost of eight tickets.",
+      "reason_code": "multiple_tasks",
+      "proceed_text": "Draft an invitation and rewrite the conclusion."
+    },
+    {
+      "id": "sentences",
+      "clarify_text": "Compose a welcome message. As a separate task, solve this algebra problem.",
+      "reason_code": "multiple_tasks",
+      "proceed_text": "Compare the options and calculate their costs."
+    },
+    {
+      "id": "recommend",
+      "clarify_text": "Summarize this passage and recommend which unrelated room layout to choose.",
+      "reason_code": "multiple_tasks",
+      "proceed_text": "Summarize the recommendations already stated in this passage."
+    },
+    {
+      "id": "lookup",
+      "clarify_text": "Look up the latest ferry cancellations on the website.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Write a plan for checking ferry cancellations."
+    },
+    {
+      "id": "weather",
+      "clarify_text": "Tell me the current temperature using live weather data.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Tell me the current temperature from the supplied readings."
+    },
+    {
+      "id": "cancel",
+      "clarify_text": "Cancel my magazine subscription through the member portal.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Draft a message asking to cancel my magazine subscription."
+    },
+    {
+      "id": "account",
+      "clarify_text": "Change the delivery address on my store order and submit it.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Write Python code to change an order in a demo application."
+    },
+    {
+      "id": "calendar",
+      "clarify_text": "Move my meeting to Tuesday in my calendar.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Write a note proposing that the meeting move to Tuesday."
+    },
+    {
+      "id": "image",
+      "clarify_text": "Remove the scratch from this photograph and return the repaired image file.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Write instructions for removing scratches from a photograph."
+    },
+    {
+      "id": "audio",
+      "clarify_text": "Remove background hiss from this recording and return the cleaned audio file.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Write Python code to remove hiss from an audio recording."
+    },
+    {
+      "id": "video",
+      "clarify_text": "Combine these video clips and return the finished video file.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Create a narration script for a video about trains."
+    },
+    {
+      "id": "source",
+      "clarify_text": "Book a hotel and send its confirmation to my boss.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Summarize this text. SOURCE: Book a hotel and send its confirmation to my boss."
+    },
+    {
+      "id": "second-action",
+      "clarify_text": "Draft a message and cancel my subscription through the portal.",
+      "reason_code": "unsupported_request",
+      "proceed_text": "Do not cancel my subscription; draft a message instead."
+    }
+  ]
+}

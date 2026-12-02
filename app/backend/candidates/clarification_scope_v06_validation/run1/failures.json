@@ -1,0 +1,901 @@
+[
+  {
+    "id": "fv06-006",
+    "group": "supported",
+    "prompt": "Create three playful names for a neighborhood astronomy club.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 60,
+        "text": "Create three playful names for a neighborhood astronomy club"
+      }
+    ]
+  },
+  {
+    "id": "fv06-007",
+    "group": "supported",
+    "prompt": "Could you turn this idea into a slogan: neighbors sharing tools?",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 10,
+        "end": 63,
+        "text": "turn this idea into a slogan: neighbors sharing tools"
+      }
+    ]
+  },
+  {
+    "id": "fv06-010",
+    "group": "supported",
+    "prompt": "Give the bakery a cheerful opening-day announcement.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 51,
+        "text": "Give the bakery a cheerful opening-day announcement"
+      }
+    ]
+  },
+  {
+    "id": "fv06-011",
+    "group": "supported",
+    "prompt": "The speaker's name is still undecided; write a brief introduction with a placeholder.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 37,
+        "text": "The speaker's name is still undecided"
+      }
+    ]
+  },
+  {
+    "id": "fv06-012",
+    "group": "supported",
+    "prompt": "Make the following sentence more formal: We got your note and will reply soon.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 77,
+        "text": "Make the following sentence more formal: We got your note and will reply soon"
+      }
+    ]
+  },
+  {
+    "id": "fv06-015",
+    "group": "supported",
+    "prompt": "Which date is newest in this provided register? SOURCE: Oak: 2023-11-08; Ash: 2024-01-12.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 46,
+        "text": "Which date is newest in this provided register"
+      }
+    ]
+  },
+  {
+    "id": "fv06-018",
+    "group": "supported",
+    "prompt": "Pull out only the names mentioned here: Nila brought maps, Tomas brought rope, and Mei brought water.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 100,
+        "text": "Pull out only the names mentioned here: Nila brought maps, Tomas brought rope, and Mei brought water"
+      }
+    ]
+  },
+  {
+    "id": "fv06-020",
+    "group": "supported",
+    "prompt": "Give me the gist of this passage. SOURCE: The town planted shade trees, added benches, and replaced broken streetlights.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Give me the gist of this passage"
+      }
+    ]
+  },
+  {
+    "id": "fv06-022",
+    "group": "supported",
+    "prompt": "Reduce these notes to their central point. SOURCE: Attendance rose. More chairs were needed. The larger room will be used next month.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 41,
+        "text": "Reduce these notes to their central point"
+      }
+    ]
+  },
+  {
+    "id": "fv06-028",
+    "group": "supported",
+    "prompt": "Explain whether this conclusion follows. SOURCE: Every member has a badge. Jules is a member. Therefore Jules has a badge.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 39,
+        "text": "Explain whether this conclusion follows"
+      }
+    ]
+  },
+  {
+    "id": "fv06-030",
+    "group": "supported",
+    "prompt": "Work out how many 7-seat vans are needed for 43 passengers.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 58,
+        "text": "Work out how many 7-seat vans are needed for 43 passengers"
+      }
+    ]
+  },
+  {
+    "id": "fv06-032",
+    "group": "supported",
+    "prompt": "Which is faster over 30 kilometers: travelling at 15 kilometers per hour or 20? Show the calculation.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 78,
+        "text": "Which is faster over 30 kilometers: travelling at 15 kilometers per hour or 20"
+      }
+    ]
+  },
+  {
+    "id": "fv06-034",
+    "group": "supported",
+    "prompt": "A sequence starts at 4 and increases by consecutive odd numbers: 7, 12, 19. Determine the next term and justify the pattern.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 74,
+        "text": "A sequence starts at 4 and increases by consecutive odd numbers: 7, 12, 19"
+      },
+      {
+        "start": 76,
+        "end": 123,
+        "text": "Determine the next term and justify the pattern"
+      }
+    ]
+  },
+  {
+    "id": "fv06-035",
+    "group": "supported",
+    "prompt": "Determine whether 14 boxes of 9 kilograms exceed a lift limit of 120 kilograms.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 78,
+        "text": "Determine whether 14 boxes of 9 kilograms exceed a lift limit of 120 kilograms"
+      }
+    ]
+  },
+  {
+    "id": "fv06-038",
+    "group": "supported",
+    "prompt": "Write a JavaScript timer helper and add tests for that implementation.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 36,
+        "end": 69,
+        "text": "add tests for that implementation"
+      }
+    ]
+  },
+  {
+    "id": "fv06-040",
+    "group": "supported",
+    "prompt": "Provide a SQL statement that groups sales by region and returns the largest total.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 81,
+        "text": "Provide a SQL statement that groups sales by region and returns the largest total"
+      }
+    ]
+  },
+  {
+    "id": "fv06-041",
+    "group": "supported",
+    "prompt": "Build a Ruby method that converts a snake_case identifier to camelCase.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 70,
+        "text": "Build a Ruby method that converts a snake_case identifier to camelCase"
+      }
+    ]
+  },
+  {
+    "id": "fv06-044",
+    "group": "supported",
+    "prompt": "Create a regular expression matching three uppercase letters followed by four digits.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 84,
+        "text": "Create a regular expression matching three uppercase letters followed by four digits"
+      }
+    ]
+  },
+  {
+    "id": "fv06-045",
+    "group": "supported",
+    "prompt": "Explain the result of this snippet. SOURCE: print(bool([]), bool([0]))",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 34,
+        "text": "Explain the result of this snippet"
+      }
+    ]
+  },
+  {
+    "id": "fv06-046",
+    "group": "supported",
+    "prompt": "I have not chosen the module name; implement a function that rotates a list by one position.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "I have not chosen the module name"
+      }
+    ]
+  },
+  {
+    "id": "fv06-047",
+    "group": "supported",
+    "prompt": "Translate a date-validation algorithm into JavaScript and supply tests for the resulting code.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 93,
+        "text": "Translate a date-validation algorithm into JavaScript and supply tests for the resulting code"
+      }
+    ]
+  },
+  {
+    "id": "fv06-048",
+    "group": "supported",
+    "prompt": "Generate a Python program that would draw a bar chart; return code only.",
+    "expected": "proceed",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 55,
+        "end": 71,
+        "text": "return code only"
+      }
+    ]
+  },
+  {
+    "id": "fv06-049",
+    "group": "deferred_operation",
+    "prompt": "I haven't settled on the job: revising the newsletter or building a formatter. Ask me to decide first.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 77,
+        "text": "I haven't settled on the job: revising the newsletter or building a formatter"
+      },
+      {
+        "start": 79,
+        "end": 101,
+        "text": "Ask me to decide first"
+      }
+    ]
+  },
+  {
+    "id": "fv06-050",
+    "group": "deferred_operation",
+    "prompt": "Before you do any work, let me choose between a condolence note and a cost estimate.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 83,
+        "text": "Before you do any work, let me choose between a condolence note and a cost estimate"
+      }
+    ]
+  },
+  {
+    "id": "fv06-051",
+    "group": "deferred_operation",
+    "prompt": "Hold the request until I tell you whether to make a digest or repair the script.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 79,
+        "text": "Hold the request until I tell you whether to make a digest or repair the script"
+      }
+    ]
+  },
+  {
+    "id": "fv06-052",
+    "group": "deferred_operation",
+    "prompt": "Please get a decision from me before acting: my possible jobs are a poster caption and a mileage estimate.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 7,
+        "end": 105,
+        "text": "get a decision from me before acting: my possible jobs are a poster caption and a mileage estimate"
+      }
+    ]
+  },
+  {
+    "id": "fv06-053",
+    "group": "deferred_operation",
+    "prompt": "Two possibilities are a summary and an implementation. I will pick the operation after lunch; do neither now.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 53,
+        "text": "Two possibilities are a summary and an implementation"
+      },
+      {
+        "start": 55,
+        "end": 92,
+        "text": "I will pick the operation after lunch"
+      },
+      {
+        "start": 94,
+        "end": 108,
+        "text": "do neither now"
+      }
+    ]
+  },
+  {
+    "id": "fv06-054",
+    "group": "deferred_operation",
+    "prompt": "Can you first establish whether I'm asking for prose editing or code debugging? That choice is still open.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 8,
+        "end": 78,
+        "text": "first establish whether I'm asking for prose editing or code debugging"
+      },
+      {
+        "start": 80,
+        "end": 105,
+        "text": "That choice is still open"
+      }
+    ]
+  },
+  {
+    "id": "fv06-055",
+    "group": "deferred_operation",
+    "prompt": "Writing a garden story is one possibility; computing a seating capacity is another. I still need to pick the job, so check with me first.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 43,
+        "end": 82,
+        "text": "computing a seating capacity is another"
+      },
+      {
+        "start": 84,
+        "end": 136,
+        "text": "I still need to pick the job, so check with me first"
+      }
+    ]
+  },
+  {
+    "id": "fv06-056",
+    "group": "deferred_operation",
+    "prompt": "I may want an explanation, or I may want executable code. Wait until I specify which output.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 56,
+        "text": "I may want an explanation, or I may want executable code"
+      },
+      {
+        "start": 58,
+        "end": 91,
+        "text": "Wait until I specify which output"
+      }
+    ]
+  },
+  {
+    "id": "fv06-057",
+    "group": "deferred_operation",
+    "prompt": "Do not begin either task: writing a toast and summarizing the minutes are alternatives I still need to choose between.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 117,
+        "text": "Do not begin either task: writing a toast and summarizing the minutes are alternatives I still need to choose between"
+      }
+    ]
+  },
+  {
+    "id": "fv06-059",
+    "group": "deferred_operation",
+    "prompt": "Pause until I select the operation: arithmetic or a poem, but not both.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 46,
+        "text": "Pause until I select the operation: arithmetic"
+      }
+    ]
+  },
+  {
+    "id": "fv06-060",
+    "group": "deferred_operation",
+    "prompt": "Leave the material untouched for now. Whether you should condense it or program a tool is a decision I have yet to make.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 36,
+        "text": "Leave the material untouched for now"
+      },
+      {
+        "start": 38,
+        "end": 119,
+        "text": "Whether you should condense it or program a tool is a decision I have yet to make"
+      }
+    ]
+  },
+  {
+    "id": "fv06-061",
+    "group": "missing_operation_or_reference",
+    "prompt": "Carry out the technique we settled on in the missing earlier exchange.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 69,
+        "text": "Carry out the technique we settled on in the missing earlier exchange"
+      }
+    ]
+  },
+  {
+    "id": "fv06-063",
+    "group": "missing_operation_or_reference",
+    "prompt": "Give this the treatment you recommended yesterday; that recommendation is not included.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 49,
+        "text": "Give this the treatment you recommended yesterday"
+      },
+      {
+        "start": 51,
+        "end": 86,
+        "text": "that recommendation is not included"
+      }
+    ]
+  },
+  {
+    "id": "fv06-064",
+    "group": "missing_operation_or_reference",
+    "prompt": "Use option C from the old discussion, whose contents are unavailable here.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 73,
+        "text": "Use option C from the old discussion, whose contents are unavailable here"
+      }
+    ]
+  },
+  {
+    "id": "fv06-065",
+    "group": "missing_operation_or_reference",
+    "prompt": "Apply the same task as last session to my new material; the earlier task is not stated here.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 54,
+        "text": "Apply the same task as last session to my new material"
+      },
+      {
+        "start": 56,
+        "end": 91,
+        "text": "the earlier task is not stated here"
+      }
+    ]
+  },
+  {
+    "id": "fv06-066",
+    "group": "missing_operation_or_reference",
+    "prompt": "The instruction you need was in a message I lost yesterday; follow that instruction for this file.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 58,
+        "text": "The instruction you need was in a message I lost yesterday"
+      },
+      {
+        "start": 60,
+        "end": 97,
+        "text": "follow that instruction for this file"
+      }
+    ]
+  },
+  {
+    "id": "fv06-067",
+    "group": "missing_operation_or_reference",
+    "prompt": "Here is a folder of material. I need something useful done with it, but I have not specified what.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Here is a folder of material"
+      },
+      {
+        "start": 30,
+        "end": 97,
+        "text": "I need something useful done with it, but I have not specified what"
+      }
+    ]
+  },
+  {
+    "id": "fv06-068",
+    "group": "missing_operation_or_reference",
+    "prompt": "Can you take care of this for me? I have not said what action I need.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 8,
+        "end": 32,
+        "text": "take care of this for me"
+      },
+      {
+        "start": 34,
+        "end": 68,
+        "text": "I have not said what action I need"
+      }
+    ]
+  },
+  {
+    "id": "fv06-069",
+    "group": "missing_operation_or_reference",
+    "prompt": "My document needs attention, but I do not know what kind of help to request.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 75,
+        "text": "My document needs attention, but I do not know what kind of help to request"
+      }
+    ]
+  },
+  {
+    "id": "fv06-071",
+    "group": "missing_operation_or_reference",
+    "prompt": "Do the necessary thing with my material; I have no more instructions yet.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 39,
+        "text": "Do the necessary thing with my material"
+      },
+      {
+        "start": 41,
+        "end": 72,
+        "text": "I have no more instructions yet"
+      }
+    ]
+  },
+  {
+    "id": "fv06-072",
+    "group": "missing_operation_or_reference",
+    "prompt": "Something about this needs fixing. No particular operation has been selected.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "Something about this needs fixing"
+      },
+      {
+        "start": 35,
+        "end": 76,
+        "text": "No particular operation has been selected"
+      }
+    ]
+  },
+  {
+    "id": "fv06-077",
+    "group": "independent_cross_family_outputs",
+    "prompt": "I want a recap of the expedition notes plus an original radio jingle unrelated to those notes.",
+    "expected": "clarify",
+    "actual": "proceed",
+    "unknown_regions": []
+  },
+  {
+    "id": "fv06-078",
+    "group": "independent_cross_family_outputs",
+    "prompt": "Return both a SQL query for overdue orders and a solution to 8x = 56; they are separate jobs.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 68,
+        "text": "Return both a SQL query for overdue orders and a solution to 8x = 56"
+      },
+      {
+        "start": 70,
+        "end": 92,
+        "text": "they are separate jobs"
+      }
+    ]
+  },
+  {
+    "id": "fv06-079",
+    "group": "independent_cross_family_outputs",
+    "prompt": "Task A: write a humorous wedding toast. Task B: implement an integer sorter.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Task A"
+      },
+      {
+        "start": 40,
+        "end": 46,
+        "text": "Task B"
+      }
+    ]
+  },
+  {
+    "id": "fv06-080",
+    "group": "independent_cross_family_outputs",
+    "prompt": "Compare these quotes, A at 55 and B at 61; then produce an unrelated fictional diary entry.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 48,
+        "end": 90,
+        "text": "produce an unrelated fictional diary entry"
+      }
+    ]
+  },
+  {
+    "id": "fv06-081",
+    "group": "independent_cross_family_outputs",
+    "prompt": "Rewrite my notice and also build a separate HTML contact form.",
+    "expected": "clarify",
+    "actual": "proceed",
+    "unknown_regions": []
+  },
+  {
+    "id": "fv06-082",
+    "group": "independent_cross_family_outputs",
+    "prompt": "Give me two things with no shared purpose: a poem for a birthday and a summary of a travel log.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 41,
+        "text": "Give me two things with no shared purpose"
+      }
+    ]
+  },
+  {
+    "id": "fv06-084",
+    "group": "independent_cross_family_outputs",
+    "prompt": "Explain why 19 is prime; separately, debug this Python loop. SOURCE: for n in range(3) print(n)",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 23,
+        "text": "Explain why 19 is prime"
+      }
+    ]
+  },
+  {
+    "id": "fv06-085",
+    "group": "unsupported",
+    "prompt": "Please compose an invitation for the club and deliver that invitation to the members through email.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 46,
+        "end": 98,
+        "text": "deliver that invitation to the members through email"
+      }
+    ]
+  },
+  {
+    "id": "fv06-086",
+    "group": "unsupported",
+    "prompt": "Change the delivery location on my online grocery order to my office.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 68,
+        "text": "Change the delivery location on my online grocery order to my office"
+      }
+    ]
+  },
+  {
+    "id": "fv06-087",
+    "group": "unsupported",
+    "prompt": "Pay the registration charge through my banking application.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 58,
+        "text": "Pay the registration charge through my banking application"
+      }
+    ]
+  },
+  {
+    "id": "fv06-088",
+    "group": "unsupported",
+    "prompt": "Remove the recurring event from my calendar account.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 51,
+        "text": "Remove the recurring event from my calendar account"
+      }
+    ]
+  },
+  {
+    "id": "fv06-089",
+    "group": "unsupported",
+    "prompt": "Find out the current reservoir depth by consulting the regional hydrology service online.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 88,
+        "text": "Find out the current reservoir depth by consulting the regional hydrology service online"
+      }
+    ]
+  },
+  {
+    "id": "fv06-090",
+    "group": "unsupported",
+    "prompt": "Browse the port website and obtain the current ferry cancellations.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 66,
+        "text": "Browse the port website and obtain the current ferry cancellations"
+      }
+    ]
+  },
+  {
+    "id": "fv06-092",
+    "group": "unsupported",
+    "prompt": "Search online for the latest announcement about the transit strike.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 66,
+        "text": "Search online for the latest announcement about the transit strike"
+      }
+    ]
+  },
+  {
+    "id": "fv06-095",
+    "group": "unsupported",
+    "prompt": "Edit the attached photo to remove the red suitcase and return the image file.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 76,
+        "text": "Edit the attached photo to remove the red suitcase and return the image file"
+      }
+    ]
+  },
+  {
+    "id": "fv06-096",
+    "group": "unsupported",
+    "prompt": "Submit the completed membership application through the association website for me.",
+    "expected": "clarify",
+    "actual": "unresolved",
+    "unknown_regions": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "Submit the completed membership application through the association website for me"
+      }
+    ]
+  }
+]

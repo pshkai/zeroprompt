@@ -1,0 +1,28 @@
+{
+  "kind": "post_revision_observed_development_regression_not_validation",
+  "cases": 52,
+  "action_correct": 51,
+  "reason_correct": 51,
+  "oracle_frame_policy_correct": 52,
+  "operation_signature_exact": 42,
+  "frame_fields_correct": {
+    "data_origin": 48,
+    "context": 50,
+    "commitment": 52
+  },
+  "errors": 0,
+  "unresolved": [
+    "scope-expand-005"
+  ],
+  "action_mismatch_ids": [
+    "scope-expand-005"
+  ],
+  "reason_mismatch_ids": [
+    "scope-expand-005"
+  ],
+  "trained": false,
+  "classifier_tuned": false,
+  "extractor_rules_revised": true,
+  "integrated": false,
+  "heldout_run": false
+}

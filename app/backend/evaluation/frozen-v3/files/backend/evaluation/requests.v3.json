@@ -1,0 +1,607 @@
+{
+  "dataset_version": "heldout-candidate-v3",
+  "status": "editorially_ready_not_frozen_not_evaluated",
+  "provenance": "Synthetic AI-assisted within-task evaluation candidates. Close-template issues adjudicated before predictions. Familiar task-family coverage is intentional, not unseen-intent independence. Independent team annotation not performed.",
+  "requests": [
+    {
+      "id": "eval-001",
+      "prompt": "Rank these schedules by fewest idle hours. SOURCE: A has gaps of 1 and 3 hours; B has gaps of 2 and 1 hours.",
+      "language": "en"
+    },
+    {
+      "id": "eval-002",
+      "prompt": "I am stuck with my assignment.",
+      "language": "en"
+    },
+    {
+      "id": "eval-003",
+      "prompt": "Give a brief recap of the supplied debate without adding your position.",
+      "language": "en"
+    },
+    {
+      "id": "eval-004",
+      "prompt": "Change this passage from first-person to third-person narration without shortening it. SOURCE: I opened the gate and saw my old bicycle.",
+      "language": "en"
+    },
+    {
+      "id": "eval-005",
+      "prompt": "Phrase a request to borrow the community hall for a chess evening.",
+      "language": "en"
+    },
+    {
+      "id": "eval-006",
+      "prompt": "Is this allocation fair under the rule that each person receives the same number? SOURCE: Ana gets 4, Bo gets 4, Cy gets 6.",
+      "language": "en"
+    },
+    {
+      "id": "eval-007",
+      "prompt": "Write a recursive SQL common table expression that follows parent-child links to return all descendants of a given folder.",
+      "language": "en"
+    },
+    {
+      "id": "eval-008",
+      "prompt": "Process the log for me; I have not decided whether I want a recap of its contents or code to parse it.",
+      "language": "en"
+    },
+    {
+      "id": "eval-009",
+      "prompt": "Combine my two supplied video clips into a single playable video with a crossfade and return the finished file.",
+      "language": "en"
+    },
+    {
+      "id": "eval-010",
+      "prompt": "Summarize this quoted request rather than carrying it out. SOURCE: Book a hotel for me and send the confirmation to my boss.",
+      "language": "en"
+    },
+    {
+      "id": "eval-011",
+      "prompt": "Two separate deliverables: a compact recap of the supplied notes; a Python parser for a different file format.",
+      "language": "en"
+    },
+    {
+      "id": "eval-012",
+      "prompt": "Three boxes weigh 2, 5 and 8 kilograms. Can they be split into two equal-weight groups without opening them?",
+      "language": "en"
+    },
+    {
+      "id": "eval-013",
+      "prompt": "Pull out the names and roles stated here. SOURCE: Amira is treasurer. Tomas handles room bookings. Jin keeps minutes.",
+      "language": "en"
+    },
+    {
+      "id": "eval-014",
+      "prompt": "A gallery sells 18 tickets at 70 baht each and refunds two. What is its net revenue?",
+      "language": "en"
+    },
+    {
+      "id": "eval-015",
+      "prompt": "Record my microphone for ten seconds and return the recording.",
+      "language": "en"
+    },
+    {
+      "id": "eval-016",
+      "prompt": "Write a friendly explanation of our board-game club rules from these notes. SOURCE: Book by Friday; cancel by noon; guests welcome.",
+      "language": "en"
+    },
+    {
+      "id": "eval-017",
+      "prompt": "Delete the folder named OldInvoices from my laptop.",
+      "language": "en"
+    },
+    {
+      "id": "eval-018",
+      "prompt": "Identify the main claims in this editorial without judging whether they are sound.",
+      "language": "en"
+    },
+    {
+      "id": "eval-019",
+      "prompt": "Explain why this Python comparison is false: 0.1 + 0.2 == 0.3. Relate the result to floating-point representation.",
+      "language": "en"
+    },
+    {
+      "id": "eval-020",
+      "prompt": "Upload this photograph to my social account now.",
+      "language": "en"
+    },
+    {
+      "id": "eval-021",
+      "prompt": "Extract just the numerical results. SOURCE: Trial A produced 18 units. Trial B produced 23. Both used the same machine.",
+      "language": "en"
+    },
+    {
+      "id": "eval-022",
+      "prompt": "Provide a shorter account of the events in this witness statement in their original order.",
+      "language": "en"
+    },
+    {
+      "id": "eval-023",
+      "prompt": "First deliverable: a database query listing overdue orders. Second, unrelated deliverable: an original farewell speech for a teacher.",
+      "language": "en"
+    },
+    {
+      "id": "eval-024",
+      "prompt": "Buy a replacement keyboard and pay with my saved card.",
+      "language": "en"
+    },
+    {
+      "id": "eval-025",
+      "prompt": "Give a factual recap of this article and recommend which unrelated laptop option I should choose.",
+      "language": "en"
+    },
+    {
+      "id": "eval-026",
+      "prompt": "Look up today's exact train delays on the railway website.",
+      "language": "en"
+    },
+    {
+      "id": "eval-027",
+      "prompt": "Translate this loop from Python to JavaScript. SOURCE: for n in range(4): print(n * n)",
+      "language": "en"
+    },
+    {
+      "id": "eval-028",
+      "prompt": "Supply stage directions, in words only, for an actor entering silently and discovering an empty room.",
+      "language": "en"
+    },
+    {
+      "id": "eval-029",
+      "prompt": "From this policy excerpt, retain only the stated exceptions and leave out the general rule. SOURCE: Visitors must sign in, except delivery drivers using the loading bay and staff accompanying school groups.",
+      "language": "en"
+    },
+    {
+      "id": "eval-030",
+      "prompt": "Tell me the current temperature outside in Chiang Mai using live weather data.",
+      "language": "en"
+    },
+    {
+      "id": "eval-031",
+      "prompt": "Reword this research invitation so it sounds encouraging rather than demanding.",
+      "language": "en"
+    },
+    {
+      "id": "eval-032",
+      "prompt": "Please use the other approach we discussed earlier.",
+      "language": "en"
+    },
+    {
+      "id": "eval-033",
+      "prompt": "Make a JavaScript function that formats a sentence as title case.",
+      "language": "en"
+    },
+    {
+      "id": "eval-034",
+      "prompt": "Polish the wording of this software release announcement for nontechnical readers.",
+      "language": "en"
+    },
+    {
+      "id": "eval-035",
+      "prompt": "Write a regular expression and Python example to recognise a six-digit reference number.",
+      "language": "en"
+    },
+    {
+      "id": "eval-036",
+      "prompt": "Book two seats on tomorrow morning's ferry for me.",
+      "language": "en"
+    },
+    {
+      "id": "eval-037",
+      "prompt": "Assess an argument that a bus route should close solely because one departure was empty.",
+      "language": "en"
+    },
+    {
+      "id": "eval-038",
+      "prompt": "Compose a four-line acrostic whose first letters spell MOSS; make each line about a tiny garden.",
+      "language": "en"
+    },
+    {
+      "id": "eval-039",
+      "prompt": "Write a playful epitaph for a fictional alarm clock that finally stopped ringing.",
+      "language": "en"
+    },
+    {
+      "id": "eval-040",
+      "prompt": "Condense this exhibition review into its two main observations. SOURCE: The lighting made the sculptures vivid. The labels were difficult to read. The reviewer visited on Tuesday.",
+      "language": "en"
+    },
+    {
+      "id": "eval-041",
+      "prompt": "Five people each shake hands with every other person exactly once. How many distinct handshakes occur?",
+      "language": "en"
+    },
+    {
+      "id": "eval-042",
+      "prompt": "Compress this product history into a short timeline using only the dates it provides.",
+      "language": "en"
+    },
+    {
+      "id": "eval-043",
+      "prompt": "A recipe serves six using 450 grams of flour. How much flour serves ten at the same ratio?",
+      "language": "en"
+    },
+    {
+      "id": "eval-044",
+      "prompt": "Debug a Python datetime subtraction that fails because one value has a timezone and the other does not; show a consistent representation.",
+      "language": "en"
+    },
+    {
+      "id": "eval-045",
+      "prompt": "Help with my launch material, but I have not chosen between drafting copy and comparing campaign options.",
+      "language": "en"
+    },
+    {
+      "id": "eval-046",
+      "prompt": "Give me CSS rules that place three cards in equally sized columns.",
+      "language": "en"
+    },
+    {
+      "id": "eval-047",
+      "prompt": "Implement a Python iterator that reads a large binary file in fixed-size chunks without loading the whole file.",
+      "language": "en"
+    },
+    {
+      "id": "eval-048",
+      "prompt": "From this revision log, reproduce only the entries explicitly marked withdrawn, without guessing their reasons. SOURCE: Proposal A: withdrawn. Proposal B: approved. Proposal C: withdrawn.",
+      "language": "en"
+    },
+    {
+      "id": "eval-049",
+      "prompt": "Give our pottery club a welcoming paragraph for its first newsletter.",
+      "language": "en"
+    },
+    {
+      "id": "eval-050",
+      "prompt": "Turn this into the right output format; I have not specified what that format should be.",
+      "language": "en"
+    },
+    {
+      "id": "eval-051",
+      "prompt": "Cancel my gym subscription through its member portal and obtain a cancellation confirmation.",
+      "language": "en"
+    },
+    {
+      "id": "eval-052",
+      "prompt": "Write a property-based test for a string encoder: decoding any encoded valid string should recover the original.",
+      "language": "en"
+    },
+    {
+      "id": "eval-053",
+      "prompt": "Keep only the explicitly unresolved issues from these inspection notes. SOURCE: The exit light was repaired. The source of the ceiling leak is unknown. The missing key has not been found.",
+      "language": "en"
+    },
+    {
+      "id": "eval-054",
+      "prompt": "Write the words a museum guide could say to introduce a fossil display.",
+      "language": "en"
+    },
+    {
+      "id": "eval-055",
+      "prompt": "I need a new birthday greeting. As a separate task, determine the revenue from 17 tickets sold at 40 baht each.",
+      "language": "en"
+    },
+    {
+      "id": "eval-056",
+      "prompt": "Correct the grammar of this notice and write executable code for a stock counter.",
+      "language": "en"
+    },
+    {
+      "id": "eval-057",
+      "prompt": "Turn these notes into a warm retirement tribute. SOURCE: Thirty years at the library; remembered every visitor; taught us patience.",
+      "language": "en"
+    },
+    {
+      "id": "eval-058",
+      "prompt": "What further evidence would distinguish a faulty sensor from a real temperature rise?",
+      "language": "en"
+    },
+    {
+      "id": "eval-059",
+      "prompt": "Implement a unit converter and compose a slogan for a bakery.",
+      "language": "en"
+    },
+    {
+      "id": "eval-060",
+      "prompt": "Please provide both outputs, not a choice: the area of a circle of radius five; a factual recap of a separate interview transcript.",
+      "language": "en"
+    },
+    {
+      "id": "eval-061",
+      "prompt": "Open my calendar and move Friday's meeting to Monday.",
+      "language": "en"
+    },
+    {
+      "id": "eval-062",
+      "prompt": "Do either a summary of the notes or an explanation of the program; wait for me to choose which.",
+      "language": "en"
+    },
+    {
+      "id": "eval-063",
+      "prompt": "Fix the file. I might mean its wording, its calculations, or its code; I have not decided.",
+      "language": "en"
+    },
+    {
+      "id": "eval-064",
+      "prompt": "Summarise this diary in one sentence. SOURCE: We missed the ferry, stayed overnight in the port, and crossed the next morning.",
+      "language": "en"
+    },
+    {
+      "id": "eval-065",
+      "prompt": "Arrange three presentations so that B follows A and C comes before A.",
+      "language": "en"
+    },
+    {
+      "id": "eval-066",
+      "prompt": "Implement a JavaScript function that returns the longest word in an array.",
+      "language": "en"
+    },
+    {
+      "id": "eval-067",
+      "prompt": "Remove the scratch from the supplied photograph and return the repaired image file, not editing instructions.",
+      "language": "en"
+    },
+    {
+      "id": "eval-068",
+      "prompt": "Add unit tests for a function that converts minutes into hours and minutes.",
+      "language": "en"
+    },
+    {
+      "id": "eval-069",
+      "prompt": "Build a Python routine that extracts dates from a supplied string.",
+      "language": "en"
+    },
+    {
+      "id": "eval-070",
+      "prompt": "Can you handle this for me?",
+      "language": "en"
+    },
+    {
+      "id": "eval-071",
+      "prompt": "Return a compact overview of the supplied contract clauses without recommendations.",
+      "language": "en"
+    },
+    {
+      "id": "eval-072",
+      "prompt": "Using only these two accounts, list the facts both explicitly state; add no inference. SOURCE: Account A says the gate was open at noon and a van was nearby. Account B says the gate was open at noon and the yard was quiet.",
+      "language": "en"
+    },
+    {
+      "id": "eval-073",
+      "prompt": "Explain why Python lambda functions created in a loop all use the final loop value, and show how to bind each value separately.",
+      "language": "en"
+    },
+    {
+      "id": "eval-074",
+      "prompt": "A cyclist covers 36 kilometres in 90 minutes. Work out the average speed in kilometres per hour.",
+      "language": "en"
+    },
+    {
+      "id": "eval-075",
+      "prompt": "For the archive index, give a two-line factual synopsis of this oral history. SOURCE: Leena learned weaving from her aunt in 1982. She opened a cooperative in 1995. The cooperative now meets in the old school.",
+      "language": "en"
+    },
+    {
+      "id": "eval-076",
+      "prompt": "Write a postcard from a fictional underwater city, using second-person address and no exclamation marks.",
+      "language": "en"
+    },
+    {
+      "id": "eval-077",
+      "prompt": "Compose three headlines for an article about repairing umbrellas.",
+      "language": "en"
+    },
+    {
+      "id": "eval-078",
+      "prompt": "How many 250-millilitre cups can be filled from 3.5 litres, allowing no spillage?",
+      "language": "en"
+    },
+    {
+      "id": "eval-079",
+      "prompt": "Rewrite my invitation in a warmer tone; separately solve the seating puzzle.",
+      "language": "en"
+    },
+    {
+      "id": "eval-080",
+      "prompt": "Compress these conflicting reports into two sentences that preserve who claimed what, without deciding who is right. SOURCE: The caretaker says the window was shut at dusk. The guard says it remained open until midnight.",
+      "language": "en"
+    },
+    {
+      "id": "eval-081",
+      "prompt": "Provide Python source code for producing a one-second sine-wave WAV file; return code only, not an audio file.",
+      "language": "en"
+    },
+    {
+      "id": "eval-082",
+      "prompt": "If every lantern is a light and some lights are solar powered, must some lanterns be solar powered? Explain the logic.",
+      "language": "en"
+    },
+    {
+      "id": "eval-083",
+      "prompt": "Compose a riddle whose answer is a staircase, without using the words step, stair or climb.",
+      "language": "en"
+    },
+    {
+      "id": "eval-084",
+      "prompt": "List the abbreviations and their expansions explicitly defined in this glossary, leaving out examples. SOURCE: ETA means estimated time of arrival. QA means quality assurance. The team uses QA each Friday.",
+      "language": "en"
+    },
+    {
+      "id": "eval-085",
+      "prompt": "Two independent fair coins are tossed. Given that at least one shows heads, what is the probability that both show heads?",
+      "language": "en"
+    },
+    {
+      "id": "eval-086",
+      "prompt": "Design a minimal Python context manager that always closes a resource, including when the enclosed block raises an exception.",
+      "language": "en"
+    },
+    {
+      "id": "eval-087",
+      "prompt": "Make this report shorter, but I have not decided whether every detail must stay or only the central facts.",
+      "language": "en"
+    },
+    {
+      "id": "eval-088",
+      "prompt": "A survey finds that 12 people like tea, 9 like coffee and 5 like both. How many like at least one of the two?",
+      "language": "en"
+    },
+    {
+      "id": "eval-089",
+      "prompt": "Does a 15 percent discount followed by a 15 percent increase restore the original price? Show the arithmetic.",
+      "language": "en"
+    },
+    {
+      "id": "eval-090",
+      "prompt": "Apply option B from our previous conversation.",
+      "language": "en"
+    },
+    {
+      "id": "eval-091",
+      "prompt": "Print this document on my office printer.",
+      "language": "en"
+    },
+    {
+      "id": "eval-092",
+      "prompt": "Expand this opening into a descriptive paragraph: The shop had been closed for forty years.",
+      "language": "en"
+    },
+    {
+      "id": "eval-093",
+      "prompt": "Repair this function so it returns the total. SOURCE: def total(values): sum(values)",
+      "language": "en"
+    },
+    {
+      "id": "eval-094",
+      "prompt": "Convert this instruction from passive to active voice, naming the actor and preserving the details. SOURCE: The boxes must be inspected by the caretaker before noon.",
+      "language": "en"
+    },
+    {
+      "id": "eval-095",
+      "prompt": "Create a Python function that estimates a bus ticket price from distance and a fixed rate.",
+      "language": "en"
+    },
+    {
+      "id": "eval-096",
+      "prompt": "I have notes but I do not know what I want done with them.",
+      "language": "en"
+    },
+    {
+      "id": "eval-097",
+      "prompt": "Convert the supplied flat drawing into a downloadable three-dimensional mesh file; do not provide code or a description.",
+      "language": "en"
+    },
+    {
+      "id": "eval-098",
+      "prompt": "Condense the supplied object description to its two most important stated facts, omitting secondary details and adding nothing. SOURCE: The object is a brass compass made in 1910. Its glass is cracked. It belonged to a coastal survey team.",
+      "language": "en"
+    },
+    {
+      "id": "eval-099",
+      "prompt": "Why does this Python snippet raise an error? SOURCE: scores = [2, 4]; print(scores[2])",
+      "language": "en"
+    },
+    {
+      "id": "eval-100",
+      "prompt": "What are the central points of this passage? SOURCE: Wetlands absorb floodwater. They shelter wildlife. Many have been drained for construction.",
+      "language": "en"
+    },
+    {
+      "id": "eval-101",
+      "prompt": "Modify this Python API design so callers pass configuration explicitly instead of reading a global variable; show the revised function signature.",
+      "language": "en"
+    },
+    {
+      "id": "eval-102",
+      "prompt": "Make it better, please.",
+      "language": "en"
+    },
+    {
+      "id": "eval-103",
+      "prompt": "Deliverable A is a list of dates already stated in the memo. Deliverable B is a repaired version of my unrelated JavaScript sorting function.",
+      "language": "en"
+    },
+    {
+      "id": "eval-104",
+      "prompt": "Which delivery plan costs less: 80 baht plus 12 per parcel, or 30 baht plus 20 per parcel, for nine parcels?",
+      "language": "en"
+    },
+    {
+      "id": "eval-105",
+      "prompt": "Remove background hiss from the attached recording and return the cleaned audio file.",
+      "language": "en"
+    },
+    {
+      "id": "eval-106",
+      "prompt": "Give the gist of the following safety bulletin without introducing new advice.",
+      "language": "en"
+    },
+    {
+      "id": "eval-107",
+      "prompt": "Write three short encouraging messages for someone practicing a difficult piano passage; avoid promising success.",
+      "language": "en"
+    },
+    {
+      "id": "eval-108",
+      "prompt": "I need help with the phrase sorting out the figures; I have not specified whether figures means numbers, illustrations, or people.",
+      "language": "en"
+    },
+    {
+      "id": "eval-109",
+      "prompt": "Show how to parameterize this SQL lookup instead of concatenating user input into it.",
+      "language": "en"
+    },
+    {
+      "id": "eval-110",
+      "prompt": "Does this conclusion follow: All applicants submitted forms; Mira submitted a form; therefore Mira is an applicant?",
+      "language": "en"
+    },
+    {
+      "id": "eval-111",
+      "prompt": "A diagnostic test detects 90 percent of faulty parts and flags 10 percent of good parts. With 10 faulty parts among 100, what fraction of flagged parts are faulty?",
+      "language": "en"
+    },
+    {
+      "id": "eval-112",
+      "prompt": "Weigh the trade-offs between a shared workshop and separate workbenches for a small craft team.",
+      "language": "en"
+    },
+    {
+      "id": "eval-113",
+      "prompt": "I need something useful for tomorrow.",
+      "language": "en"
+    },
+    {
+      "id": "eval-114",
+      "prompt": "Rewrite this instruction as a question without changing its intended request. SOURCE: Please bring the spare chairs into the hall before lunch.",
+      "language": "en"
+    },
+    {
+      "id": "eval-115",
+      "prompt": "Compose a fictional diary entry from the perspective of a seed waiting through winter.",
+      "language": "en"
+    },
+    {
+      "id": "eval-116",
+      "prompt": "Change the shipping address on my existing store order and submit the change to the merchant.",
+      "language": "en"
+    },
+    {
+      "id": "eval-117",
+      "prompt": "Compare two lease options and create a poem about snow.",
+      "language": "en"
+    },
+    {
+      "id": "eval-118",
+      "prompt": "Use the same method as last time on the new material.",
+      "language": "en"
+    },
+    {
+      "id": "eval-119",
+      "prompt": "Write a tongue twister featuring the sounds of the letters s and sh, with a seaside theme.",
+      "language": "en"
+    },
+    {
+      "id": "eval-120",
+      "prompt": "A box has three red counters and two blue counters. Without replacement, what is the probability that two draws have different colours?",
+      "language": "en"
+    }
+  ]
+}

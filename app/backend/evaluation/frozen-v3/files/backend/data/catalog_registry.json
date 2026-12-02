@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "status": "fictional-development-fixtures-not-provider-facts",
+  "profile_version": "illustrative-profiles-v2",
+  "policy_version": "illustrative-selection-v1",
+  "provenance": {
+    "kind": "illustrative",
+    "date": "2026-11-28",
+    "source": "Original dist/app.js authored midterm catalog",
+    "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+  },
+  "models": [
+    {
+      "id": "opus",
+      "display_name": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "origin": "us",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 4,
+      "output_usd_per_million": 16,
+      "context_tokens": 200000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 99,
+        "summarization": 99,
+        "reasoning": 88,
+        "coding": 88
+      },
+      "modeled_latency_seconds": 13
+    },
+    {
+      "id": "fable",
+      "display_name": "Claude Fable 5",
+      "provider": "Anthropic",
+      "origin": "us",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 6,
+      "output_usd_per_million": 22,
+      "context_tokens": 256000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 89,
+        "summarization": 89,
+        "reasoning": 90,
+        "coding": 87
+      },
+      "modeled_latency_seconds": 18
+    },
+    {
+      "id": "astra",
+      "display_name": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "origin": "us",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 8,
+      "output_usd_per_million": 30,
+      "context_tokens": 512000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 90,
+        "summarization": 90,
+        "reasoning": 99,
+        "coding": 91
+      },
+      "modeled_latency_seconds": 17
+    },
+    {
+      "id": "sol",
+      "display_name": "GPT-6.1 Sol",
+      "provider": "OpenAI",
+      "origin": "us",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 3,
+      "output_usd_per_million": 12,
+      "context_tokens": 256000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 89,
+        "summarization": 89,
+        "reasoning": 91,
+        "coding": 99
+      },
+      "modeled_latency_seconds": 10
+    },
+    {
+      "id": "gemini",
+      "display_name": "Gemini 4 Argon",
+      "provider": "Google",
+      "origin": "us",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 2,
+      "output_usd_per_million": 8,
+      "context_tokens": 1024000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 85,
+        "summarization": 85,
+        "reasoning": 87,
+        "coding": 88
+      },
+      "modeled_latency_seconds": 8
+    },
+    {
+      "id": "qwen",
+      "display_name": "Qwen 3.8",
+      "provider": "Alibaba",
+      "origin": "china",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 1,
+      "output_usd_per_million": 4,
+      "context_tokens": 256000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 84,
+        "summarization": 84,
+        "reasoning": 88,
+        "coding": 89
+      },
+      "modeled_latency_seconds": 9
+    },
+    {
+      "id": "kimi",
+      "display_name": "Kimi K3",
+      "provider": "Moonshot AI",
+      "origin": "china",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 1.5,
+      "output_usd_per_million": 6,
+      "context_tokens": 512000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 87,
+        "summarization": 87,
+        "reasoning": 90,
+        "coding": 86
+      },
+      "modeled_latency_seconds": 12
+    },
+    {
+      "id": "muse",
+      "display_name": "Muse Wonder 1.0",
+      "provider": "Meta",
+      "origin": "us",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 1.2,
+      "output_usd_per_million": 4.8,
+      "context_tokens": 128000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 91,
+        "summarization": 91,
+        "reasoning": 83,
+        "coding": 80
+      },
+      "modeled_latency_seconds": 7
+    },
+    {
+      "id": "deepseek",
+      "display_name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "origin": "china",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 0.3,
+      "output_usd_per_million": 1.2,
+      "context_tokens": 128000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 81,
+        "summarization": 81,
+        "reasoning": 88,
+        "coding": 94
+      },
+      "modeled_latency_seconds": 5
+    },
+    {
+      "id": "grok",
+      "display_name": "Grok 4.7",
+      "provider": "SpaceX",
+      "origin": "us",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 2.5,
+      "output_usd_per_million": 10,
+      "context_tokens": 256000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 85,
+        "summarization": 85,
+        "reasoning": 90,
+        "coding": 86
+      },
+      "modeled_latency_seconds": 9
+    },
+    {
+      "id": "glm",
+      "display_name": "GLM 5.3",
+      "provider": "Z.ai",
+      "origin": "china",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 1.4,
+      "output_usd_per_million": 4.4,
+      "context_tokens": 200000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 85,
+        "summarization": 85,
+        "reasoning": 89,
+        "coding": 93
+      },
+      "modeled_latency_seconds": 10
+    },
+    {
+      "id": "mimo",
+      "display_name": "MiMo-V2.6-Pro",
+      "provider": "Xiaomi",
+      "origin": "china",
+      "tasks": [
+        "writing",
+        "summarization",
+        "reasoning",
+        "coding"
+      ],
+      "input_usd_per_million": 0.5,
+      "output_usd_per_million": 2,
+      "context_tokens": 128000,
+      "profile_version": "illustrative-profiles-v2",
+      "provenance": {
+        "kind": "illustrative",
+        "date": "2026-11-28",
+        "source": "Original dist/app.js authored midterm catalog",
+        "note": "Existing demo identities, prices, fits and times are unverified authored assumptions, not provider specifications. Summary fit provisionally reuses writing fit. No mapping from the three fictional test fixtures."
+      },
+      "task_fit": {
+        "writing": 84,
+        "summarization": 84,
+        "reasoning": 86,
+        "coding": 90
+      },
+      "modeled_latency_seconds": 6
+    }
+  ]
+}

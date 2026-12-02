@@ -1,0 +1,218 @@
+{
+  "request": {
+    "prompt": "Write one short sentence welcoming Mira to the ZeroPrompt project.",
+    "priority": "economy",
+    "constraints": {
+      "manual_model": "qwen",
+      "output_tokens": 128,
+      "budget_usd": 0.01
+    }
+  },
+  "result": {
+    "version": "connected-routing-2",
+    "classification": {
+      "status": "needs_clarification",
+      "task": null,
+      "suggested_task": "writing",
+      "scores": {
+        "writing": 0.31826928397848914,
+        "summarization": 0.25486682332180377,
+        "reasoning": 0.18710579560182972,
+        "coding": 0.23975809709787735
+      },
+      "margin": 0.06340246065668537,
+      "reason": "Score or separation is too low; clarify the main task.",
+      "features": [
+        {
+          "term": "write",
+          "contribution": 0.29417078680524594
+        },
+        {
+          "term": "to",
+          "contribution": 0.15918842732689414
+        },
+        {
+          "term": "to the",
+          "contribution": 0.13539667636369057
+        },
+        {
+          "term": "project",
+          "contribution": 0.12558762162495868
+        },
+        {
+          "term": "one",
+          "contribution": 0.004507069001597486
+        },
+        {
+          "term": "short",
+          "contribution": -0.06420516151009908
+        }
+      ],
+      "reason_code": "uncertain_classification",
+      "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+      "score_note": "Uncalibrated model scores, not guarantees of correctness."
+    },
+    "effective_task": "general",
+    "selected_model": "qwen",
+    "selection": {
+      "connected_execution": true,
+      "policy_version": "connected-routing-2",
+      "candidates": [
+        {
+          "id": "opus",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.00912,
+          "modeled_latency_seconds": 0,
+          "reservation": 9120000,
+          "rank": 11
+        },
+        {
+          "id": "fable",
+          "eligible": false,
+          "reasons": [
+            "estimated_budget_exceeded"
+          ],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.0228,
+          "modeled_latency_seconds": 0,
+          "reservation": 22800000
+        },
+        {
+          "id": "astra",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.00602,
+          "modeled_latency_seconds": 0,
+          "reservation": 6020000,
+          "rank": 8
+        },
+        {
+          "id": "sol",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.001806,
+          "modeled_latency_seconds": 0,
+          "reservation": 1806000,
+          "rank": 5
+        },
+        {
+          "id": "gemini",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.00912,
+          "modeled_latency_seconds": 0,
+          "reservation": 9120000,
+          "rank": 9
+        },
+        {
+          "id": "qwen",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.00030616,
+          "modeled_latency_seconds": 0,
+          "reservation": 306160,
+          "rank": 3
+        },
+        {
+          "id": "kimi",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.00236288,
+          "modeled_latency_seconds": 0,
+          "reservation": 2362880,
+          "rank": 6
+        },
+        {
+          "id": "muse",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.00912,
+          "modeled_latency_seconds": 0,
+          "reservation": 9120000,
+          "rank": 10
+        },
+        {
+          "id": "deepseek",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.000156216,
+          "modeled_latency_seconds": 0,
+          "reservation": 156216,
+          "rank": 1
+        },
+        {
+          "id": "grok",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.004048,
+          "modeled_latency_seconds": 0,
+          "reservation": 4048000,
+          "rank": 7
+        },
+        {
+          "id": "glm",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.000294,
+          "modeled_latency_seconds": 0,
+          "reservation": 294000,
+          "rank": 2
+        },
+        {
+          "id": "mimo",
+          "eligible": true,
+          "reasons": [],
+          "score": 80,
+          "task_fit": 80,
+          "estimated_cost_usd": 0.00082476,
+          "modeled_latency_seconds": 0,
+          "reservation": 824760,
+          "rank": 4
+        }
+      ],
+      "estimated_input_tokens": 1640,
+      "reserved_output_tokens": 128
+    },
+    "status": "selected",
+    "answer": "Welcome to the ZeroPrompt project, Mira!",
+    "explanation": "Selected Qwen: Qwen3.8 Flash (qwen/qwen3.8-flash). Explicit manual selection. The four-task classifier was uncertain or outside its scope; a general-text route was used, not a confident task prediction. Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.",
+    "execution": {
+      "provider": "openrouter",
+      "model": "qwen/qwen3.8-flash",
+      "response_id": "gen-1796195173-BLSS1GueChdMSSKwyIVB",
+      "seconds": 2.044,
+      "input_tokens": 123,
+      "output_tokens": 9,
+      "cost_upper_usd": 2.268e-05,
+      "verified_answer": false,
+      "budget": {
+        "limit_usd": 1.0,
+        "accounted_usd": 2.268e-05,
+        "remaining_usd": 0.99997732,
+        "halted": false
+      }
+    }
+  }
+}

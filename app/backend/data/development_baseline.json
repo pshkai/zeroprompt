@@ -1,0 +1,1331 @@
+{
+  "model_sha256": "d09a6c212917bd13ba319a2096b12330957272c0f626693dd6a3ccebf16f6fb6",
+  "training_sha256": "ce8ac47f408a78aa82a95a717d68de9cbaf306ce996593ac6f2646ae01d77e40",
+  "probe_sha256": "29bf2c2dd170c2664e900673986dd7a3c522c086c1635514d6ba990644bfd4c6",
+  "results": [
+    {
+      "id": "dev-writing-1",
+      "expected": "writing",
+      "text": "Please soften this message to my landlord without changing what I am asking.",
+      "prediction": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.3004801307530491,
+          "summarization": 0.17226587638117266,
+          "reasoning": 0.19264714981923683,
+          "coding": 0.3346068430465415
+        },
+        "margin": 0.0341267122934924,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "this",
+            "contribution": 0.29776578227516043
+          },
+          {
+            "term": "to",
+            "contribution": 0.23375197473022952
+          },
+          {
+            "term": "i",
+            "contribution": 0.21294161658374733
+          },
+          {
+            "term": "what",
+            "contribution": 0.13012167072307979
+          },
+          {
+            "term": "without",
+            "contribution": -0.006361316160875389
+          },
+          {
+            "term": "asking",
+            "contribution": -0.17940690038456994
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-writing-2",
+      "expected": "writing",
+      "text": "Compose an invitation to a coding workshop for beginners.",
+      "prediction": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.9135039504907504,
+          "summarization": 0.023470460539282933,
+          "reasoning": 0.02314151146748235,
+          "coding": 0.03988407750248425
+        },
+        "margin": 0.8736198729882662,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "an",
+            "contribution": 0.7663807963428344
+          },
+          {
+            "term": "for",
+            "contribution": 0.6162303750716184
+          },
+          {
+            "term": "to a",
+            "contribution": 0.502236069832755
+          },
+          {
+            "term": "compose",
+            "contribution": 0.4853336885133499
+          },
+          {
+            "term": "a",
+            "contribution": 0.3164182354039745
+          },
+          {
+            "term": "invitation",
+            "contribution": 0.29548260979291024
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-writing-3",
+      "expected": "writing",
+      "text": "I need an email requesting access to the research lab.",
+      "prediction": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.3523440161301347,
+          "summarization": 0.24674942941800124,
+          "reasoning": 0.18595746967543958,
+          "coding": 0.21494908477642455
+        },
+        "margin": 0.10559458671213348,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "an",
+            "contribution": 0.6200760272581138
+          },
+          {
+            "term": "email",
+            "contribution": 0.2463592303453405
+          },
+          {
+            "term": "an email",
+            "contribution": 0.18581314018828718
+          },
+          {
+            "term": "to",
+            "contribution": 0.17114307734644768
+          },
+          {
+            "term": "i",
+            "contribution": -0.005074689137823884
+          },
+          {
+            "term": "research",
+            "contribution": -0.2306314209505118
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-writing-4",
+      "expected": "writing",
+      "text": "Turn my rough outline into a welcome speech for new students.",
+      "prediction": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.5003483860151069,
+          "summarization": 0.29939088820301063,
+          "reasoning": 0.09625767824646131,
+          "coding": 0.10400304753542113
+        },
+        "margin": 0.20095749781209626,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "for",
+            "contribution": 0.6194623426064693
+          },
+          {
+            "term": "a",
+            "contribution": 0.3663433288703993
+          },
+          {
+            "term": "speech",
+            "contribution": 0.2547284191266944
+          },
+          {
+            "term": "my",
+            "contribution": 0.20982244305719516
+          },
+          {
+            "term": "turn",
+            "contribution": 0.04969047794491532
+          },
+          {
+            "term": "students",
+            "contribution": 0.013348795077376088
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-writing-5",
+      "expected": "writing",
+      "text": "Make a caption describing the robot in this photo.",
+      "prediction": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.3358823386376971,
+          "summarization": 0.2987655081599172,
+          "reasoning": 0.14916790779929628,
+          "coding": 0.21618424540308945
+        },
+        "margin": 0.037116830477779916,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "a",
+            "contribution": 0.44769537597954784
+          },
+          {
+            "term": "make",
+            "contribution": 0.3899657375002151
+          },
+          {
+            "term": "caption",
+            "contribution": 0.27524497913746043
+          },
+          {
+            "term": "a caption",
+            "contribution": 0.27524497913746043
+          },
+          {
+            "term": "this",
+            "contribution": -0.2228961035432233
+          },
+          {
+            "term": "in",
+            "contribution": -0.254509112305159
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-writing-6",
+      "expected": "writing",
+      "text": "Rewrite the payment reminder so it sounds respectful.",
+      "prediction": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.36954296062251935,
+          "summarization": 0.21652057821342094,
+          "reasoning": 0.30690938431590775,
+          "coding": 0.107027076848152
+        },
+        "margin": 0.0626335763066116,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "rewrite",
+            "contribution": 1.5877946198825759
+          },
+          {
+            "term": "the",
+            "contribution": -1.1158402759550938
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-summarization-1",
+      "expected": "summarization",
+      "text": "Tell me the gist of this long conversation in a few lines.",
+      "prediction": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.12870130450622083,
+          "summarization": 0.6124813741750792,
+          "reasoning": 0.1250290657539541,
+          "coding": 0.13378825556474583
+        },
+        "margin": 0.47869311861033337,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "of",
+            "contribution": 0.32667958475891457
+          },
+          {
+            "term": "the",
+            "contribution": 0.325319321891839
+          },
+          {
+            "term": "this long",
+            "contribution": 0.27302022867333325
+          },
+          {
+            "term": "conversation",
+            "contribution": 0.2571488524733484
+          },
+          {
+            "term": "me",
+            "contribution": 0.2500735942063671
+          },
+          {
+            "term": "long",
+            "contribution": 0.22786078448436145
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-summarization-2",
+      "expected": "summarization",
+      "text": "Give a compact recap of the coding tutorial provided below.",
+      "prediction": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.045712928427996596,
+          "summarization": 0.8403216859614369,
+          "reasoning": 0.06655663082829082,
+          "coding": 0.04740875478227571
+        },
+        "margin": 0.7737650551331461,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "give",
+            "contribution": 0.4556150526066168
+          },
+          {
+            "term": "of the",
+            "contribution": 0.41642261393045416
+          },
+          {
+            "term": "recap",
+            "contribution": 0.40825419101479077
+          },
+          {
+            "term": "recap of",
+            "contribution": 0.40825419101479077
+          },
+          {
+            "term": "provided",
+            "contribution": 0.2910835373618788
+          },
+          {
+            "term": "a",
+            "contribution": 0.27486435029455375
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-summarization-3",
+      "expected": "summarization",
+      "text": "Extract only the decisions already recorded in these minutes.",
+      "prediction": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.0756538011925793,
+          "summarization": 0.5824664962973296,
+          "reasoning": 0.23430161072107386,
+          "coding": 0.10757809178901717
+        },
+        "margin": 0.34816488557625574,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "extract",
+            "contribution": 0.5560386128539464
+          },
+          {
+            "term": "in",
+            "contribution": 0.3955270029150216
+          },
+          {
+            "term": "decisions",
+            "contribution": 0.3495269972162887
+          },
+          {
+            "term": "in these",
+            "contribution": 0.3068065776841716
+          },
+          {
+            "term": "the",
+            "contribution": 0.005965146238760279
+          },
+          {
+            "term": "these",
+            "contribution": -0.3647934221008672
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-summarization-4",
+      "expected": "summarization",
+      "text": "Reduce this article about probability to its main claims.",
+      "prediction": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.1197158285184682,
+          "summarization": 0.6368018635390853,
+          "reasoning": 0.11469823149877757,
+          "coding": 0.12878407644366893
+        },
+        "margin": 0.5080177870954163,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "its",
+            "contribution": 0.4982427652495739
+          },
+          {
+            "term": "main",
+            "contribution": 0.45381555661140355
+          },
+          {
+            "term": "article",
+            "contribution": 0.37100272161763825
+          },
+          {
+            "term": "reduce",
+            "contribution": 0.24987248895301548
+          },
+          {
+            "term": "reduce this",
+            "contribution": 0.24987248895301548
+          },
+          {
+            "term": "to its",
+            "contribution": 0.24987248895301548
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-summarization-5",
+      "expected": "summarization",
+      "text": "What did the writer say about the project delay? Briefly recap the attached passage.",
+      "prediction": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.12658493722067363,
+          "summarization": 0.5514213812163574,
+          "reasoning": 0.22213224888482325,
+          "coding": 0.09986143267814569
+        },
+        "margin": 0.3292891323315342,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "recap",
+            "contribution": 0.4007632179470622
+          },
+          {
+            "term": "passage",
+            "contribution": 0.362173025434223
+          },
+          {
+            "term": "attached",
+            "contribution": 0.23446971141875994
+          },
+          {
+            "term": "the attached",
+            "contribution": 0.23446971141875994
+          },
+          {
+            "term": "what",
+            "contribution": 0.03769452857768712
+          },
+          {
+            "term": "the",
+            "contribution": 0.009119184224173679
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-summarization-6",
+      "expected": "summarization",
+      "text": "Give a brief digest of these customer messages without suggesting solutions.",
+      "prediction": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.08757371111424796,
+          "summarization": 0.7172835718822921,
+          "reasoning": 0.12465920601823609,
+          "coding": 0.07048351098522392
+        },
+        "margin": 0.592624365864056,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "give",
+            "contribution": 0.39325333968288595
+          },
+          {
+            "term": "brief",
+            "contribution": 0.3430930566684668
+          },
+          {
+            "term": "a brief",
+            "contribution": 0.3430930566684668
+          },
+          {
+            "term": "digest",
+            "contribution": 0.291642379175495
+          },
+          {
+            "term": "digest of",
+            "contribution": 0.291642379175495
+          },
+          {
+            "term": "a",
+            "contribution": 0.2372426527497264
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-reasoning-1",
+      "expected": "reasoning",
+      "text": "A shuttle has 18 seats and 53 people need a ride. How many trips are required?",
+      "prediction": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.2784588734302351,
+          "summarization": 0.14272393394831726,
+          "reasoning": 0.3822604416163735,
+          "coding": 0.19655675100507408
+        },
+        "margin": 0.1038015681861384,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "how",
+            "contribution": 0.36393724855970583
+          },
+          {
+            "term": "and",
+            "contribution": 0.31486456088878706
+          },
+          {
+            "term": "many",
+            "contribution": 0.2468084814215424
+          },
+          {
+            "term": "how many",
+            "contribution": 0.2468084814215424
+          },
+          {
+            "term": "are",
+            "contribution": 0.179367996503555
+          },
+          {
+            "term": "a",
+            "contribution": -1.321194867232242
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-reasoning-2",
+      "expected": "reasoning",
+      "text": "We can buy or rent a projector. Which option costs less under these figures?",
+      "prediction": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.147144974646162,
+          "summarization": 0.10464543110461895,
+          "reasoning": 0.6319395203625072,
+          "coding": 0.11627007388671176
+        },
+        "margin": 0.4847945457163452,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "these",
+            "contribution": 0.3954438557374163
+          },
+          {
+            "term": "which",
+            "contribution": 0.38614809369344544
+          },
+          {
+            "term": "or",
+            "contribution": 0.2441779481062051
+          },
+          {
+            "term": "we",
+            "contribution": 0.20327974351954353
+          },
+          {
+            "term": "can",
+            "contribution": 0.20327974351954353
+          },
+          {
+            "term": "option",
+            "contribution": 0.19998675149701622
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-reasoning-3",
+      "expected": "reasoning",
+      "text": "Check whether the conclusion is consistent with both premises.",
+      "prediction": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.06331411280192563,
+          "summarization": 0.08284898400734338,
+          "reasoning": 0.7789446234385632,
+          "coding": 0.07489227975216779
+        },
+        "margin": 0.6960956394312198,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "whether",
+            "contribution": 0.48064107445271154
+          },
+          {
+            "term": "conclusion",
+            "contribution": 0.337199733854255
+          },
+          {
+            "term": "is",
+            "contribution": 0.25894222482199647
+          },
+          {
+            "term": "check",
+            "contribution": 0.2355811754096269
+          },
+          {
+            "term": "premises",
+            "contribution": 0.19817969436025432
+          },
+          {
+            "term": "whether the",
+            "contribution": 0.19817969436025432
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-reasoning-4",
+      "expected": "reasoning",
+      "text": "Compare the two schedules and choose the one that avoids overlapping meetings.",
+      "prediction": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.06731557764622975,
+          "summarization": 0.09296524155324606,
+          "reasoning": 0.7168053105597149,
+          "coding": 0.1229138702408093
+        },
+        "margin": 0.5938914403189055,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "the",
+            "contribution": 0.5795004224551183
+          },
+          {
+            "term": "compare",
+            "contribution": 0.3638044709541901
+          },
+          {
+            "term": "two",
+            "contribution": 0.31421324149111507
+          },
+          {
+            "term": "and",
+            "contribution": 0.30116709066556974
+          },
+          {
+            "term": "choose",
+            "contribution": 0.21174047420881234
+          },
+          {
+            "term": "compare the",
+            "contribution": 0.2096454719022781
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-reasoning-5",
+      "expected": "reasoning",
+      "text": "Does this proposed explanation follow from the evidence supplied?",
+      "prediction": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.08368701626074178,
+          "summarization": 0.19175608886524043,
+          "reasoning": 0.47944502642086934,
+          "coding": 0.24511186845314842
+        },
+        "margin": 0.23433315796772092,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "the",
+            "contribution": 0.4321458509792201
+          },
+          {
+            "term": "from",
+            "contribution": 0.31239210060994543
+          },
+          {
+            "term": "proposed",
+            "contribution": 0.264701735753356
+          },
+          {
+            "term": "from the",
+            "contribution": 0.2502503668340414
+          },
+          {
+            "term": "does",
+            "contribution": -0.30887189261894327
+          },
+          {
+            "term": "this",
+            "contribution": -0.3854607601026998
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-reasoning-6",
+      "expected": "reasoning",
+      "text": "Work through this puzzle and justify which box contains the prize.",
+      "prediction": {
+        "status": "classified",
+        "task": "reasoning",
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.05751212124671666,
+          "summarization": 0.09291091895261198,
+          "reasoning": 0.7579815286311209,
+          "coding": 0.09159543116955034
+        },
+        "margin": 0.665070609678509,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "which",
+            "contribution": 0.4189630416030876
+          },
+          {
+            "term": "work",
+            "contribution": 0.4071946893169398
+          },
+          {
+            "term": "and",
+            "contribution": 0.3423901553888285
+          },
+          {
+            "term": "through",
+            "contribution": 0.31414410363745665
+          },
+          {
+            "term": "puzzle",
+            "contribution": 0.23447445395326183
+          },
+          {
+            "term": "puzzle and",
+            "contribution": 0.23447445395326183
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-coding-1",
+      "expected": "coding",
+      "text": "My script crashes when the list is empty. Help me fix the Python code.",
+      "prediction": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.1143570339378637,
+          "summarization": 0.1369964851784118,
+          "reasoning": 0.24550987739900657,
+          "coding": 0.5031366034847179
+        },
+        "margin": 0.25762672608571136,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "code",
+            "contribution": 0.4469050580248943
+          },
+          {
+            "term": "python",
+            "contribution": 0.4436407662569277
+          },
+          {
+            "term": "fix",
+            "contribution": 0.2614547064873624
+          },
+          {
+            "term": "fix the",
+            "contribution": 0.2614547064873624
+          },
+          {
+            "term": "script",
+            "contribution": 0.21895995022043158
+          },
+          {
+            "term": "python code",
+            "contribution": 0.1652877464929525
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-coding-2",
+      "expected": "coding",
+      "text": "Create a JavaScript utility to summarize a list of numeric values.",
+      "prediction": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.1582111069915748,
+          "summarization": 0.16268684859530388,
+          "reasoning": 0.0596183706213019,
+          "coding": 0.6194836737918193
+        },
+        "margin": 0.45679682519651543,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "javascript",
+            "contribution": 0.4628335952292097
+          },
+          {
+            "term": "to",
+            "contribution": 0.3776514980386721
+          },
+          {
+            "term": "create a",
+            "contribution": 0.2763168448136217
+          },
+          {
+            "term": "to summarize",
+            "contribution": 0.232759477034902
+          },
+          {
+            "term": "summarize a",
+            "contribution": 0.232759477034902
+          },
+          {
+            "term": "a list",
+            "contribution": 0.18540673407551947
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-coding-3",
+      "expected": "coding",
+      "text": "Show why this recursive function never terminates.",
+      "prediction": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.09179176525334519,
+          "summarization": 0.12358764298270994,
+          "reasoning": 0.2926075160387807,
+          "coding": 0.49201307572516423
+        },
+        "margin": 0.19940555968638352,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "function",
+            "contribution": 1.0397090554621102
+          },
+          {
+            "term": "this",
+            "contribution": 0.45908355010450697
+          },
+          {
+            "term": "why",
+            "contribution": -0.4366811808826519
+          },
+          {
+            "term": "why this",
+            "contribution": -0.4366811808826519
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-coding-4",
+      "expected": "coding",
+      "text": "Add automated checks for invalid arguments to this module.",
+      "prediction": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.23611012216136362,
+          "summarization": 0.09026567371078734,
+          "reasoning": 0.1074692373037139,
+          "coding": 0.5661549668241351
+        },
+        "margin": 0.3300448446627715,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "this",
+            "contribution": 0.47479340992451
+          },
+          {
+            "term": "to",
+            "contribution": 0.3727221318405054
+          },
+          {
+            "term": "add",
+            "contribution": 0.3628634601413095
+          },
+          {
+            "term": "to this",
+            "contribution": 0.3628634601413095
+          },
+          {
+            "term": "for",
+            "contribution": -0.879155699857904
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-coding-5",
+      "expected": "coding",
+      "text": "Translate this SQL query into Python code.",
+      "prediction": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.048028911629792496,
+          "summarization": 0.07561158662185136,
+          "reasoning": 0.052171529117100775,
+          "coding": 0.8241879726312554
+        },
+        "margin": 0.7485763860094041,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "code",
+            "contribution": 0.6137835473749077
+          },
+          {
+            "term": "python",
+            "contribution": 0.5775321651310376
+          },
+          {
+            "term": "query",
+            "contribution": 0.534798389174086
+          },
+          {
+            "term": "sql",
+            "contribution": 0.28300591943381115
+          },
+          {
+            "term": "sql query",
+            "contribution": 0.28300591943381115
+          },
+          {
+            "term": "python code",
+            "contribution": 0.21171327826668757
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-coding-6",
+      "expected": "coding",
+      "text": "Find the off-by-one defect in the array indexing below.",
+      "prediction": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.07562827368001737,
+          "summarization": 0.2431184639342566,
+          "reasoning": 0.4489011127291907,
+          "coding": 0.2323521496565354
+        },
+        "margin": 0.2057826487949341,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "find",
+            "contribution": 0.28210795079998924
+          },
+          {
+            "term": "find the",
+            "contribution": 0.28210795079998924
+          },
+          {
+            "term": "by",
+            "contribution": 0.24067884760690864
+          },
+          {
+            "term": "off",
+            "contribution": 0.21554384713673647
+          },
+          {
+            "term": "the",
+            "contribution": -0.007665428413920101
+          },
+          {
+            "term": "in the",
+            "contribution": -0.18662751359693533
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-needs_clarification-1",
+      "expected": "needs_clarification",
+      "text": "Can you help?",
+      "prediction": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "reasoning",
+        "scores": {
+          "writing": 0.2986133373252056,
+          "summarization": 0.14836862708016843,
+          "reasoning": 0.37612506665804535,
+          "coding": 0.1768929689365807
+        },
+        "margin": 0.07751172933283973,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "can",
+            "contribution": 0.3025406028561166
+          },
+          {
+            "term": "help",
+            "contribution": -0.03584112324129959
+          },
+          {
+            "term": "you",
+            "contribution": -0.3221672000543162
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-needs_clarification-2",
+      "expected": "needs_clarification",
+      "text": "Do it.",
+      "prediction": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.1846504793169319,
+          "summarization": 0.17738095251742,
+          "reasoning": 0.24574012614817212,
+          "coding": 0.3922284420174761
+        },
+        "margin": 0.14648831586930397,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "do",
+            "contribution": 0.5733269768393032
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-needs_clarification-3",
+      "expected": "needs_clarification",
+      "text": "This one please.",
+      "prediction": {
+        "status": "classified",
+        "task": "coding",
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.07733185557579644,
+          "summarization": 0.21947384490478483,
+          "reasoning": 0.11156436372293171,
+          "coding": 0.591629935796487
+        },
+        "margin": 0.3721560908917022,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "this",
+            "contribution": 0.7589969212747717
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-needs_clarification-4",
+      "expected": "needs_clarification",
+      "text": "Summarize the report and also build a calculator app.",
+      "prediction": {
+        "status": "classified",
+        "task": "summarization",
+        "suggested_task": "summarization",
+        "scores": {
+          "writing": 0.09275669964136836,
+          "summarization": 0.6399981222794936,
+          "reasoning": 0.13201159577940016,
+          "coding": 0.1352335822997379
+        },
+        "margin": 0.5047645399797557,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "summarize the",
+            "contribution": 0.787990558141265
+          },
+          {
+            "term": "summarize",
+            "contribution": 0.6333142458367593
+          },
+          {
+            "term": "report",
+            "contribution": 0.5663944918257539
+          },
+          {
+            "term": "the",
+            "contribution": 0.4085635985565775
+          },
+          {
+            "term": "and",
+            "contribution": -0.02361687206802747
+          },
+          {
+            "term": "a",
+            "contribution": -0.08857769486938485
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-needs_clarification-5",
+      "expected": "needs_clarification",
+      "text": "Create a painting of a lighthouse.",
+      "prediction": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.5305547736115133,
+          "summarization": 0.15228576293177273,
+          "reasoning": 0.054382307973320984,
+          "coding": 0.262777155483393
+        },
+        "margin": 0.2677776181281203,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "a",
+            "contribution": 0.9252707994461827
+          },
+          {
+            "term": "create",
+            "contribution": 0.17773148639638442
+          },
+          {
+            "term": "create a",
+            "contribution": -0.1075768209856372
+          },
+          {
+            "term": "of",
+            "contribution": -0.1123258625543165
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-needs_clarification-6",
+      "expected": "needs_clarification",
+      "text": "Generate a voice recording of this paragraph.",
+      "prediction": {
+        "status": "needs_clarification",
+        "task": null,
+        "suggested_task": "coding",
+        "scores": {
+          "writing": 0.29770796383299153,
+          "summarization": 0.23455073105835544,
+          "reasoning": 0.09813595440389927,
+          "coding": 0.3696053507047537
+        },
+        "margin": 0.07189738687176217,
+        "reason": "Score or separation is too low; clarify the main task.",
+        "features": [
+          {
+            "term": "this",
+            "contribution": 0.3585628913981767
+          },
+          {
+            "term": "generate",
+            "contribution": 0.3234124168334089
+          },
+          {
+            "term": "generate a",
+            "contribution": 0.3234124168334089
+          },
+          {
+            "term": "of this",
+            "contribution": 0.11431047050227745
+          },
+          {
+            "term": "of",
+            "contribution": 0.07007296192216558
+          },
+          {
+            "term": "a",
+            "contribution": -0.34091401670299765
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-needs_clarification-7",
+      "expected": "needs_clarification",
+      "text": "Book a table at a restaurant tonight.",
+      "prediction": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.789871224445507,
+          "summarization": 0.06403608043307472,
+          "reasoning": 0.014367419999058603,
+          "coding": 0.13172527512235974
+        },
+        "margin": 0.6581459493231472,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "a",
+            "contribution": 1.9716341764322514
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    },
+    {
+      "id": "dev-needs_clarification-8",
+      "expected": "needs_clarification",
+      "text": "Make an animated video of a flying robot.",
+      "prediction": {
+        "status": "classified",
+        "task": "writing",
+        "suggested_task": "writing",
+        "scores": {
+          "writing": 0.7109897618626099,
+          "summarization": 0.13902763474236657,
+          "reasoning": 0.070106328458847,
+          "coding": 0.07987627493617658
+        },
+        "margin": 0.5719621271202433,
+        "reason": "Learned task classification.",
+        "features": [
+          {
+            "term": "an",
+            "contribution": 1.0465043295471064
+          },
+          {
+            "term": "a",
+            "contribution": 0.6781411155757906
+          },
+          {
+            "term": "make",
+            "contribution": 0.5906958491275835
+          },
+          {
+            "term": "of",
+            "contribution": -0.7355245745434792
+          }
+        ],
+        "score_note": "Uncalibrated model scores, not guarantees of correctness."
+      }
+    }
+  ]
+}

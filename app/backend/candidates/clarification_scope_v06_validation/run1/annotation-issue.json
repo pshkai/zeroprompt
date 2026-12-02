@@ -1,0 +1,17 @@
+{
+  "id": "fv06-028",
+  "discovered": "Post-run report review",
+  "issue": "The relation probe erroneously expects two supporting operation clauses for a single request to assess a supplied logical conclusion. The source premises are content, not another requested operation.",
+  "impact": "Secondary relation/count probe only; scope action/reason and field labels remain applicable.",
+  "frozen_inputs_changed": false,
+  "raw_primary_scores_changed": false,
+  "predeclared_relation_score": {
+    "correct": 8,
+    "total": 12
+  },
+  "sensitivity_excluding_invalid_probe": {
+    "correct": 8,
+    "total": 11
+  },
+  "note": "This is a disclosed post-run annotation correction analysis, not a new validation result or evidence of improved extraction. No replacement probe or re-inference."
+}

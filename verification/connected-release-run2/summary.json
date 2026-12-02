@@ -1,0 +1,9 @@
+{
+  "total": 20,
+  "workflow_passed": 20,
+  "generated": 16,
+  "answer_checks_passed": 16,
+  "answer_checks_total": 16,
+  "cost_upper_usd": 0.035873542,
+  "limitations": "Small authored development checks, manual cases test dispatch not learned ranking; narrow assertions; no independent semantic scoring, safety benchmark or savings study. Failed requests can retain reservations beyond reported cost."
+}

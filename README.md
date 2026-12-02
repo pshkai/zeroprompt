@@ -1,162 +1,104 @@
-# ZeroPrompt
+<p align="center">
+  <a href="https://pshkai.github.io/zeroprompt/"><img src="docs/brand/zeroprompt-mark.svg" alt="ZeroPrompt logo" width="96" /></a>
+</p>
 
-### A little less effort. A lot more possibility.
+<h1 align="center">ZeroPrompt</h1>
 
-An ongoing undergraduate university project for an **Artificial Intelligence** course, developed by team **K³: Kai, Kass, and Kylie**. ZeroPrompt aims to help people use AI with less effort: describe what you need, and let the service choose a suitable AI for the job.
+<p align="center"><strong>A little less effort. A lot more possibility.</strong><br />Describe what you need. ZeroPrompt helps choose a model to answer.</p>
 
-The proposed product combines an **in-house routing AI** with existing AI providers. We plan to build and train the chooser using example requests and reviewed answers, rather than create a new foundation language model.
+<p align="center">
+  <a href="https://pshkai.github.io/zeroprompt/">Interface preview</a> ·
+  <a href="https://pshkai.github.io/zeroprompt/recorded-demo.html">Recorded answers</a> ·
+  <a href="submission/ZeroPrompt_Final_Report.pdf">Project report</a>
+</p>
 
-**[Open the live demo](https://pshkai.github.io/zeroprompt/)**
+---
 
-**Status:** interactive product prototype. Routing, model profiles, responses, comparisons, and subscription plans are simulated. No live AI APIs or payments are connected.
+## About ZeroPrompt
 
-Project direction updated **24 October 2026** to reflect the latest midterm proposal.
+**ZeroPrompt by K³** is an AI model-routing project for people who want help choosing a suitable model without comparing services for every request. It brings task recognition, model selection, spending constraints and a conversation interface into one workflow.
 
-![ZeroPrompt workspace](docs/preview.png)
+The connected version accepts free-form text and returns an answer from the selected external model, together with its identity and the reason for the choice. ZeroPrompt learns to recognize task intent; it does not train a new foundation language model.
 
-## Objectives and scope
+The project began as a midterm proposal and interface prototype for an undergraduate Artificial Intelligence course. The final implementation adds a trained classifier, a working backend, real provider connections and reproducible evaluation evidence.
 
-ZeroPrompt is for **students, freelancers, small teams, and the general public**. Its objectives are to help users spend less, find the right AI, and save time choosing services.
+## What ZeroPrompt does
 
-The proposed scope includes writing, summaries, problem-solving, code, research, law, finance, analysis, design, images, and app actions. These describe the intended product; the current website demonstrates a smaller set with prepared responses. Implementation and testing will happen in stages.
-
-## How the proposed system works
-
-```mermaid
-flowchart LR
-    A[Your request] --> B[ZeroPrompt routing AI]
-    B --> C[One suitable AI provider]
-    C --> D[Your answer]
-    E[Task, budget and privacy choices] --> B
-    B --> F[Why this AI and estimated cost]
-```
-
-The router would understand the request, check the user's spending and information-sharing preferences, and select a suitable external AI. That provider produces the answer. ZeroPrompt explains the selection and estimated cost. If no option fits the limits, the proposed service would ask before changing them.
-
-**Today:** the browser uses local keyword rules and authored model scores. A trained router, backend, database, and live provider connections are future work.
-
-## Business architecture
-
-| Area | Role in ZeroPrompt |
+| Capability | What it brings to the experience |
 | --- | --- |
-| Customers / Users | Students, freelancers, small teams, and the general public |
-| Service Providers | AI providers supplying the models that answer requests |
-| Business Operations | Model comparison, pricing and cost management, service quality and support |
-| Governance | Privacy and permissions, transparent pricing |
-| Business Model | Free and paid plans, subscription revenue, operating costs |
-| Business Capabilities | Understand customer needs, match requests with suitable AI, explain choices and manage spending |
-| Expected Customer Value | More efficient use of AI, lower overall spending, less time choosing services |
+| **Task recognition** | A trained classifier recognizes writing, summarization, reasoning and coding. Uncertain requests use a disclosed general-text route. |
+| **Automatic model selection** | Explicit rules combine task intent with availability, enabled models, preferences, context and estimated cost. |
+| **Real answers** | The chosen model generates a response; the connected version does not select from a fixed answer bank. |
+| **Control over the choice** | Users can choose Auto or a specific model, adjust priorities and set a request budget. A blocked manual choice is not silently replaced. |
+| **Visible reasoning for the route** | The interface shows the actual model, selection explanation, alternatives, token usage and conservative cost accounting. |
+| **Spending boundaries** | Separate persistent testing caps cover OpenAI and OpenRouter calls made by this application. |
 
-## The experience
+**Request → learned intent → constraint checks → selected model → answer and explanation**
 
-- Three-step welcome flow ending with Free, Vibe, and God plan previews.
-- A conversation workspace with left navigation, recent chats, animated prompt suggestions, and a searchable model picker.
-- Auto routing by default, plus manual selection and Advanced quality/cost priorities and text-cost budget.
-- A right-hand **Explain the route** drawer showing model selection, estimated tokens, illustrative cost, modeled time, fit, and alternatives.
-- Account preview, Settings, Model Library, How it works, and Model Comparison.
-- Comparison tabs for Coding, Agentic Tasks, Data Analysis, Research, Design, Cost per Task, Context Window, and Model time, including technical, legal, research, and document subtasks.
-- Agentic Tasks categories: Finance & Compliance Apps, Operations & Commerce Apps, Long-Run Operations, Systems Engineering, and Performance Optimisation. All comparison scores are illustrative.
-- Keyboard navigation, responsive mobile drawers, cancellation, copy, text download, and reduced-motion support.
-- Rename and delete individual conversations from their options menu, with optional persistence on the device.
-- Provider logos, a compact custom desktop cursor, and viewport-fitted introductions and plan selection. On phones, plan tabs keep one plan visible at a time without page scrolling.
-- Advanced routing preferences in a dropdown-style popup, with bounded image previews and responsive layouts.
+The classifier is trained. Model ranking is an authored policy, not a learned guarantee that one model will produce the best answer.
 
-## Demo catalog
+## The interface
 
-| Provider | Models |
-| --- | --- |
-| Anthropic | Claude Opus 5.5, Claude Fable 5 |
-| OpenAI | GPT-6 Astra, GPT-6.1 Sol |
-| Google | Gemini 4 Argon |
-| Alibaba | Qwen 3.8 |
-| Moonshot AI | Kimi K3 |
-| Meta | Muse Wonder 1.0 |
-| DeepSeek | DeepSeek V4.1 Flash |
-| SpaceX | Grok 4.7 |
-| Z.ai | GLM 5.3 |
-| Xiaomi | MiMo-V2.6-Pro |
+![ZeroPrompt interface design](docs/preview.png)
 
-Names follow the project's requested lineup as of 23 October 2026. The catalog does not verify current provider branding, API access, image generation, pricing, or context limits. Numeric profiles are authored demo fixtures, not provider specifications or measured benchmarks.
+The original interface brings together conversations, a model library, manual selection, routing preferences and an explanation drawer. Model-comparison scores and subscription plans remain illustrative project concepts.
 
-## Seven distinct demonstrations
+**The GitHub Pages site is the static interface preview.** It does not execute the Python backend or use private API keys. The connected application and recorded examples are included in this repository; the recorded-answer page is explicitly labeled as saved evidence.
 
-Examples load a consistent preset: Auto, best quality, all models enabled, all providers, and a $0.050 text budget. You can then change those settings before sending.
+## Connected model library
 
-| Demo | Default simulated selection |
-| --- | --- |
-| A thoughtful email | Claude Opus 5.5 |
-| Work through a decision | GPT-6 Astra |
-| Write a small function | GPT-6.1 Sol |
-| Imagine an image | Gemini 4 Argon |
-| Explore a finance scenario | Qwen 3.8 |
-| Start a research plan | Claude Fable 5 |
-| Understand a legal question | Kimi K3 |
-
-The image example asks for a meme explaining the Confusion Matrix and displays the exact image supplied for this demo. It makes no image-generation API call. The coding example includes a function, assertions, and a short explanation. Finance and legal samples are educational fixtures. Research examples contain no live searches or completed findings. Every response is a prepared example, rather than an answer generated from the user's message.
-
-## Subscription concepts
-
-- **Free:** everyday text, limited image creation and storage, ad-supported concept.
-- **Vibe:** ฿990 / $30 per month concept with advanced intelligence, agents, projects, tools, plugins, MCPs, and no ads.
-- **God:** ฿3,960 / $120 per month concept with higher capacity, API credits, early access, and higher output limits.
-
-Selecting a plan changes only the preview label. It creates no payment, subscription, entitlement, or credit balance. No ads, agents, image generators, or external app connections run in this prototype.
-
-The proposal compares approximately **฿2,097 per month** for three subscriptions with the proposed **฿990 Vibe plan**: a difference of **฿1,107, or about 53%**. This is a planning comparison using the project's approximate input, not a verified provider price comparison or measured customer saving. Whether a plan can deliver comparable service sustainably still needs testing against actual usage and operating costs.
-
-## Research and evaluation plan
-
-1. **Compare candidate AIs:** begin with GPT, Claude, Gemini, DeepSeek, Qwen, and Kimi families. Verify available versions, access, terms, and prices before testing. This research pool is separate from the broader illustrative website catalog.
-2. **Learn to choose:** use example requests and reviewed AI answers to develop the router and its model-selection guide.
-3. **Test fresh requests:** use different examples that were not used to develop the chooser. Check whether answers are correct, follow the request, cover what is needed, and are clear. Record actual cost, waiting time, and failures.
-4. **Compare two approaches:** send the same requests through one selected AI service and through ZeroPrompt. Select the fixed comparison model before the final test, using earlier evaluation results.
-
-The proposed targets are **25% less spending** and **30% less setup time**, while keeping answers useful. These are research goals, not achieved results. The subscription-price comparison above and the measured routing-cost target answer different questions.
-
-The expected outputs are a working service, an evidence-based **AI selection guide**, a cost and quality report, and a user guide. Related work informing the proposal includes [RouteLLM](https://arxiv.org/abs/2406.18665), [FrugalGPT](https://lingjiaochen.com/papers/2024_FrugalGPT_TMLR.pdf), [Hybrid LLM](https://arxiv.org/abs/2404.14618), and [MixLLM](https://aclanthology.org/2025.naacl-long.545/).
-
-## Proposed 12-week plan
-
-Weeks are relative to project approval. The planning budget cap is **฿9,000**; it is not a record of spending.
-
-| Activity | Weeks | Responsibility |
+| Model provider | Connected model or family | API connection |
 | --- | --- | --- |
-| Ideation | 1 | Kai, Kass, Kylie |
-| Market research | 1–3 | Kass |
-| System development | 3–6 | Kai |
-| UI and presentation | 3–6, 11–12 | Kylie |
-| Testing and fixes | 7–9 | Kai, Kass, Kylie |
-| Law and privacy review | 2–10 | Kass and Kai |
-| Launch a small trial | 10 | Kai |
-| Marketing and outreach | 9–12 | Kylie and Kass |
-| Review results | 11–12 | Kass and Kylie |
+| OpenAI | GPT-5.4, GPT-5.4 mini | OpenAI directly |
+| Anthropic | Claude Opus 5.5, Claude Fable 5 | OpenRouter |
+| Google | Gemini 4 Argon | OpenRouter |
+| Qwen | Qwen3.8 Flash | OpenRouter |
+| Moonshot AI | Kimi K3 | OpenRouter |
+| Meta | Muse Wonder | OpenRouter |
+| DeepSeek | DeepSeek V4.1 Flash | OpenRouter |
+| xAI | Grok 4.7 | OpenRouter |
+| Z.ai | GLM 5.3 | OpenRouter |
+| Xiaomi | MiMo-V2.6-Pro | OpenRouter |
 
-The first version is planned for week 6, testing and fixes through week 9, and a small trial in week 10 after the necessary checks and permissions. This is the proposed development schedule; the existing static demo is already available above.
+Each of the **12 mapped models returned an answer** during the connected release checks on 2 December 2026. Availability and provider access can change. Explicit model IDs are recorded in the [OpenRouter profiles](app/backend/openrouter_profiles.json) and [connected runtime](app/backend/connected_runtime.py); broad original catalog labels are not treated as interchangeable API identities.
 
-## Run locally
+## What the evidence shows
 
-You need Git and Python 3. No package installation or build is required.
+| Evidence | Result | What it measures |
+| --- | --- | --- |
+| Frozen v3 study | 75/120 correct decisions, or 62.5% | Task-or-clarification correctness for the earlier router, compared with keyword and learned-only baselines. |
+| Historical selector scenarios | 24/24 passed | The earlier illustrative selection policy, not current model quality. |
+| Connected release regression | 20/20 expected workflows; 16/16 narrow answer checks | Model dispatch, Auto routes, constraints, supplied facts, simple code, JSON and arithmetic on a small development set. |
 
-```sh
-git clone https://github.com/pshkai/zeroprompt.git
-cd zeroprompt
-python -m http.server 8765 --bind 127.0.0.1 --directory dist
-```
+The initial connected run passed 14/20 workflows. Six endpoint errors led to an API compatibility fix, and the same cases were rerun with a larger output allowance. Both runs are retained. Two of the four Auto requests used general fallback, so intent coverage remains a limitation.
 
-Open **http://127.0.0.1:8765/**. Use `python3` if that is your system's command. Any static HTTP server can serve `dist/`.
+These results do **not** establish universal routing accuracy, optimal model choice or the proposal's spending and setup-time savings. The [report](submission/ZeroPrompt_Final_Report.pdf) explains the protocols, failures, limitations and next steps.
 
-## Privacy and responsible AI
+## Project materials
 
-Chats stay in tab memory by default. **Save chats on this device** opts into browser localStorage. Disabling it removes the saved copy. Clear conversations removes both the in-memory chats and any saved copy. There is no backend, tracking, sign-in, or model API traffic. Google Fonts loads typography externally.
+- [Final report](submission/ZeroPrompt_Final_Report.pdf) and [presentation](submission/ZeroPrompt_Final_Presentation.pdf)
+- [Reproducible submission package](submission/ZeroPrompt_Reproducible.zip)
+- [Technical and reproducibility documentation](docs/REPRODUCIBILITY.md)
+- [Recorded connected checks](verification/connected-release-run2/) and [initial failures](verification/connected-release-run1/)
+- [Frozen evaluation evidence](app/backend/evaluation/results-v3-run1/)
+- [Contribution statement](submission/ZeroPrompt_Contribution_Statement.pdf)
 
-For the proposed connected service, we plan to explain which provider receives information, collect only what is needed, respect user permissions, and make pricing clear. Testing will include answer mistakes and bias. Applicable privacy law, cross-border data sharing, provider terms, security, and content permissions must be reviewed before an external trial. Important legal and financial answers require human review.
+## Responsible AI
 
-## Current implementation
+Task classification runs locally. Generating an answer sends the prompt and conversation context to OpenAI or to OpenRouter and its serving provider. API credentials are configured outside the project; they are not part of the website or submission package. Optional browser history can retain conversations on the device.
 
-Local keyword rules classify the request. Auto filters enabled models by provider preference and estimated text-cost budget, then ranks candidates using weighted illustrative quality, cost, and time. Manual choices respect the same constraints. This repository claims no measured benchmark findings or demonstrated savings.
+Generated answers require human review. The learned taxonomy covers four authored English task families, and the current project does not provide browsing, image generation or outside actions. Model origin is not a data-residency guarantee. Local spending caps cover this application's usage rather than account-wide billing, fees or unrelated programs.
 
-Built with HTML, CSS, and vanilla JavaScript. The visual identity uses deep teal (#092328), brown (#41290d), bronze (#b27c3f), and the italic z° mark. GitHub Actions deploys `dist/` to GitHub Pages on changes to `main`.
+## The team
 
-Created by [pshkai](https://github.com/pshkai) for the K³ undergraduate Artificial Intelligence project.
+| Member | Main responsibilities |
+| --- | --- |
+| **Kai** | Architecture, classifier, backend, selection logic and reproducibility. |
+| **Kass** | Task definitions, labels, baselines, evaluation and responsible-AI analysis. |
+| **Kylie** | Interface workflow, integration acceptance, demonstration and presentation materials. |
 
-Provider marks come from [Lobe Icons](https://github.com/lobehub/lobe-icons). Attribution and the upstream license are included in `dist/assets/logos/`. The confusion-matrix image is the user-provided demo asset.
+AI assistance supported implementation, authored examples, review, testing and documentation. Dataset provenance and review limitations are disclosed in the report. Provider marks are from [Lobe Icons](https://github.com/lobehub/lobe-icons); their attribution and license are retained with the [assets](app/dist/assets/logos/).
+
+---
+
+<p align="center"><strong>ZeroPrompt by K³</strong><br />An AI routing project by Kai, Kass and Kylie.</p>

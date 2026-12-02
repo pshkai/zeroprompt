@@ -1,0 +1,1344 @@
+{
+  "recorded_at_utc": "2026-12-02T06:47:28.816782+00:00",
+  "cases": [
+    {
+      "id": "writing",
+      "request": {
+        "prompt": "Draft a friendly email to invite Rina to the Orion project review on 15 December at 14:00 in room C17. Keep it under 60 words.",
+        "constraints": {
+          "budget_usd": 0.05,
+          "output_tokens": 1024
+        }
+      },
+      "expected_model_slot": "sol",
+      "workflow_passed": true,
+      "response": {
+        "version": "connected-routing-1",
+        "classification": {
+          "status": "needs_clarification",
+          "task": null,
+          "suggested_task": "writing",
+          "scores": {
+            "writing": 0.44102239842134916,
+            "summarization": 0.1258748986929733,
+            "reasoning": 0.21551082077018616,
+            "coding": 0.21759188211549135
+          },
+          "margin": 0.2234305163058578,
+          "reason": "Score or separation is too low; clarify the main task.",
+          "features": [
+            {
+              "term": "draft",
+              "contribution": 0.35368483681038043
+            },
+            {
+              "term": "draft a",
+              "contribution": 0.23631824633287463
+            },
+            {
+              "term": "a",
+              "contribution": 0.14357535399991783
+            },
+            {
+              "term": "friendly",
+              "contribution": 0.08868712476700451
+            },
+            {
+              "term": "a friendly",
+              "contribution": 0.08868712476700451
+            },
+            {
+              "term": "to the",
+              "contribution": 0.08806123704845155
+            }
+          ],
+          "reason_code": "uncertain_classification",
+          "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+          "score_note": "Uncalibrated model scores, not guarantees of correctness."
+        },
+        "effective_task": "general",
+        "selected_model": "sol",
+        "selection": {
+          "connected_execution": true,
+          "policy_version": "connected-routing-1",
+          "candidates": [
+            {
+              "id": "opus",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "fable",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "astra",
+              "eligible": true,
+              "reasons": [],
+              "score": 80,
+              "task_fit": 80,
+              "estimated_cost_usd": 0.01961,
+              "modeled_latency_seconds": 0,
+              "reservation": 19610000,
+              "rank": 2
+            },
+            {
+              "id": "sol",
+              "eligible": true,
+              "reasons": [],
+              "score": 100,
+              "task_fit": 100,
+              "estimated_cost_usd": 0.005883,
+              "modeled_latency_seconds": 0,
+              "reservation": 5883000,
+              "rank": 1
+            },
+            {
+              "id": "gemini",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "qwen",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "kimi",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "muse",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "deepseek",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "grok",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "glm",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "mimo",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            }
+          ],
+          "estimated_input_tokens": 1700,
+          "reserved_output_tokens": 1024
+        },
+        "status": "selected",
+        "answer": "Hi Rina,\n\nYou’re invited to the Orion project review on 15 December at 14:00 in room C17. We’d be glad to have you join us.\n\nBest,\n[Your Name]",
+        "explanation": "Selected GPT-5.4 mini (gpt-5.4-mini-2026-03-17). The smaller connected model is preferred for this task/priority and lower cost. The four-task classifier was uncertain or outside its scope; a general-text route was used, not a confident task prediction. Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.",
+        "execution": {
+          "model": "gpt-5.4-mini-2026-03-17",
+          "response_id": "resp_028f0087d4705107016b0fbef4d19087d0bee972216c4145b0",
+          "seconds": 3.978,
+          "input_tokens": 137,
+          "output_tokens": 46,
+          "cost_upper_usd": 0.00030975,
+          "verified_answer": false,
+          "budget": {
+            "limit_usd": 2.0,
+            "accounted_usd": 0.00030975,
+            "remaining_usd": 1.99969025,
+            "halted": false
+          }
+        }
+      }
+    },
+    {
+      "id": "coding",
+      "request": {
+        "prompt": "Write a Python function clamp(n, low, high) that clamps n to the inclusive range. Reject low greater than high. Include tests.",
+        "constraints": {
+          "budget_usd": 0.05,
+          "output_tokens": 1024
+        }
+      },
+      "expected_model_slot": "astra",
+      "workflow_passed": true,
+      "response": {
+        "version": "connected-routing-1",
+        "classification": {
+          "status": "classified",
+          "task": "coding",
+          "suggested_task": "coding",
+          "scores": {
+            "writing": 0.07735037646034218,
+            "summarization": 0.04225501106172595,
+            "reasoning": 0.05256346442162704,
+            "coding": 0.8278311480563048
+          },
+          "margin": 0.7504807715959626,
+          "reason": "Learned task classification.",
+          "features": [
+            {
+              "term": "function",
+              "contribution": 0.551276415400121
+            },
+            {
+              "term": "python",
+              "contribution": 0.5225609861057235
+            },
+            {
+              "term": "that",
+              "contribution": 0.4355561066403457
+            },
+            {
+              "term": "n",
+              "contribution": 0.37564646737229
+            },
+            {
+              "term": "tests",
+              "contribution": 0.30505346956970086
+            },
+            {
+              "term": "python function",
+              "contribution": 0.24564361289961137
+            }
+          ],
+          "reason_code": "learned_classification",
+          "clarification": null,
+          "score_note": "Uncalibrated model scores, not guarantees of correctness."
+        },
+        "effective_task": "coding",
+        "selected_model": "astra",
+        "selection": {
+          "connected_execution": true,
+          "policy_version": "connected-routing-1",
+          "candidates": [
+            {
+              "id": "opus",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "fable",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "astra",
+              "eligible": true,
+              "reasons": [],
+              "score": 100,
+              "task_fit": 100,
+              "estimated_cost_usd": 0.01961,
+              "modeled_latency_seconds": 0,
+              "reservation": 19610000,
+              "rank": 1
+            },
+            {
+              "id": "sol",
+              "eligible": true,
+              "reasons": [],
+              "score": 80,
+              "task_fit": 80,
+              "estimated_cost_usd": 0.005883,
+              "modeled_latency_seconds": 0,
+              "reservation": 5883000,
+              "rank": 2
+            },
+            {
+              "id": "gemini",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "qwen",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "kimi",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "muse",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "deepseek",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "grok",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "glm",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "mimo",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            }
+          ],
+          "estimated_input_tokens": 1700,
+          "reserved_output_tokens": 1024
+        },
+        "status": "selected",
+        "answer": "```python\ndef clamp(n, low, high):\n    \"\"\"\n    Clamp n to the inclusive range [low, high].\n\n    Raises:\n        ValueError: if low > high\n    \"\"\"\n    if low > high:\n        raise ValueError(\"low must be less than or equal to high\")\n    return max(low, min(n, high))\n\n\n# Tests\ndef test_clamp():\n    # Inside range\n    assert clamp(5, 1, 10) == 5\n\n    # Below range\n    assert clamp(-3, 0, 10) == 0\n\n    # Above range\n    assert clamp(42, 0, 10) == 10\n\n    # On boundaries\n    assert clamp(0, 0, 10) == 0\n    assert clamp(10, 0, 10) == 10\n\n    # Equal bounds\n    assert clamp(7, 7, 7) == 7\n    assert clamp(3, 7, 7) == 7\n\n    # Invalid bounds\n    try:\n        clamp(5, 10, 1)\n        assert False, \"Expected ValueError\"\n    except ValueError:\n        pass\n\n\nif __name__ == \"__main__\":\n    test_clamp()\n    print(\"All tests passed.\")\n```",
+        "explanation": "Selected GPT-5.4 (gpt-5.4-2026-03-05). Quality priority prefers the larger connected model for coding/reasoning. Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.",
+        "execution": {
+          "model": "gpt-5.4-2026-03-05",
+          "response_id": "resp_0c90cfaa4d478939016b0fbef6832487d0ae5a3e4512db7b18",
+          "seconds": 3.107,
+          "input_tokens": 131,
+          "output_tokens": 276,
+          "cost_upper_usd": 0.0044675,
+          "verified_answer": false,
+          "budget": {
+            "limit_usd": 2.0,
+            "accounted_usd": 0.00477725,
+            "remaining_usd": 1.99522275,
+            "halted": false
+          }
+        }
+      }
+    },
+    {
+      "id": "reasoning",
+      "request": {
+        "prompt": "Calculate the total price of 9 notebooks costing 45 baht each, after a 20 percent discount. Show the steps.",
+        "constraints": {
+          "budget_usd": 0.05,
+          "output_tokens": 1024
+        }
+      },
+      "expected_model_slot": "astra",
+      "workflow_passed": true,
+      "response": {
+        "version": "connected-routing-1",
+        "classification": {
+          "status": "classified",
+          "task": "reasoning",
+          "suggested_task": "reasoning",
+          "scores": {
+            "writing": 0.06257615665253992,
+            "summarization": 0.08678453737885104,
+            "reasoning": 0.7783987426694032,
+            "coding": 0.07224056329920579
+          },
+          "margin": 0.6916142052905522,
+          "reason": "Learned task classification.",
+          "features": [
+            {
+              "term": "calculate",
+              "contribution": 0.2912528705569051
+            },
+            {
+              "term": "calculate the",
+              "contribution": 0.2912528705569051
+            },
+            {
+              "term": "each",
+              "contribution": 0.2043599038981073
+            },
+            {
+              "term": "price",
+              "contribution": 0.17377121377299917
+            },
+            {
+              "term": "discount",
+              "contribution": 0.16918155531810902
+            },
+            {
+              "term": "after",
+              "contribution": 0.1585051364912097
+            }
+          ],
+          "reason_code": "learned_classification",
+          "clarification": null,
+          "score_note": "Uncalibrated model scores, not guarantees of correctness."
+        },
+        "effective_task": "reasoning",
+        "selected_model": "astra",
+        "selection": {
+          "connected_execution": true,
+          "policy_version": "connected-routing-1",
+          "candidates": [
+            {
+              "id": "opus",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "fable",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "astra",
+              "eligible": true,
+              "reasons": [],
+              "score": 100,
+              "task_fit": 100,
+              "estimated_cost_usd": 0.0195625,
+              "modeled_latency_seconds": 0,
+              "reservation": 19562500,
+              "rank": 1
+            },
+            {
+              "id": "sol",
+              "eligible": true,
+              "reasons": [],
+              "score": 80,
+              "task_fit": 80,
+              "estimated_cost_usd": 0.00586875,
+              "modeled_latency_seconds": 0,
+              "reservation": 5868750,
+              "rank": 2
+            },
+            {
+              "id": "gemini",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "qwen",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "kimi",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "muse",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "deepseek",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "grok",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "glm",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "mimo",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            }
+          ],
+          "estimated_input_tokens": 1681,
+          "reserved_output_tokens": 1024
+        },
+        "status": "selected",
+        "answer": "1. Find the total before discount:  \n   \\(9 \\times 45 = 405\\) baht\n\n2. Find the discount amount:  \n   \\(20\\% \\times 405 = 0.20 \\times 405 = 81\\) baht\n\n3. Subtract the discount from the total:  \n   \\(405 - 81 = 324\\) baht\n\n**Answer: 324 baht**",
+        "explanation": "Selected GPT-5.4 (gpt-5.4-2026-03-05). Quality priority prefers the larger connected model for coding/reasoning. Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.",
+        "execution": {
+          "model": "gpt-5.4-2026-03-05",
+          "response_id": "resp_033df686644a0b88016b0fbef9ac8c87d0bdcd0ff497fa5545",
+          "seconds": 1.701,
+          "input_tokens": 129,
+          "output_tokens": 95,
+          "cost_upper_usd": 0.0017475,
+          "verified_answer": false,
+          "budget": {
+            "limit_usd": 2.0,
+            "accounted_usd": 0.00652475,
+            "remaining_usd": 1.99347525,
+            "halted": false
+          }
+        }
+      }
+    },
+    {
+      "id": "summary",
+      "request": {
+        "prompt": "Summarize this in one sentence. SOURCE: The Orion review is on 15 December at 14:00 in room C17. Earlier notes said C12, but that room is incorrect. Bring the revised slides.",
+        "constraints": {
+          "budget_usd": 0.05,
+          "output_tokens": 1024
+        }
+      },
+      "expected_model_slot": "sol",
+      "workflow_passed": true,
+      "response": {
+        "version": "connected-routing-1",
+        "classification": {
+          "status": "classified",
+          "task": "summarization",
+          "suggested_task": "summarization",
+          "scores": {
+            "writing": 0.10220359733052743,
+            "summarization": 0.5509100603179922,
+            "reasoning": 0.12354152409989713,
+            "coding": 0.22334481825158325
+          },
+          "margin": 0.3275652420664089,
+          "reason": "Learned task classification.",
+          "features": [
+            {
+              "term": "summarize",
+              "contribution": 0.7763799373887704
+            },
+            {
+              "term": "sentence",
+              "contribution": 0.27462862579288116
+            },
+            {
+              "term": "summarize this",
+              "contribution": 0.22984638596163678
+            },
+            {
+              "term": "in",
+              "contribution": 0.021421105121982403
+            },
+            {
+              "term": "this",
+              "contribution": -0.04657764231587132
+            },
+            {
+              "term": "one",
+              "contribution": -0.21327996196945845
+            }
+          ],
+          "reason_code": "learned_classification",
+          "clarification": null,
+          "score_note": "Uncalibrated model scores, not guarantees of correctness."
+        },
+        "effective_task": "summarization",
+        "selected_model": "sol",
+        "selection": {
+          "connected_execution": true,
+          "policy_version": "connected-routing-1",
+          "candidates": [
+            {
+              "id": "opus",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "fable",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "astra",
+              "eligible": true,
+              "reasons": [],
+              "score": 80,
+              "task_fit": 80,
+              "estimated_cost_usd": 0.01973,
+              "modeled_latency_seconds": 0,
+              "reservation": 19730000,
+              "rank": 2
+            },
+            {
+              "id": "sol",
+              "eligible": true,
+              "reasons": [],
+              "score": 100,
+              "task_fit": 100,
+              "estimated_cost_usd": 0.005919,
+              "modeled_latency_seconds": 0,
+              "reservation": 5919000,
+              "rank": 1
+            },
+            {
+              "id": "gemini",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "qwen",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "kimi",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "muse",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "deepseek",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "grok",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "glm",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "mimo",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            }
+          ],
+          "estimated_input_tokens": 1748,
+          "reserved_output_tokens": 1024
+        },
+        "status": "selected",
+        "answer": "The Orion review is on 15 December at 14:00 in room C17, not C12, and you should bring the revised slides.",
+        "explanation": "Selected GPT-5.4 mini (gpt-5.4-mini-2026-03-17). The smaller connected model is preferred for this task/priority and lower cost. Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.",
+        "execution": {
+          "model": "gpt-5.4-mini-2026-03-17",
+          "response_id": "resp_062b6467d055bf8b016b0fbefb7b9c87d0a1798a6d1e046d14",
+          "seconds": 1.463,
+          "input_tokens": 148,
+          "output_tokens": 34,
+          "cost_upper_usd": 0.000264,
+          "verified_answer": false,
+          "budget": {
+            "limit_usd": 2.0,
+            "accounted_usd": 0.00678875,
+            "remaining_usd": 1.99321125,
+            "halted": false
+          }
+        }
+      }
+    },
+    {
+      "id": "general",
+      "request": {
+        "prompt": "สวัสดี ช่วยแนะนำตัวสั้น ๆ เป็นภาษาไทยได้ไหม",
+        "constraints": {
+          "budget_usd": 0.05,
+          "output_tokens": 1024
+        }
+      },
+      "expected_model_slot": "sol",
+      "workflow_passed": true,
+      "response": {
+        "version": "connected-routing-1",
+        "classification": {
+          "status": "needs_clarification",
+          "task": null,
+          "scores": {},
+          "reason": "No known vocabulary in the instruction.",
+          "features": [],
+          "reason_code": "unknown_vocabulary",
+          "clarification": "Please describe one supported task in English."
+        },
+        "effective_task": "general",
+        "selected_model": "sol",
+        "selection": {
+          "connected_execution": true,
+          "policy_version": "connected-routing-1",
+          "candidates": [
+            {
+              "id": "opus",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "fable",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "astra",
+              "eligible": true,
+              "reasons": [],
+              "score": 80,
+              "task_fit": 80,
+              "estimated_cost_usd": 0.0196025,
+              "modeled_latency_seconds": 0,
+              "reservation": 19602500,
+              "rank": 2
+            },
+            {
+              "id": "sol",
+              "eligible": true,
+              "reasons": [],
+              "score": 100,
+              "task_fit": 100,
+              "estimated_cost_usd": 0.00588075,
+              "modeled_latency_seconds": 0,
+              "reservation": 5880750,
+              "rank": 1
+            },
+            {
+              "id": "gemini",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "qwen",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "kimi",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "muse",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "deepseek",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "grok",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "glm",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "mimo",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            }
+          ],
+          "estimated_input_tokens": 1697,
+          "reserved_output_tokens": 1024
+        },
+        "status": "selected",
+        "answer": "สวัสดีครับ ผมเป็นผู้ช่วย AI ที่ช่วยตอบคำถาม สรุปข้อมูล และช่วยคิดไอเดียได้ครับ ถ้าต้องการความช่วยเหลือเรื่องไหน บอกได้เลยครับ",
+        "explanation": "Selected GPT-5.4 mini (gpt-5.4-mini-2026-03-17). The smaller connected model is preferred for this task/priority and lower cost. The four-task classifier was uncertain or outside its scope; a general-text route was used, not a confident task prediction. Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.",
+        "execution": {
+          "model": "gpt-5.4-mini-2026-03-17",
+          "response_id": "resp_0f3bae54785f35e9016b0fbefd675887d099730b28316788aa",
+          "seconds": 2.355,
+          "input_tokens": 120,
+          "output_tokens": 49,
+          "cost_upper_usd": 0.0003105,
+          "verified_answer": false,
+          "budget": {
+            "limit_usd": 2.0,
+            "accounted_usd": 0.00709925,
+            "remaining_usd": 1.99290075,
+            "halted": false
+          }
+        }
+      }
+    },
+    {
+      "id": "history",
+      "request": {
+        "prompt": "What was the room I mentioned? Answer with just the room code.",
+        "messages": [
+          {
+            "role": "user",
+            "content": "The Orion review is in room C17."
+          },
+          {
+            "role": "assistant",
+            "content": "Understood: room C17."
+          }
+        ],
+        "constraints": {
+          "budget_usd": 0.05,
+          "output_tokens": 1024
+        }
+      },
+      "expected_model_slot": "sol",
+      "workflow_passed": true,
+      "response": {
+        "version": "connected-routing-1",
+        "classification": {
+          "status": "needs_clarification",
+          "task": null,
+          "suggested_task": "summarization",
+          "scores": {
+            "writing": 0.12932138256760328,
+            "summarization": 0.33488147392943607,
+            "reasoning": 0.2894101185053724,
+            "coding": 0.24638702499758816
+          },
+          "margin": 0.045471355424063664,
+          "reason": "Score or separation is too low; clarify the main task.",
+          "features": [
+            {
+              "term": "mentioned",
+              "contribution": 0.2624810190443844
+            },
+            {
+              "term": "the",
+              "contribution": 0.16179869182489484
+            },
+            {
+              "term": "just",
+              "contribution": 0.1510183130046451
+            },
+            {
+              "term": "just the",
+              "contribution": 0.1510183130046451
+            },
+            {
+              "term": "what",
+              "contribution": 0.07772163954261377
+            },
+            {
+              "term": "code",
+              "contribution": 0.07412202195227534
+            }
+          ],
+          "reason_code": "uncertain_classification",
+          "clarification": "Please clarify the main task: writing, summarization, reasoning or coding.",
+          "score_note": "Uncalibrated model scores, not guarantees of correctness."
+        },
+        "effective_task": "general",
+        "selected_model": "sol",
+        "selection": {
+          "connected_execution": true,
+          "policy_version": "connected-routing-1",
+          "candidates": [
+            {
+              "id": "opus",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "fable",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "astra",
+              "eligible": true,
+              "reasons": [],
+              "score": 80,
+              "task_fit": 80,
+              "estimated_cost_usd": 0.0199025,
+              "modeled_latency_seconds": 0,
+              "reservation": 19902500,
+              "rank": 2
+            },
+            {
+              "id": "sol",
+              "eligible": true,
+              "reasons": [],
+              "score": 100,
+              "task_fit": 100,
+              "estimated_cost_usd": 0.00597075,
+              "modeled_latency_seconds": 0,
+              "reservation": 5970750,
+              "rank": 1
+            },
+            {
+              "id": "gemini",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "qwen",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "kimi",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "muse",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "deepseek",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "grok",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "glm",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            },
+            {
+              "id": "mimo",
+              "eligible": false,
+              "reasons": [
+                "provider_not_connected"
+              ],
+              "score": 0,
+              "task_fit": 0,
+              "estimated_cost_usd": 0.0,
+              "modeled_latency_seconds": 0,
+              "reservation": 0
+            }
+          ],
+          "estimated_input_tokens": 1817,
+          "reserved_output_tokens": 1024
+        },
+        "status": "selected",
+        "answer": "C17",
+        "explanation": "Selected GPT-5.4 mini (gpt-5.4-mini-2026-03-17). The smaller connected model is preferred for this task/priority and lower cost. The four-task classifier was uncertain or outside its scope; a general-text route was used, not a confident task prediction. Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.",
+        "execution": {
+          "model": "gpt-5.4-mini-2026-03-17",
+          "response_id": "resp_0c1b7663f5af870b016b0fbeff38e487d0aebc9f225219f155",
+          "seconds": 1.14,
+          "input_tokens": 143,
+          "output_tokens": 6,
+          "cost_upper_usd": 0.00013425,
+          "verified_answer": false,
+          "budget": {
+            "limit_usd": 2.0,
+            "accounted_usd": 0.0072335,
+            "remaining_usd": 1.9927665,
+            "halted": false
+          }
+        }
+      }
+    }
+  ]
+}

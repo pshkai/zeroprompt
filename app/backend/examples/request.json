@@ -1,0 +1,16 @@
+{
+  "prompt": "Draft a friendly email inviting classmates to a study session.",
+  "constraints": {
+    "budget_usd": 0.002,
+    "output_tokens": 500,
+    "allowed_models": [
+      "fixture-text",
+      "fixture-general",
+      "fixture-technical"
+    ],
+    "allowed_providers": [
+      "fixture-a",
+      "fixture-b"
+    ]
+  }
+}

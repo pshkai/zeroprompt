@@ -1,0 +1,201 @@
+"""Experimental compositional scope extraction; stdlib only, no fitted state.
+
+Produces bounded evidence-based frames. Unknown syntax stays unresolved. This is
+not a general parser, and it never calls the deployed classifier or selector.
+"""
+import re
+from scope_contract import validate_frame
+
+VERSION = 'scope-extractor-0.2'
+VERBS = r'draft|write|compose|rewrite|polish|summarize|summarise|condense|extract|report|list|find|retrieve|fetch|check|compare|calculate|compute|solve|recommend|choose|implement|debug|refactor|explain|generate|create|deliver|send|email|transfer|close|cancel|book|upload|publish|print|add|test'
+ARTIFACTS = r'(?:(?:an?|the)\s+)?(?:(?:concise|short|original|brief)\s+)*(?:summary|recap|poem|sonnet|slogan|story|calculation|comparison|python|ruby|javascript|email draft|email sent)\b'
+COMMAND = rf'(?:(?:do not|never|don\x27t)\s+)?(?:{VERBS})\b'
+OUTPUT_HEADER = r'(?:(?:two|three|four|\d+)\s+(?:(?:independent|unrelated|separate)\s+)?(?:outputs|deliverables)|(?:please\s+)?(?:provide|give me) both)'
+
+
+def evidence(text, start, end):
+    return {'start': start, 'end': end, 'text': text[start:end]}
+
+
+def regions_of(text):
+    """Content masking is governed by the enclosing request, not quote marks alone."""
+    intervals = []
+    marker = re.search(r'\bSOURCE\s*:', text, re.I)
+    stop = marker.start() if marker else len(text)
+    if marker:
+        intervals.append((marker.start(), len(text)))
+    head = text[:stop]
+    # Quoted text/code is data only under an explicit transform/compose governor.
+    governed = re.match(r'\s*(?:please\s+)?(?:write|draft|compose|rewrite|summari[sz]e|extract|print|explain|debug)\b', head, re.I)
+    if governed:
+        intervals.extend((m.start(), m.end()) for m in re.finditer(r'```[\s\S]*?```|"[^"\n]*"|“[^”\n]*”', head))
+    intervals.sort()
+    regions, cursor = [], 0
+    for a, b in intervals:
+        if a < cursor:
+            continue
+        if a > cursor:
+            regions.append({'role': 'instruction', 'span': evidence(text, cursor, a)})
+        regions.append({'role': 'content', 'span': evidence(text, a, b)})
+        cursor = b
+    if cursor < len(text):
+        regions.append({'role': 'instruction', 'span': evidence(text, cursor, len(text))})
+    return regions
+
+
+def operation_kind(s):
+    """Resolve requested artifact before considering topical capability words."""
+    s = re.sub(r'^(?:do not|never|don\x27t)\s+', '', s, flags=re.I).lower().strip()
+    if re.match(r'(?:implement|debug|refactor|test)\b', s) or re.match(r'(?:write|create|generate|add|explain)\b.{0,50}\b(?:code|python|ruby|javascript|sql|function|parser|validator|unit tests)\b', s):
+        return 'coding', 'text_code'
+    if re.match(r'(?:draft|compose|rewrite|polish|write)\b', s):
+        return 'writing', 'text_code'
+    if re.match(r'(?:summari[sz]e|condense|extract|report|list)\b', s):
+        return 'summarization', 'text_code'
+    if re.match(r'(?:compare|calculate|compute|solve|recommend|choose)\b', s):
+        return 'reasoning', 'text_code'
+    if re.match(r'(?:send|email|transfer|close|cancel|book|upload|publish)\b', s):
+        return None, 'external_action'
+    if re.match(r'(?:generate|create|deliver)\b', s) and re.search(r'\b(?:audio|video|image|recording|playable|photograph)\b', s):
+        return None, 'media'
+    if re.match(r'(?:find|retrieve|fetch|check|what is)\b', s):
+        supplied = re.search(r'\b(?:supplied|provided|pasted|recorded|listed)\b', s)
+        external = re.search(r'\b(?:website|web|portal|live|right now)\b', s)
+        if external:
+            return None, 'external_live'
+        if supplied:
+            return 'summarization', 'text_code'
+    nominal = re.sub(r'^(?:an?|the)\s+', '', s)
+    nominal = re.sub(r'^(?:(?:concise|short|original|brief)\s+)+', '', nominal)
+    # Resolve a bounded noun phrase's head, not a task word in its topic tail.
+    # For example, "a lake poem about Python" is prose, not coding.
+    head = re.match(r'(?:[a-z]+\s+){0,3}?(poem|sonnet|slogan|story|summary|recap|calculation|comparison)\b', nominal)
+    if head:
+        noun = head.group(1)
+        task = 'summarization' if noun in {'summary', 'recap'} else 'reasoning' if noun in {'calculation', 'comparison'} else 'writing'
+        return task, 'text_code'
+    for pattern, task in [(r'(?:summary|recap)\b', 'summarization'), (r'(?:poem|sonnet|slogan|story|email draft)\b', 'writing'), (r'(?:calculation|comparison)\b', 'reasoning'), (r'(?:python|ruby|javascript)\b', 'coding')]:
+        if re.match(pattern, nominal):
+            return task, 'text_code'
+    if re.match(r'email sent\b', nominal):
+        return None, 'external_action'
+    return None, 'unknown'
+
+
+def extract(text):
+    if not isinstance(text, str) or not text.strip():
+        raise ValueError('A nonempty English request is required')
+    regions = regions_of(text)
+    chars = list(text)
+    for r in regions:
+        if r['role'] == 'content':
+            chars[r['span']['start']:r['span']['end']] = ' ' * (r['span']['end'] - r['span']['start'])
+    masked = ''.join(chars)
+    lower = masked.lower()
+    frame = {'text': text, 'regions': regions, 'evidence': [], 'operations': [], 'relations': [],
+             'data_origin': 'unspecified', 'context': 'resolvable', 'commitment': 'chosen', 'complete': True}
+    notes = []
+    # These cues describe commitment to an operation, not choosing an answer.
+    deferred = re.search(r'\b(?:operation is undecided|task yet|picked an operation|wait for my choice|wait for my decision|ask (?:me )?(?:which|whether)|ask me to choose|before doing anything)\b', lower)
+    if deferred:
+        frame['commitment'] = 'deferred'
+        frame['evidence'].append(evidence(text, deferred.start(), deferred.end()))
+    missing_prior = re.search(r'\b(?:operation|task)\b.{0,55}\b(?:conversation|yesterday|before this chat|last week|agreed on)\b', lower)
+    if missing_prior and not deferred:
+        frame['context'] = 'missing_prior_operation'
+        frame['evidence'].append(evidence(text, missing_prior.start(), missing_prior.end()))
+    vague = re.search(r'\b(?:do something helpful|do something useful|help (?:me )?with (?:it|this))\b', lower)
+    if vague and not missing_prior and not deferred:
+        frame['context'], frame['commitment'] = 'missing_operation', 'absent'
+        frame['evidence'].append(evidence(text, vague.start(), vague.end()))
+    if re.search(r'\b(?:title|filename|name)\b.{0,25}\b(?:undecided|later)\b|\b(?:not picked|not chosen)\s+(?:a )?(?:filename|title)|\b(?:paste|supply) (?:later|tomorrow)\b', lower) and not deferred:
+        frame['context'] = 'missing_parameter'
+    # Consume only the header itself. Split its body even when a deliverable's
+    # vocabulary is unknown; recognition must not determine whether it exists.
+    coverage = []
+    header = re.match(rf'\s*{OUTPUT_HEADER}\s*:', masked, re.I)
+    list_mode = bool(header)
+    if header:
+        coverage.append({'kind': 'header', 'span': evidence(text, 0, header.end())})
+        masked = ' ' * header.end() + masked[header.end():]
+    # Preserve context prefixes separately, and still inspect their remainder.
+    context_prefix = re.match(rf'\s*(?:the (?:title|filename|name) is (?:undecided|not chosen),\s*but\s+|from (?:this|the|my|the supplied) (?:table|list|log),\s*|use the same [a-z ]+? tone to\s+)(?={COMMAND})', masked, re.I)
+    if context_prefix:
+        coverage.append({'kind': 'context', 'span': evidence(text, 0, context_prefix.end())})
+        masked = ' ' * context_prefix.end() + masked[context_prefix.end():]
+    # Segmentation retains original offsets and distinguishes coordinating phrases.
+    separators = rf'[;\n]+|[.!?](?=\s|$)|\b(?:and(?: independently| also)?|then|separately|independently|or)\s+(?=(?:{COMMAND}|{ARTIFACTS}))|:\s*(?=["\u201c]?(?:{COMMAND}|{ARTIFACTS}))'
+    if list_mode:
+        separators += r'|,\s*(?:and\s+)?|\band\s+'
+    ranges, start = [], 0
+    for m in re.finditer(separators, masked, re.I):
+        ranges.append((start, m.start()))
+        start = m.end()
+    ranges.append((start, len(text)))
+    unknown = []
+    for a, b in ranges:
+        piece = masked[a:b]
+        # Remove polite/discourse wrappers only, without changing source coordinates.
+        prefix = re.match(r'\s*["“]?\s*(?:(?:could|would|can) you\s+)?(?:please\s+)?(?:(?:separately|then|instead)[,:]?\s+)?', piece, re.I)
+        a += prefix.end()
+        while b > a and masked[b-1] in ' \t\r\n,."”':
+            b -= 1
+        s = masked[a:b]
+        if not s.strip():
+            continue
+        task, cap = operation_kind(s)
+        if cap == 'unknown':
+            # Structural headers and parameter context do not assert an operation.
+            metadata = re.fullmatch(r'(?:i have not picked a filename|the title is undecided|(?:please )?execute this instruction)', s, re.I)
+            if metadata:
+                coverage.append({'kind': 'context', 'span': evidence(text, a, b)})
+                continue
+            # Scope-level ambiguity can decide clarification without recovering
+            # every alternative. Keep this separately visible, not as parsed ops.
+            if deferred or missing_prior or vague:
+                coverage.append({'kind': 'scope_context', 'span': evidence(text, a, b)})
+                continue
+            unknown.append(evidence(text, a, b))
+            coverage.append({'kind': 'unrecognized', 'span': evidence(text, a, b)})
+            continue
+        op = {'id': f'op{len(frame["operations"])+1}', 'evidence': evidence(text, a, b),
+              'action_artifact': text[a:b], 'task': task, 'capability': cap,
+              'role': 'requested', 'commitment': 'deferred' if deferred else 'chosen',
+              'negated': bool(re.match(r'(?:do not|never|don\x27t)\b', s, re.I))}
+        frame['operations'].append(op)
+        frame['evidence'].append(op['evidence'])
+        coverage.append({'kind': 'operation', 'operation_id': op['id'], 'span': op['evidence']})
+    active = [o for o in frame['operations'] if not o['negated']]
+    for left, right in zip(active, active[1:]):
+        rhs = right['action_artifact'].lower()
+        explicit_independent = re.search(r'\b(?:separate|unrelated|independent|separately|independently)\b', lower)
+        supporting = left['task'] == right['task'] == 'coding' and re.search(r'\b(?:tests? for|explain|debug|refactor)\b', rhs)
+        kind = 'alternatives' if deferred else 'same_artifact_support' if supporting and not explicit_independent else 'independent'
+        frame['relations'].append({'kind': kind, 'from': left['id'], 'to': right['id']})
+    supplied = any(r['role'] == 'content' for r in regions) or bool(re.search(r'\b(?:supplied|provided|pasted|from (?:this|my) table)\b', lower))
+    live = any(o['capability'] == 'external_live' and not o['negated'] for o in frame['operations'])
+    frame['data_origin'] = 'mixed' if supplied and live else 'external_live' if live else 'supplied' if supplied else 'unspecified'
+    # Declared output counts are a second completeness check. They do not assign
+    # task families and cannot repair a missing operation by themselves.
+    declared = None
+    if header:
+        count = re.search(r'\b(two|three|four|\d+|both)\b', header.group(), re.I)
+        if count:
+            value = count.group().lower()
+            declared = {'two': 2, 'three': 3, 'four': 4, 'both': 2}.get(value)
+            if declared is None:
+                declared = int(value)
+    count_mismatch = declared is not None and len(frame['operations']) != declared
+    if count_mismatch:
+        frame['complete'] = False
+        notes.append('Declared output count differs from extracted operations.')
+    if unknown and not (deferred or missing_prior or vague):
+        frame['complete'] = False
+        notes.append('Unrecognized instruction regions remain; no silent proceed.')
+    if not frame['operations'] and not (deferred or missing_prior or vague):
+        frame['complete'], frame['context'], frame['commitment'] = False, 'uncertain', 'uncertain'
+    if not frame['evidence']:
+        frame['evidence'] = [evidence(text, 0, len(text))]
+    validate_frame(frame)
+    return {'version': VERSION, 'frame': frame, 'unrecognized_regions': unknown,
+            'coverage': coverage, 'declared_outputs': declared, 'notes': notes}

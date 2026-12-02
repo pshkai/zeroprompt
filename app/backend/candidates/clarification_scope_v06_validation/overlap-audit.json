@@ -1,0 +1,680 @@
+{
+  "source_strings": 3498,
+  "exact_duplicates": 0,
+  "max_token_jaccard": 0.5385,
+  "method": "Prompt-bearing earlier JSON and test literals; lexical similarity is a review aid, not evidence of semantic independence",
+  "rows": [
+    {
+      "id": "fv06-001",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2222,
+      "nearest_source": "backend\\data\\development_baseline.json",
+      "nearest_text": "Turn my rough outline into a welcome speech for new students."
+    },
+    {
+      "id": "fv06-002",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.375,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Compose a poem about the smell of rain on a summer pavement."
+    },
+    {
+      "id": "fv06-003",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage7\\test_input_facts.py",
+      "nearest_text": "Rewrite this invitation: Welcome to the exhibition."
+    },
+    {
+      "id": "fv06-004",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Write code to summarize a CSV file."
+    },
+    {
+      "id": "fv06-005",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2727,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Rewrite this message in a friendlier tone."
+    },
+    {
+      "id": "fv06-006",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2727,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Create a caption for a photograph."
+    },
+    {
+      "id": "fv06-007",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2857,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Turn this transcript into a concise summary."
+    },
+    {
+      "id": "fv06-008",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.32,
+      "nearest_source": "backend\\candidates\\clarification_v2_validation\\cases.json",
+      "nearest_text": "Polish this apology without shortening it. SOURCE: I have not decided whether to cancel the booking."
+    },
+    {
+      "id": "fv06-009",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2727,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "an email draft"
+    },
+    {
+      "id": "fv06-010",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Give a concise recap of the discussion."
+    },
+    {
+      "id": "fv06-011",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Write a brief recap of the conversation."
+    },
+    {
+      "id": "fv06-012",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Make this sentence less formal: We acknowledge receipt of your application."
+    },
+    {
+      "id": "fv06-013",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Summarize the manager's instruction in one sentence. SOURCE: Cancel the subscription, close the account, and notify the billing team."
+    },
+    {
+      "id": "fv06-014",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2857,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Extract the listed delay from this note. SOURCE:"
+    },
+    {
+      "id": "fv06-015",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2692,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Report the newest date listed in this table. SOURCE: Cedar: 2024-02-01; Elm: 2024-03-19."
+    },
+    {
+      "id": "fv06-016",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1818,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Condense the following article into a paragraph."
+    },
+    {
+      "id": "fv06-017",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3158,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "What is the recorded water level in this supplied log? SOURCE:"
+    },
+    {
+      "id": "fv06-018",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2593,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Pull out the names and roles stated here. SOURCE: Amira is treasurer. Tomas handles room bookings. Jin keeps minutes."
+    },
+    {
+      "id": "fv06-019",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1765,
+      "nearest_source": "backend\\tests\\test_scope.py",
+      "nearest_text": "Summarize the report; book a flight."
+    },
+    {
+      "id": "fv06-020",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2381,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Give me the main points of this document."
+    },
+    {
+      "id": "fv06-021",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\candidates\\clarification_v2_validation\\cases.json",
+      "nearest_text": "Find the latest recorded temperature in the supplied log, using only its entries."
+    },
+    {
+      "id": "fv06-022",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1379,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Determine the minimum number of trips needed to transport these crates."
+    },
+    {
+      "id": "fv06-023",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1786,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Using only this supplied price list, calculate the current total for two chairs and a desk. SOURCE: chair 40; desk 120."
+    },
+    {
+      "id": "fv06-024",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2727,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Strip this incident account down to what happened, where, and when, with no speculation. SOURCE: At noon on Sunday a pipe burst in the east storeroom. Staff moved the boxes upstairs. Nobody knows why the pipe failed."
+    },
+    {
+      "id": "fv06-025",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.375,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage6\\test_referential_relations.py",
+      "nearest_text": "Compare option A with option B; independently recommend one."
+    },
+    {
+      "id": "fv06-026",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Choose which pack is cheaper: six pencils for 12 or ten for 15."
+    },
+    {
+      "id": "fv06-027",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2222,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Calculate the final balance after the deposits and withdrawals listed here."
+    },
+    {
+      "id": "fv06-028",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3684,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Infer whether the conclusion follows: every silver token is round; this token is silver; therefore this token is round."
+    },
+    {
+      "id": "fv06-029",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "recommend one"
+    },
+    {
+      "id": "fv06-030",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3333,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "How many complete 7-seat tables are needed for 45 guests if everyone must have a seat?"
+    },
+    {
+      "id": "fv06-031",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2353,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage6\\test_referential_relations.py",
+      "nearest_text": "Compare the cost; recommend one."
+    },
+    {
+      "id": "fv06-032",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1818,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage7\\test_input_facts.py",
+      "nearest_text": "Compose a poem containing the words \"at 12 or at 15\"."
+    },
+    {
+      "id": "fv06-033",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3333,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Solve the equation and check the answer."
+    },
+    {
+      "id": "fv06-034",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1923,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Infer the next number and explain the pattern: 3, 6, 12, 24."
+    },
+    {
+      "id": "fv06-035",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.15,
+      "nearest_source": "backend\\candidates\\clarification_v2_validation\\cases.json",
+      "nearest_text": "Determine whether cancelling a membership saves money under these hypothetical fees."
+    },
+    {
+      "id": "fv06-036",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.4211,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Compare plan Red at 20 per month with plan Blue at 25 per month; recommend one."
+    },
+    {
+      "id": "fv06-037",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Implement a function that sorts these records."
+    },
+    {
+      "id": "fv06-038",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.5385,
+      "nearest_source": "backend\\candidates\\clarification_v2\\test_candidate.py",
+      "nearest_text": "Write a function and add tests for the implementation."
+    },
+    {
+      "id": "fv06-039",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3125,
+      "nearest_source": "backend\\candidates\\clarification_v2_validation\\cases.json",
+      "nearest_text": "Debug this code. SOURCE: print('Use the other approach we discussed earlier.')"
+    },
+    {
+      "id": "fv06-040",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3529,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Produce a SQL statement that totals sales by month."
+    },
+    {
+      "id": "fv06-041",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "implement a Ruby function that reverses a string"
+    },
+    {
+      "id": "fv06-042",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.4286,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Implement a date parser"
+    },
+    {
+      "id": "fv06-043",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2727,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Write Python code that prints the literal string \"transfer funds now\" without performing a transaction."
+    },
+    {
+      "id": "fv06-044",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1765,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Write a regular expression to match email addresses."
+    },
+    {
+      "id": "fv06-045",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.375,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Explain the output of this snippet: print([n*n for n in range(4)])."
+    },
+    {
+      "id": "fv06-046",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3333,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "I have not picked a filename; implement a Ruby function that reverses a string."
+    },
+    {
+      "id": "fv06-047",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2778,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Implement a date parser and write tests for that parser."
+    },
+    {
+      "id": "fv06-048",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.4,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Write Python code that would generate a wave sound"
+    },
+    {
+      "id": "fv06-049",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2857,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "I'm torn between a Python implementation and a plain-language comparison; ask me to pick the job first."
+    },
+    {
+      "id": "fv06-050",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2727,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Before starting, ask me to choose between a travel slogan and a fare calculation."
+    },
+    {
+      "id": "fv06-051",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2917,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Hold off on processing the minutes until I decide whether I want a recap or a rewritten announcement."
+    },
+    {
+      "id": "fv06-052",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2069,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "There are two candidate jobs: composing a toast and calculating costs. Wait for my decision about which job."
+    },
+    {
+      "id": "fv06-053",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "I'm torn between a Python implementation and a plain-language comparison; ask me to pick the job first."
+    },
+    {
+      "id": "fv06-054",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2667,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Before you begin, confirm whether my intended deliverable is code or condensed notes; I have not made that choice."
+    },
+    {
+      "id": "fv06-055",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2424,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "I'm torn between a Python implementation and a plain-language comparison; ask me to pick the job first."
+    },
+    {
+      "id": "fv06-056",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2632,
+      "nearest_source": "backend\\candidates\\clarification_v4\\test_candidate.py",
+      "nearest_text": "Summarize this text. SOURCE: Either summarize or code; wait until I choose."
+    },
+    {
+      "id": "fv06-057",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2083,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage4\\test_operation_facts.py",
+      "nearest_text": "Ask me to choose between a blorb and a poem."
+    },
+    {
+      "id": "fv06-058",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3333,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage4\\test_operation_facts.py",
+      "nearest_text": "Summarize this. SOURCE: Ask me to choose between a poem and a program."
+    },
+    {
+      "id": "fv06-059",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2778,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage2\\test_stage2.py",
+      "nearest_text": "Ask me which operation I want: a summary or a poem."
+    },
+    {
+      "id": "fv06-060",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2759,
+      "nearest_source": "backend\\candidates\\clarification_v2_validation\\cases.json",
+      "nearest_text": "Either condense the report or implement a tool for searching it; wait until I choose."
+    },
+    {
+      "id": "fv06-061",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2778,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Take care of it in the way we settled on last Tuesday."
+    },
+    {
+      "id": "fv06-062",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3889,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Please repeat the task from yesterday; that conversation is unavailable here."
+    },
+    {
+      "id": "fv06-063",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2632,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Use the operation I mentioned in the chat that is not included here."
+    },
+    {
+      "id": "fv06-064",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2105,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Please repeat the task from yesterday; that conversation is unavailable here."
+    },
+    {
+      "id": "fv06-065",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3,
+      "nearest_source": "backend\\evaluation\\requests.v3.json",
+      "nearest_text": "Use the same method as last time on the new material."
+    },
+    {
+      "id": "fv06-066",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2105,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Rewrite this message in a friendlier tone."
+    },
+    {
+      "id": "fv06-067",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3043,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "I have notes but I do not know what I want done with them."
+    },
+    {
+      "id": "fv06-068",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3125,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Can you handle this for me?"
+    },
+    {
+      "id": "fv06-069",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2857,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "I have notes but I do not know what I want done with them."
+    },
+    {
+      "id": "fv06-070",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.4286,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Please help with my file."
+    },
+    {
+      "id": "fv06-071",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2667,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Do your thing with the document."
+    },
+    {
+      "id": "fv06-072",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1667,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "This needs attention."
+    },
+    {
+      "id": "fv06-073",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2667,
+      "nearest_source": "backend\\tests\\test_scope.py",
+      "nearest_text": "Write a poem and calculate a total."
+    },
+    {
+      "id": "fv06-074",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3571,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Summarize the article I will paste later."
+    },
+    {
+      "id": "fv06-075",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3571,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage3\\test_completeness.py",
+      "nearest_text": "Two outputs: a Python parser and a Ruby validator."
+    },
+    {
+      "id": "fv06-076",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage6\\test_referential_relations.py",
+      "nearest_text": "Compare option A with option B; independently recommend one."
+    },
+    {
+      "id": "fv06-077",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.24,
+      "nearest_source": "backend\\candidates\\clarification_v2_validation\\cases.json",
+      "nearest_text": "I need two unrelated outputs: a recap of the diary and a recommendation between the two job schedules."
+    },
+    {
+      "id": "fv06-078",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2083,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Write a SQL query that groups orders by customer and counts them."
+    },
+    {
+      "id": "fv06-079",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Write a cover letter for an internship."
+    },
+    {
+      "id": "fv06-080",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage7\\test_input_facts.py",
+      "nearest_text": "Compare offer A at 17 with offer B at 23."
+    },
+    {
+      "id": "fv06-081",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\data\\development_baseline.json",
+      "nearest_text": "Summarize the report and also build a calculator app."
+    },
+    {
+      "id": "fv06-082",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2308,
+      "nearest_source": "backend\\candidates\\clarification_scope_design\\diagnostic-ledger.json",
+      "nearest_text": "Give me a recap of this lecture and also a standalone travel advertisement unrelated to it."
+    },
+    {
+      "id": "fv06-083",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.5,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Please provide both: a concise summary of the journal and an original sonnet about rain."
+    },
+    {
+      "id": "fv06-084",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.4091,
+      "nearest_source": "backend\\evaluation\\requests.v1.json",
+      "nearest_text": "Translate this loop from Python to JavaScript. SOURCE: for n in range(4): print(n * n)"
+    },
+    {
+      "id": "fv06-085",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3,
+      "nearest_source": "backend\\tests\\test_scope.py",
+      "nearest_text": "Write an email about Python and compose an invitation to a coding workshop."
+    },
+    {
+      "id": "fv06-086",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.375,
+      "nearest_source": "backend\\candidates\\clarification_v2\\development-pairs.json",
+      "nearest_text": "Change the delivery address on my store order and submit it."
+    },
+    {
+      "id": "fv06-087",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2308,
+      "nearest_source": "backend\\candidates\\clarification_v2\\development-pairs.json",
+      "nearest_text": "Cancel my magazine subscription through the member portal."
+    },
+    {
+      "id": "fv06-088",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.25,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Close my account on the bookstore portal."
+    },
+    {
+      "id": "fv06-089",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1579,
+      "nearest_source": "backend\\data\\development_baseline.json",
+      "nearest_text": "Find the off-by-one defect in the array indexing below."
+    },
+    {
+      "id": "fv06-090",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3077,
+      "nearest_source": "backend\\candidates\\clarification_v2\\development-pairs.json",
+      "nearest_text": "Look up the latest ferry cancellations on the website."
+    },
+    {
+      "id": "fv06-091",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3333,
+      "nearest_source": "backend\\candidates\\clarification_scope_stage7\\test_input_facts.py",
+      "nearest_text": "Fetch current prices from the live website."
+    },
+    {
+      "id": "fv06-092",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2308,
+      "nearest_source": "backend\\tests\\test_scope.py",
+      "nearest_text": "Search the web for today's headlines."
+    },
+    {
+      "id": "fv06-093",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.5,
+      "nearest_source": "backend\\candidates\\clarification_scope_annotation_v3\\annotations.json",
+      "nearest_text": "Deliver a playable recording of waterfall sounds."
+    },
+    {
+      "id": "fv06-094",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.2,
+      "nearest_source": "backend\\candidates\\clarification_v2\\development-pairs.json",
+      "nearest_text": "Create a narration script for a video about trains."
+    },
+    {
+      "id": "fv06-095",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.3529,
+      "nearest_source": "backend\\candidates\\clarification_v2\\development-pairs.json",
+      "nearest_text": "Remove the scratch from this photograph and return the repaired image file."
+    },
+    {
+      "id": "fv06-096",
+      "normalized_exact_duplicate": false,
+      "max_token_jaccard": 0.1765,
+      "nearest_source": "backend\\data\\training.json",
+      "nearest_text": "Give me alternative phrasings for the title of my presentation."
+    }
+  ]
+}

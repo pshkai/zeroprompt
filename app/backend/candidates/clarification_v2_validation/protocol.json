@@ -1,0 +1,12 @@
+{
+  "primary": "guard_action",
+  "secondary": "full_pipeline_correctness",
+  "promotion_screen": {
+    "challenge_guard_recall_min": 0.75,
+    "new_supported_guard_blocks_max": 0,
+    "candidate_full_correct_at_least_baseline": true
+  },
+  "note": "Predeclared development-only screen; no statistical generalization claim. Failures must be reported without edits or reruns after tuning.",
+  "cases_sha256": "cf49919383b5e585387020e3fc85d112e411fd4c19569b37e1eedd0ea85548ae",
+  "candidate_manifest_sha256": "2553e9f2240ee4f25eb7f2ca21c38d3dc51d52ca18efde3760b91f88ca8154a3"
+}

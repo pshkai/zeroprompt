@@ -1,0 +1,13 @@
+{
+  "scored_requests": 120,
+  "unique_ids": 120,
+  "correct_supported": 50,
+  "correct_clarifications": 25,
+  "accepted_total": 68,
+  "correct_among_all_accepted": 50,
+  "selector_passes": 24,
+  "selector_total": 24,
+  "timing_samples": 360,
+  "pre_post_bindings_equal": true,
+  "note": "Derived audit of saved outputs only; no new inference."
+}

@@ -1,0 +1,18 @@
+{
+  "dataset_version": "v3",
+  "type": "structural_and_lexical_audit_not_router_evaluation",
+  "counts": {
+    "writing": 20,
+    "summarization": 20,
+    "reasoning": 20,
+    "coding": 20,
+    "ambiguous": 15,
+    "unsupported": 15,
+    "multiple_tasks": 10
+  },
+  "exact_overlaps": [],
+  "lexical_review_flags": [],
+  "internal_lexical_flags": [],
+  "note": "Lexical similarity cannot establish semantic independence. Team review required. Test-string extraction is approximate.",
+  "team_review_complete": false
+}

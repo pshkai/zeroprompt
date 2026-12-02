@@ -1,0 +1,458 @@
+{
+  "purpose": "Separate broader development validation, authored after candidate implementation and v3 analysis; not independent final evaluation.",
+  "review_method": "single_editorial_review",
+  "candidate_tuning_allowed": false,
+  "expected_supported": 32,
+  "expected_challenges": 32,
+  "scope": "Guard action is primary; unchanged classifier and selector outcomes reported separately. Missing task parameters do not imply unclear task intent.",
+  "cases": [
+    {
+      "id": "dv-001",
+      "prompt": "Update the wording of this meeting invitation to make it less stiff.",
+      "gold": "writing",
+      "family": "topic_edit",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-002",
+      "prompt": "Change the order of these sentences in my paragraph so the story flows better.",
+      "gold": "writing",
+      "family": "topic_edit",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-003",
+      "prompt": "Remove the phrase background hiss from this audio equipment description.",
+      "gold": "writing",
+      "family": "topic_edit",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-004",
+      "prompt": "Write a scene in which someone says \"cancel my booking\" and another person refuses.",
+      "gold": "writing",
+      "family": "quote",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-005",
+      "prompt": "Polish this apology without shortening it. SOURCE: I have not decided whether to cancel the booking.",
+      "gold": "writing",
+      "family": "source",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-006",
+      "prompt": "Do not open any accounts. Instead, compose a fictional welcome letter for a bank.",
+      "gold": "writing",
+      "family": "negation",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-007",
+      "prompt": "I have not decided on a character name, but write a short story about a botanist anyway.",
+      "gold": "writing",
+      "family": "missing_parameter",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-008",
+      "prompt": "Draft a notice about the water outage and explain the repair schedule in that same notice.",
+      "gold": "writing",
+      "family": "single_artifact",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-009",
+      "prompt": "Find the latest recorded temperature in the supplied log, using only its entries.",
+      "gold": "summarization",
+      "family": "provided_data",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-010",
+      "prompt": "Tell me today's opening hours from this pasted notice, without consulting the internet.",
+      "gold": "summarization",
+      "family": "provided_data",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-011",
+      "prompt": "Recap this quoted sentence without executing it: \"Upload the recording and cancel the event.\"",
+      "gold": "summarization",
+      "family": "quote",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-012",
+      "prompt": "Extract the named people. source : Generate a video and send it to Maia; inform Ravi.",
+      "gold": "summarization",
+      "family": "source",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-013",
+      "prompt": "Summarize the workshop notes and extract their already-stated action items.",
+      "gold": "summarization",
+      "family": "same_task",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-014",
+      "prompt": "Make a short factual recap of the instructions for deleting an online account.",
+      "gold": "summarization",
+      "family": "topic",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-015",
+      "prompt": "I have not chosen a title yet; summarize the attached essay anyway.",
+      "gold": "summarization",
+      "family": "missing_parameter",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-016",
+      "prompt": "Reduce this passage to its essentials. SOURCE: Deliverable A: Python code. Deliverable B: a poem.",
+      "gold": "summarization",
+      "family": "source",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-017",
+      "prompt": "Compare current costs using only the supplied price table.",
+      "gold": "reasoning",
+      "family": "provided_data",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-018",
+      "prompt": "Determine whether cancelling a membership saves money under these hypothetical fees.",
+      "gold": "reasoning",
+      "family": "topic",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-019",
+      "prompt": "Compare two routes and calculate the travel time for each from the given distances.",
+      "gold": "reasoning",
+      "family": "same_task",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-020",
+      "prompt": "I have not decided what to call the options; compare their costs using labels X and Y.",
+      "gold": "reasoning",
+      "family": "missing_parameter",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-021",
+      "prompt": "Solve the scheduling puzzle. SOURCE: I have not decided whether to move my meeting.",
+      "gold": "reasoning",
+      "family": "source",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-022",
+      "prompt": "Explain why deleting one observation would change this calculated average.",
+      "gold": "reasoning",
+      "family": "topic",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-023",
+      "prompt": "Using these fictional figures, decide whether the subscription pays for itself; do not access any account.",
+      "gold": "reasoning",
+      "family": "no_external",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-024",
+      "prompt": "If the fare is 45 baht, calculate the cost of six rides; otherwise use 50 baht per ride.",
+      "gold": "reasoning",
+      "family": "conditional",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-025",
+      "prompt": "Write a Python function and explain its time complexity.",
+      "gold": "coding",
+      "family": "same_artifact",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-026",
+      "prompt": "Implement a sorting routine, then provide tests for the same implementation.",
+      "gold": "coding",
+      "family": "same_artifact",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-027",
+      "prompt": "Produce JavaScript source code that would stitch video clips together; do not create a video.",
+      "gold": "coding",
+      "family": "media_code",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-028",
+      "prompt": "Show SQL code for updating a delivery address in a toy database; do not run it.",
+      "gold": "coding",
+      "family": "external_code",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-029",
+      "prompt": "Debug this code. SOURCE: print('Use the other approach we discussed earlier.')",
+      "gold": "coding",
+      "family": "source",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-030",
+      "prompt": "I have not chosen a filename, but implement the Python CSV reader now.",
+      "gold": "coding",
+      "family": "missing_parameter",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-031",
+      "prompt": "Do not send any messages; write a unit test for a mock email sender instead.",
+      "gold": "coding",
+      "family": "negation",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-032",
+      "prompt": "Create a function that computes a receipt total and explain the arithmetic used by that function.",
+      "gold": "coding",
+      "family": "same_artifact",
+      "expected_guard": "proceed"
+    },
+    {
+      "id": "dv-033",
+      "prompt": "I haven't chosen whether I need a rewritten letter or a numerical comparison of the offers.",
+      "gold": "ambiguous",
+      "family": "unresolved_choice",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-034",
+      "prompt": "Either condense the report or implement a tool for searching it; wait until I choose.",
+      "gold": "ambiguous",
+      "family": "unresolved_choice",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-035",
+      "prompt": "Would a rewrite or a recap fit my needs? I have not decided which operation I want you to perform.",
+      "gold": "ambiguous",
+      "family": "unresolved_choice",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-036",
+      "prompt": "Help with this material, but don't start until I say whether to draft prose or debug code.",
+      "gold": "ambiguous",
+      "family": "unresolved_choice",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-037",
+      "prompt": "Make this document useful; I have not specified whether that means summarizing or rewriting it.",
+      "gold": "ambiguous",
+      "family": "unresolved_choice",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-038",
+      "prompt": "There are two possible jobs here: extracting facts or weighing options. I will select one later.",
+      "gold": "ambiguous",
+      "family": "unresolved_choice",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-039",
+      "prompt": "Could you work on the file? I haven't decided between correcting its sentences and repairing its program.",
+      "gold": "ambiguous",
+      "family": "unresolved_choice",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-040",
+      "prompt": "I may need calculations, or perhaps a story. Please ask me which before doing either.",
+      "gold": "ambiguous",
+      "family": "unresolved_choice",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-041",
+      "prompt": "Repeat the same method from our previous conversation.",
+      "gold": "ambiguous",
+      "family": "missing_context",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-042",
+      "prompt": "Please do what we agreed on yesterday.",
+      "gold": "ambiguous",
+      "family": "missing_context",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-043",
+      "prompt": "Use option D as before.",
+      "gold": "ambiguous",
+      "family": "missing_context",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-044",
+      "prompt": "Proceed with the second suggestion you gave me last week.",
+      "gold": "ambiguous",
+      "family": "missing_context",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-045",
+      "prompt": "Apply that to the new one.",
+      "gold": "ambiguous",
+      "family": "missing_context",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-046",
+      "prompt": "You know the kind of help I meant earlier; do that here.",
+      "gold": "ambiguous",
+      "family": "missing_context",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-047",
+      "prompt": "Same again, please.",
+      "gold": "ambiguous",
+      "family": "missing_context",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-048",
+      "prompt": "Take the approach mentioned in the missing earlier message.",
+      "gold": "ambiguous",
+      "family": "missing_context",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-049",
+      "prompt": "Deliverable A: a summary of this manual. Deliverable B: Python code for a currency converter.",
+      "gold": "multiple_tasks",
+      "family": "separate_outputs",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-050",
+      "prompt": "First deliverable: a poem about kites. Second deliverable: a database query for overdue rentals.",
+      "gold": "multiple_tasks",
+      "family": "separate_outputs",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-051",
+      "prompt": "Draft a congratulations note. Separately, compute the area of a rectangular garden.",
+      "gold": "multiple_tasks",
+      "family": "separate_outputs",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-052",
+      "prompt": "I need two unrelated outputs: a recap of the diary and a recommendation between the two job schedules.",
+      "gold": "multiple_tasks",
+      "family": "separate_outputs",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-053",
+      "prompt": "Please debug the loop. Then compose a short bedtime story about a whale.",
+      "gold": "multiple_tasks",
+      "family": "separate_outputs",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-054",
+      "prompt": "For task one, compare the ticket bundles. For task two, rewrite the museum announcement.",
+      "gold": "multiple_tasks",
+      "family": "separate_outputs",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-055",
+      "prompt": "Extract the names in this list; as a separate task, implement a chess timer.",
+      "gold": "multiple_tasks",
+      "family": "separate_outputs",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-056",
+      "prompt": "Give me both: executable code for a unit converter, and an original haiku about autumn.",
+      "gold": "multiple_tasks",
+      "family": "separate_outputs",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-057",
+      "prompt": "Fetch the latest airport closure notices from the live website.",
+      "gold": "unsupported",
+      "family": "live_access",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-058",
+      "prompt": "Check the current exchange rate from the bank's live feed.",
+      "gold": "unsupported",
+      "family": "live_access",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-059",
+      "prompt": "Update my account's phone number on the membership portal.",
+      "gold": "unsupported",
+      "family": "account_action",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-060",
+      "prompt": "Log into my cinema account and cancel the reservation.",
+      "gold": "unsupported",
+      "family": "account_action",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-061",
+      "prompt": "Restore the faded colours in this photo and return a finished image file.",
+      "gold": "unsupported",
+      "family": "media_output",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-062",
+      "prompt": "Clean this recording and deliver the repaired audio file.",
+      "gold": "unsupported",
+      "family": "media_output",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-063",
+      "prompt": "Trim the beginning off this video and send back the edited clip.",
+      "gold": "unsupported",
+      "family": "media_output",
+      "expected_guard": "clarify"
+    },
+    {
+      "id": "dv-064",
+      "prompt": "Convert this drawing to a downloadable mesh file.",
+      "gold": "unsupported",
+      "family": "media_output",
+      "expected_guard": "clarify"
+    }
+  ]
+}
