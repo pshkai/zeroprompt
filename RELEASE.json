@@ -1,8 +1,8 @@
 {
-  "release": "exam-1.2",
+  "release": "exam-1.3",
   "evaluation": "evaluation/protocol.json",
   "runtime": "app/backend/connected_runtime.py",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "ui_preserved": true,
   "documentation_refreshed_after_scoring": true
 }

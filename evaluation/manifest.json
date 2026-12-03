@@ -1,9 +1,9 @@
 {
-  "release": "exam-1.2",
-  "protocol_sha256": "a02250cd0cc07263a3867a6742dda32e7a612d127990043f1e6700115b228a33",
+  "release": "exam-1.3",
+  "protocol_sha256": "e4c6cd80358a46662f81ffbd0f0435b1425c0c70ea8d23dcffbd06394ecae3c7",
   "harness_sha256": "1d9358107e93ede00dd12c42e55380a45633ca3830115195a99ce0cfdf37941c",
   "source_sha256": {
-    "app/backend/connected_runtime.py": "880bb05a6f413f8f54578e980a84c773bba901fca2d74ec386da5a6dcede048d",
+    "app/backend/connected_runtime.py": "a11fa82b041c658023318d64783db407ebaa7cf7e120e8b1fe43ddbcf4ef5d0a",
     "app/backend/data/training.json": "55df79ac66a41762e012d0ecf1f3236ae98c96230c1e108fccb6a2dfce2b9fda",
     "app/backend/hybrid_router.py": "82811bcced99aa20f99ed20e953b6c806a4c975b45361460c2660327ad93255a",
     "app/backend/model.json": "870ebbebccb87742bc13b04756a842d5edad03a6ac00c6e9a73a49cba17795c6",
@@ -11,7 +11,7 @@
     "app/backend/openrouter_profiles.json": "cb127d835ea0ac383e84115fb257203de8e37906a2d4b4d920383f2439148757",
     "app/backend/output_format.py": "60baa43d536d3dc28be6a80d684edb9e0fbe1f3d4ca589d9b4fef5099c109a12",
     "app/backend/request_validation.py": "b293f5f6b73deee7f7a03218093e4975cee5dc2aa74bd72847f2bb7c5c4378e7",
-    "app/backend/scope_guard.py": "c935940939eea7905276bb310a0d7dd7604ea9c8ea37f5cbda94dd43c92ac186",
+    "app/backend/scope_guard.py": "8f03888d10217d818c73b29bd13b9de1e9483a3c536adbfccdd0a6300bc71490",
     "app/backend/server.py": "4fc3db57f28fb46790ad8901fd116e90e8b9ca4ba5177032f879e5a71c3ed4ef"
   }
 }

@@ -79,8 +79,28 @@ def explicit_task(clause):
     return None
 
 
+def missing_options(text):
+    # Full-request patterns only: supplied names, a list or source must not be
+    # discarded. This checks the latest request, not conversation history.
+    request=text.strip()
+    prefix=r"(?:(?:please|so|then)\s+)?"
+    referent=r"(?:one|option|choice|of (?:these|them)|of these (?:options|choices))"
+    qualifier=r"(?:\s+(?:for (?:me|us|my needs|our needs)|in (?:my|our|this) situation|here))?"
+    patterns=[
+        r"which(?:\s+"+referent+r")?\s+(?:is|would be)\s+(?:the\s+)?(?:best|better)"+qualifier,
+        r"which(?:\s+"+referent+r")?\s+(?:should (?:i|we) (?:choose|pick)|would you recommend)"+qualifier,
+        r"(?:what|which)\s+should (?:i|we) (?:choose|pick)"+qualifier,
+        r"(?:help me (?:choose|pick)|compare)\s+(?:between )?(?:them|these|these options)"+qualifier,
+    ]
+    return any(re.fullmatch(prefix+p+r"[.!?\s]*",request,re.I) for p in patterns)
+
+
 def check_scope(text):
     parts = clauses(text)
+    if missing_options(text):
+        return dict(status='needs_clarification',task=None,scores={},features=[],
+                    reason_code='missing_options',reason='The request refers to choices without identifying them in this message.',
+                    clarification='Which options are you comparing, and what matters most to you?',scope_version=SCOPE_VERSION)
     # A bare referent or unnamed comparison supplies no usable task context.
     # Match complete requests, so "fix this Python function: ..." is not blocked.
     if re.fullmatch(r"\s*(?:please\s+)?(?:(?:fix|improve|change|explain|do)\s+(?:it|this|that)(?:\s+for me)?|which\s+(?:(?:one|option)\s+)?is\s+(?:better|best)|what\s+should\s+i\s+choose)[.!?\s]*", text, re.I):

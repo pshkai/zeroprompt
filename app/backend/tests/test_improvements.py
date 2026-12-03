@@ -28,6 +28,14 @@ class ImprovementTests(unittest.TestCase):
         self.assertEqual(c.predict('Write a poem about fractions and ratios.')['task'],'writing')
         self.assertEqual(c.predict('Write Python code calculating percentages.')['task'],'coding')
         self.assertEqual(c.predict('Summarize the example. SOURCE: What fraction of the class passed?')['task'],'summarization')
+    def test_missing_options_paraphrases(self):
+        c=Classifier()
+        for prompt in ['Which option is best for me?', 'Which one would be better for our needs?', 'Which of these should I choose?', 'Help me choose between them.']:
+            self.assertEqual(c.predict(prompt)['reason_code'],'missing_options')
+    def test_supplied_choices_and_quoted_questions_are_not_missing_options(self):
+        from scope_guard import missing_options
+        for prompt in ['Which option is best for me: a bus at 20 baht or a taxi at 80 baht?', 'Compare train and bus fares.', 'Write a story titled Which option is best for me?', 'Summarize this question. SOURCE: Which option is best for me?']:
+            self.assertFalse(missing_options(prompt))
     def test_single_code_fence_cleanup_preserves_content(self):
         code='def scale(x):\n    return x * 7'
         self.assertEqual(normalize_answer('Return only code without markdown.','```python\n'+code+'\n```'),(code,'removed_single_outer_code_fence'))

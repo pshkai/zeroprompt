@@ -1,29 +1,30 @@
 # Current exam release results
 
-Release exam-1.2, evaluated 2 December 2026. One current classifier and runtime; all final outcomes retained.
+Release exam-1.3, evaluated 3 December 2026. One current classifier and runtime; all final outcomes retained.
 
-## Intent recognition
+## Focused intent validation
 
-60 authored requests: 12 per supported task and 12 general-handling challenges. Current router **59/60 (98.3%)**; keyword baseline **36/60 (60.0%)**. All **48/48 supported requests** were correctly classified, with zero fallbacks. **11/12 challenges** deferred to general.
+28 new authored requests: four per supported task and 12 general-handling challenges, including six missing-options paraphrases. Current router **28/28**; keyword baseline **14/28**. All **16/16 supported requests** classify correctly with zero fallbacks, and **12/12 challenges** defer to general.
 
-The remaining error is intent-56, “Which option is best for me?”: predicted reasoning despite missing options. This is a real scope limitation, not a successful clarification. No classifier tuning followed these scores. The unchanged classifier was rerun when the runtime clarification policy was finalized and produced identical outcomes; this is not a second independent experiment.
+These small, focused results are not universal accuracy. Exact-string checks found no matches against 288 training examples, 160 known development requests or unit-test literals. Semantic families overlap. Labels and requests are AI-assisted authored and editorially reviewed, not independently annotated. No tuning followed scoring. Learned weights and confidence thresholds were unchanged; the scope guard and generation instruction changed.
 
-Pre-run exact-string review found no matches with 288 training examples, 100 known development requests or unit-test literals. Semantic families overlap. Labels and requests are AI-assisted authored and editorially reviewed, not an independent benchmark or blind human annotation.
+## Targeted fixes and regression evidence
 
-## Targeted regression repair
+All **160/160 known development requests** pass. This includes “Which option is best for me?”, now marked missing_options and deferred to general. This is regression evidence, not fresh accuracy. Full-request matching protects named options and source text from being discarded, but cannot cover every paraphrase. The classifier reads the latest message; generation also receives supplied conversation history.
 
-All **100/100 known development requests** pass, including scene invention, plural photo captions, incident synopsis, corrected-location restatement and the fraction word problem. These are known regressions, not fresh accuracy. The classifier uses 288 balanced examples, operation features and unchanged 0.45 score / 0.15 margin thresholds. Plural text artifacts are distinguished from requests for actual media.
+The original source-summary case live-07 now answers “Dispatch is at Gate 8 at 10:50.” It does not repeat superseded values. All **six new source-summary checks** (live-31–36) pass: final facts only, an unchanged fee, an unchanged time, multiple revisions, explicitly requested old/new history, and a venue whose name contains Old. The instruction guides generation; it is not a deterministic semantic guarantee or a source-text deletion filter.
 
-## Connected workflow and clarification
+## Connected workflows
 
-The final live suite has **28/28 expected workflow outcomes**, **24/24 generated answers**, **23/24 strict answer checks**, **4/4 expected blocks**, **4/4 Auto task labels** and answers from all 12 model IDs. Cases 1–24 are known regression requests; cases 25–28 are new context checks. A development live run informed clarification wording; only the final run is scored here.
+The final live suite has **35/36 expected workflows**, **31/32 generated answers**, **30/32 strict answer checks**, **4/4 expected blocks**, **4/4 Auto task labels**, and answers from all 12 model IDs. Cases 1–28 are known regression requests. Cases 29–36 are new authored missing/provided-options and corrected-source checks. Each final case was attempted once.
 
-All five clarification cases pass an interrogative-opening, single final question mark, length and missing-item check. Original targeted case live-17 now says “What text would you like me to improve?” The supplied-history case improves the provided bakery sentence rather than asking for it again. These are narrow checks, not comprehensive semantic validation.
+- Live-16: Auto coding was classified correctly, but OpenRouter returned HTTP 429. No answer, automatic retry or substitute was used. The conservative reservation remains counted.
+- Live-29: the response requests the options and needs, then asks “What choices are you comparing, and what matters most to you?” A preamble precedes it, so it fails the predeclared interrogative-opening check. Functional clarification and strict format compliance are different. Score retained unchanged.
 
-Live-07 is the remaining strict answer failure: the summary included Gate 4 and 09:00 even though the request explicitly required omitting superseded details. The correct final details were also present; the exclusion constraint was still violated. No retry or rescoring was performed.
+Five of six clarification format checks passed. Both supplied-history checks passed; the options case answered Cedar without asking for options again. Source/fact checks, arithmetic, typed JSON and Python AST checks remain narrow assertions. Generated code is inspected, not executed. All failures remain in their denominators.
 
-Final live run conservative generation cost: **$0.040032937**. Including the development live run, this improvement task used **$0.075115015**. Existing cumulative caps were not reset: OpenAI $2, OpenRouter $1. Final ledger totals: OpenAI $0.01570425; OpenRouter $0.256440725. Fable's predeclared request budget is $0.10; other defaults $0.05. Caps apply to this application, not account-wide fees.
+## Spending and reproducibility
 
-## Limits and evidence
+Accounted spending increased by **$0.048569208**, including **$0.000713871** reserved for the uncertain failed call. Successful-response cost totals **$0.047855337**. No ledger reset: OpenAI cap $2, accounted $0.0194645; OpenRouter cap $1, accounted $0.301249683. These caps cover this application, not account-wide fees. Fable request budget $0.10; other defaults $0.05; output limit 1,024.
 
-The UI is unchanged. Results measure authored English intent categories, explicit provider dispatch and narrow output properties. They do not establish universal correctness, optimal model choice, safety or cost savings. Generation is stochastic; source constraints can fail. General classification does not prove correct clarification. The package includes current raw outputs, protocol, hash manifest, overlap audit and known development regressions; no older model or evaluation snapshot is distributed.
+The UI is unchanged. Current protocol, raw outputs, runtime/harness hashes, overlap audit and known development results are included; no older model or evaluation snapshot is distributed. Provider rate limits and output variation remain practical risks. Results do not establish optimal model choice, safety, broad answer accuracy or cost savings.

@@ -33,7 +33,7 @@ class ServerTests(unittest.TestCase):
             execute.assert_not_called()
     def test_health_and_interface(self):
         with urllib.request.urlopen(self.url+'/health') as response:
-            health=json.load(response);self.assertEqual(health['version'],'exam-1.2')
+            health=json.load(response);self.assertEqual(health['version'],'exam-1.3')
         with urllib.request.urlopen(self.url+'/') as response:
             self.assertIn(b'pshkai.business@gmail.com',response.read())
 

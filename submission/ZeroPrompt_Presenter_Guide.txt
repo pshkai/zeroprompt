@@ -1,4 +1,4 @@
-ZEROPROMPT EXAM RELEASE 1.2 - PRESENTER GUIDE
+ZEROPROMPT EXAM RELEASE 1.3 - PRESENTER GUIDE
 8 minutes including demonstration, then 2 minutes of questions.
 Presentation listed for 11 December 2026; confirm LMS arrangements.
 
@@ -7,16 +7,18 @@ Presentation listed for 11 December 2026; confirm LMS arrangements.
 1:10-2:15 Kai: TF-IDF/logistic regression, 288 examples, operation features,
 constraints, authored ranking, explicit APIs and actual model attribution.
 2:15-3:45 Kai: Demonstrate Auto arithmetic, explanation and a budget block.
-3:45-5:05 Kass: 60 authored intent cases: 59/60 versus keyword 36/60.
-All 48 supported cases classify correctly; 11/12 challenges defer to general.
+3:45-5:05 Kass: 28 new focused intent cases: 28/28 versus keyword 14/28.
+Four per supported task, 12 challenges including six missing-options paraphrases.
 No exact training/development/unit-test request matches; semantic families remain.
-One missing-options paraphrase was mislabeled reasoning. Keep this failure.
-5:05-6:15 Kass: 28/28 workflows, 24 answers, 23/24 strict answer checks,
-four expected blocks and all 12 model IDs returning answers. Five clarification
-checks and supplied-history check passed. One summary repeated superseded facts.
-24 live requests are regressions; four are new context checks, after a development
-live run refined clarification instructions. Do not call this independent accuracy.
-6:15-7:15 Kass: Privacy, uncertainty, checker limits and human review.
+Known development regressions pass 160/160; this is not fresh accuracy.
+Do not claim a perfect general-purpose router from this small authored sample.
+5:05-6:15 Kass: 35/36 workflows, 31/32 answers, 30/32 strict answer checks,
+four expected blocks and all 12 model IDs returning answers. The original source
+summary and all six new source-summary checks passed. One call returned HTTP 429;
+one useful clarification had a preamble that failed the strict opening rule.
+28 live requests are regressions; eight are new focused checks. No retries or
+rescoring. No tuning after this evaluation. Original targeted errors are resolved.
+6:15-7:15 Kass: Privacy, uncertainty, provider failures and human review.
 7:15-8:00 Kylie: Achievements, contributions and next priorities.
 
 BEFORE CLASS
@@ -34,12 +36,13 @@ Never display keys. Rehearse all eight minutes together.
 Q&A
 What is learned? Intent weights from 288 authored examples, not a new LLM.
 Is model quality learned? No. Model preferences are authored selection policy.
-What does 98.3% mean? Task/general decisions on 60 authored requests.
-It is not universal accuracy or an independent benchmark. Labels are editorial.
-All 100 known development requests pass, but those are not fresh evidence.
-Was it tuned on the new intent scores? No. The unchanged classifier was rerun
-when clarification instructions were finalized; it produced identical outcomes.
-What does 28/28 mean? Expected workflows, including four correct blocks.
+What does 28/28 mean? Correct labels on a new focused authored sample, not
+universal accuracy. Labels are editorial; broader independent testing is needed.
+What changed? Missing-options scope patterns and source-summary instructions.
+Weights and thresholds are unchanged. No source text was deleted or answer
+silently replaced. Generation can still violate instructions.
+What does 35/36 mean? Expected workflows, including four correct blocks.
+A provider HTTP 429 prevented one answer; its reservation remains counted.
 Does every library model work? All 12 answered in this run. Access can change.
 Fable used a predeclared $0.10 request budget; default cases used $0.05.
 Total application caps remain OpenAI $2 and OpenRouter $1, not reset.

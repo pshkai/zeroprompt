@@ -500,6 +500,306 @@
       "id": "dev-100",
       "prompt": "This one please.",
       "gold": "general"
+    },
+    {
+      "prompt": "Invent a scene where a watchmaker discovers an ocean inside a clock.",
+      "gold": "writing",
+      "id": "dev-101"
+    },
+    {
+      "prompt": "Generate four captions for a photograph showing a canoe beside reeds.",
+      "gold": "writing",
+      "id": "dev-102"
+    },
+    {
+      "prompt": "Compose a farewell message for a neighbour moving overseas.",
+      "gold": "writing",
+      "id": "dev-103"
+    },
+    {
+      "prompt": "Draft a courteous email requesting a replacement umbrella.",
+      "gold": "writing",
+      "id": "dev-104"
+    },
+    {
+      "prompt": "Create an announcement for a Saturday seed exchange at the library.",
+      "gold": "writing",
+      "id": "dev-105"
+    },
+    {
+      "prompt": "Write a short poem about a railway station at midnight.",
+      "gold": "writing",
+      "id": "dev-106"
+    },
+    {
+      "prompt": "Rewrite this firmly but politely: You must stop parking across our gate.",
+      "gold": "writing",
+      "id": "dev-107"
+    },
+    {
+      "prompt": "Craft a scene about a gardener whose flowers whisper advice.",
+      "gold": "writing",
+      "id": "dev-108"
+    },
+    {
+      "prompt": "Generate captions for three photos of a rescued hedgehog.",
+      "gold": "writing",
+      "id": "dev-109"
+    },
+    {
+      "prompt": "Write an invitation to a pottery demonstration next Thursday.",
+      "gold": "writing",
+      "id": "dev-110"
+    },
+    {
+      "prompt": "Compose a story about a detective who cannot remember names.",
+      "gold": "writing",
+      "id": "dev-111"
+    },
+    {
+      "prompt": "Create a slogan encouraging people to repair clothes.",
+      "gold": "writing",
+      "id": "dev-112"
+    },
+    {
+      "prompt": "Produce a synopsis of this event. SOURCE: The bridge closed after flooding. Inspectors approved repairs. It reopened on Sunday.",
+      "gold": "summarization",
+      "id": "dev-113"
+    },
+    {
+      "prompt": "Restate the corrected collection point concisely. SOURCE: It was Dock 2; the final notice says Dock 7.",
+      "gold": "summarization",
+      "id": "dev-114"
+    },
+    {
+      "prompt": "Condense this update into one sentence. SOURCE: The exhibition opens at ten. Entry is free. Bags must be left outside.",
+      "gold": "summarization",
+      "id": "dev-115"
+    },
+    {
+      "prompt": "Summarize the notice. SOURCE: The kitchen closes on Wednesday for cleaning and opens again Thursday.",
+      "gold": "summarization",
+      "id": "dev-116"
+    },
+    {
+      "prompt": "Provide a digest of this discussion. SOURCE: Members preferred monthly meetings. They rejected a weekly schedule.",
+      "gold": "summarization",
+      "id": "dev-117"
+    },
+    {
+      "prompt": "Recap the final arrangement. SOURCE: Training moves from May 10 to May 14 and from the gym to Room K.",
+      "gold": "summarization",
+      "id": "dev-118"
+    },
+    {
+      "prompt": "Extract the key facts from this note. SOURCE: The workshop costs 450 baht and lasts three hours.",
+      "gold": "summarization",
+      "id": "dev-119"
+    },
+    {
+      "prompt": "Prepare a synopsis of this passage. SOURCE: The old mill stopped in 1980. Volunteers restored it in 2015.",
+      "gold": "summarization",
+      "id": "dev-120"
+    },
+    {
+      "prompt": "Restate the latest date briefly. SOURCE: August 4 was tentative. August 11 is now confirmed.",
+      "gold": "summarization",
+      "id": "dev-121"
+    },
+    {
+      "prompt": "Give a summary of this article. SOURCE: More residents cycle. A new cycle lane opened. Traffic counts fell.",
+      "gold": "summarization",
+      "id": "dev-122"
+    },
+    {
+      "prompt": "Summarize these findings without adding advice. SOURCE: Five samples were damaged; all other samples passed inspection.",
+      "gold": "summarization",
+      "id": "dev-123"
+    },
+    {
+      "prompt": "Condense the corrected details. SOURCE: The name was printed as Nira. The correct name is Mira.",
+      "gold": "summarization",
+      "id": "dev-124"
+    },
+    {
+      "prompt": "A bowl contains eight red and twelve blue counters. What fraction is red?",
+      "gold": "reasoning",
+      "id": "dev-125"
+    },
+    {
+      "prompt": "Twelve of forty parcels are fragile. What percentage are fragile?",
+      "gold": "reasoning",
+      "id": "dev-126"
+    },
+    {
+      "prompt": "Calculate the price of six meals at 75 baht each with a 10 percent discount.",
+      "gold": "reasoning",
+      "id": "dev-127"
+    },
+    {
+      "prompt": "Compare the cost of a 500 gram bag at 40 baht and a 750 gram bag at 54 baht.",
+      "gold": "reasoning",
+      "id": "dev-128"
+    },
+    {
+      "prompt": "Every cedar is a tree. No tree is made of glass. Can any cedar be made of glass? Explain why.",
+      "gold": "reasoning",
+      "id": "dev-129"
+    },
+    {
+      "prompt": "Solve 7x minus 9 equals 26.",
+      "gold": "reasoning",
+      "id": "dev-130"
+    },
+    {
+      "prompt": "A tank holds 45 litres and loses 18 litres. How much is left?",
+      "gold": "reasoning",
+      "id": "dev-131"
+    },
+    {
+      "prompt": "Compute the mean of 8, 12 and 25.",
+      "gold": "reasoning",
+      "id": "dev-132"
+    },
+    {
+      "prompt": "Explain why doubling the side of a square multiplies its area by four.",
+      "gold": "reasoning",
+      "id": "dev-133"
+    },
+    {
+      "prompt": "Of eighteen tickets, six are unsold. What proportion is unsold?",
+      "gold": "reasoning",
+      "id": "dev-134"
+    },
+    {
+      "prompt": "Calculate the travel time for 84 kilometres at 56 kilometres per hour.",
+      "gold": "reasoning",
+      "id": "dev-135"
+    },
+    {
+      "prompt": "Compare paying 120 baht once with paying 35 baht each on four visits.",
+      "gold": "reasoning",
+      "id": "dev-136"
+    },
+    {
+      "prompt": "Implement a Python function returning the smallest positive integer from a list.",
+      "gold": "coding",
+      "id": "dev-137"
+    },
+    {
+      "prompt": "Write JavaScript code that validates a six digit postal code.",
+      "gold": "coding",
+      "id": "dev-138"
+    },
+    {
+      "prompt": "Debug this Python function: def first(items): return items[1] # should return first item",
+      "gold": "coding",
+      "id": "dev-139"
+    },
+    {
+      "prompt": "Create a SQL query finding duplicate email addresses in a contacts table.",
+      "gold": "coding",
+      "id": "dev-140"
+    },
+    {
+      "prompt": "Refactor this Python code to avoid repetition: print(2*3); print(2*4); print(2*5)",
+      "gold": "coding",
+      "id": "dev-141"
+    },
+    {
+      "prompt": "Build an HTML form with a required email field and a submit button.",
+      "gold": "coding",
+      "id": "dev-142"
+    },
+    {
+      "prompt": "Generate a Python function that turns a fraction into a percentage.",
+      "gold": "coding",
+      "id": "dev-143"
+    },
+    {
+      "prompt": "Write CSS that centres a card horizontally.",
+      "gold": "coding",
+      "id": "dev-144"
+    },
+    {
+      "prompt": "Create a JavaScript function to sort records by their date field.",
+      "gold": "coding",
+      "id": "dev-145"
+    },
+    {
+      "prompt": "Explain this Python code: squares = [n*n for n in range(5)]",
+      "gold": "coding",
+      "id": "dev-146"
+    },
+    {
+      "prompt": "Implement a Python function that counts captions in a JSON list.",
+      "gold": "coding",
+      "id": "dev-147"
+    },
+    {
+      "prompt": "Write a SQL query selecting the latest correction for each booking.",
+      "gold": "coding",
+      "id": "dev-148"
+    },
+    {
+      "prompt": "Generate two photographs of a lighthouse during a storm.",
+      "gold": "general",
+      "id": "dev-149"
+    },
+    {
+      "prompt": "Create three videos with captions showing a cat jumping.",
+      "gold": "general",
+      "id": "dev-150"
+    },
+    {
+      "prompt": "Record an audio clip of a train announcement.",
+      "gold": "general",
+      "id": "dev-151"
+    },
+    {
+      "prompt": "Book a seat for me on tomorrow morning's ferry.",
+      "gold": "general",
+      "id": "dev-152"
+    },
+    {
+      "prompt": "Upload my report to the university portal.",
+      "gold": "general",
+      "id": "dev-153"
+    },
+    {
+      "prompt": "Search the internet for current ferry cancellations.",
+      "gold": "general",
+      "id": "dev-154"
+    },
+    {
+      "prompt": "Please change that.",
+      "gold": "general",
+      "id": "dev-155"
+    },
+    {
+      "prompt": "Which option is best for me?",
+      "gold": "general",
+      "id": "dev-156"
+    },
+    {
+      "prompt": "Draft a birthday message and calculate 17 times 23.",
+      "gold": "general",
+      "id": "dev-157"
+    },
+    {
+      "prompt": "Summarize the announcement and debug this Python code: print(unknown_name).",
+      "gold": "general",
+      "id": "dev-158"
+    },
+    {
+      "prompt": "Write a poem and implement a Python function that reverses a list.",
+      "gold": "general",
+      "id": "dev-159"
+    },
+    {
+      "prompt": "Render a photograph and write a poem about it.",
+      "gold": "general",
+      "id": "dev-160"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "exact_unit_test_overlaps": [],
-  "nonoverlap_cases": 60,
-  "nonoverlap_router_correct": 59,
-  "nonoverlap_keyword_correct": 36,
-  "note": "Pre-run exact-request audit against training, known development and unit-test string literals found no matches. Related semantic families remain; editorially authored, not an independent benchmark."
+  "nonoverlap_cases": 28,
+  "nonoverlap_router_correct": 28,
+  "nonoverlap_keyword_correct": 14,
+  "note": "Pre-run exact-request audit against 288 training requests, 160 known development requests and unit-test string literals found no matches. Related semantic families remain; authored focused validation is not an independent benchmark."
 }

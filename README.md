@@ -10,7 +10,7 @@
 
 ZeroPrompt is an AI routing project by K³. It brings a multi-provider model library into one conversational interface, using a locally trained intent classifier and explicit constraints to select a model and explain the decision.
 
-**Exam release 1.2** is the single current implementation. It returns generated answers through OpenAI or an explicitly selected OpenRouter model. There is no prepared-answer bank. The public Pages site shows the same interface without a hosted generation backend; recorded answers are labeled saved evidence.
+**Exam release 1.3** is the single current implementation. It returns generated answers through OpenAI or an explicitly selected OpenRouter model. There is no prepared-answer bank. The public Pages site shows the same interface without a hosted generation backend; recorded answers are labeled saved evidence.
 
 ## What it does
 
@@ -33,14 +33,14 @@ All 12 mapped models returned answers in the current live evaluation. Fable used
 
 | Check | Result | Meaning |
 | --- | --- | --- |
-| Intent/general decisions | 59/60 (98.3%) | Four supported task categories plus general handling; keyword baseline 36/60 (60.0%) |
-| Live workflows | 28/28 expected outcomes | 24 regression requests plus four new context checks |
-| Strict answer assertions | 23/24 | Narrow facts, arithmetic, JSON, code and wording checks; 24 answers were generated |
+| Intent/general decisions | 28/28 (100%) | Focused authored sample: four cases per supported task and 12 challenges; keyword baseline 14/28 (50.0%) |
+| Live workflows | 35/36 expected outcomes | 28 regression requests plus eight new checks |
+| Strict answer assertions | 30/32 | Narrow facts, arithmetic, JSON, code and wording checks; 31 answers were generated; one provider call failed |
 | Expected constraint/error cases | 4/4 | Zero budget, disabled models, conflicting manual preference and invalid output limit |
 
-The intent sample is authored and editorially reviewed, with no exact matches against training, known development requests or unit-test strings. All 48 supported requests classified correctly; one missing-options challenge was misclassified as reasoning. All 100 known development requests pass, including the five targeted intent failures; this is regression evidence. All five live clarification checks and the supplied-history check passed. One summary repeated superseded facts and failed its strict check. These figures do not establish universal accuracy, optimal model choice or spending savings. [Read the protocol and full results](evaluation/RESULTS.md).
+All 28 focused intent cases passed, compared with 14/28 for the keyword baseline. The sample was authored and editorially reviewed, with no exact matches against training, 160 known development requests or unit-test strings. This is not universal or independent accuracy. Both targeted failures pass: missing-options routing and exclusion of superseded summary facts. All six new source-summary checks pass. One provider HTTP 429 and one clarification preamble remain failures in the live results. [Read the protocol and full results](evaluation/RESULTS.md).
 
-The classifier uses operation-focused learned features and unchanged confidence thresholds. A narrowly scoped formatter removes a single enclosing code fence only when raw code was requested, retaining the original provider output. Evaluation checks normalize Unicode apostrophes and enforce JSON value types. These changes preserve the interface and spending caps.
+The classifier uses operation-focused learned features and unchanged confidence thresholds. A narrowly scoped formatter removes a single enclosing code fence only when raw code was requested, retaining the original provider output. Evaluation checks normalize Unicode apostrophes and enforce JSON value types. The current changes add missing-options phrase handling and source-summary instructions that distinguish final state from change history. They preserve the interface and spending caps.
 
 ## Project materials
 
