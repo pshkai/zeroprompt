@@ -10,7 +10,7 @@
 
 ZeroPrompt is an AI routing project by K³. It brings a multi-provider model library into one conversational interface, using a locally trained intent classifier and explicit constraints to select a model and explain the decision.
 
-**Exam release 1.3** is the single current implementation. It returns generated answers through OpenAI or an explicitly selected OpenRouter model. There is no prepared-answer bank. The public Pages site shows the same interface without a hosted generation backend; recorded answers are labeled saved evidence.
+**Exam release 1.4** is the single current implementation. It returns generated answers through OpenAI or an explicitly selected OpenRouter model. There is no prepared-answer bank. The public Pages site shows the same interface without a hosted generation backend; recorded answers are labeled saved evidence.
 
 ## What it does
 
@@ -21,7 +21,7 @@ ZeroPrompt is an AI routing project by K³. It brings a multi-provider model lib
 | Choose a model | Authored task preferences, reserved cost and deterministic tie-breaking |
 | Return an answer | Direct OpenAI execution for GPT models; explicit model IDs through OpenRouter for the remaining slots |
 | Explain the route | Actual model identity, selection reason, usage and disclosed general fallback |
-| Control spending | Persistent application caps: OpenAI $2; OpenRouter $1; no silent retry or substitution |
+| Control spending | Persistent application caps: OpenAI $2; OpenRouter $1; one budget-checked same-model retry for eligible rate limits |
 
 ## Model library
 
@@ -33,14 +33,14 @@ All 12 mapped models returned answers in the current live evaluation. Fable used
 
 | Check | Result | Meaning |
 | --- | --- | --- |
-| Intent/general decisions | 28/28 (100%) | Focused authored sample: four cases per supported task and 12 challenges; keyword baseline 14/28 (50.0%) |
-| Live workflows | 35/36 expected outcomes | 28 regression requests plus eight new checks |
-| Strict answer assertions | 30/32 | Narrow facts, arithmetic, JSON, code and wording checks; 31 answers were generated; one provider call failed |
+| Intent/general decisions | 28/28 (100%) | Known regression set: four cases per supported task and 12 challenges; keyword baseline 14/28 (50.0%) |
+| Live workflows | 25/25 recorded outcomes | Provider calls with current formatting replayed locally |
+| Strict answer assertions | 22/23 | Narrow facts, arithmetic, JSON, code and wording checks; 23 real answers; one valid clarification fails the cue-word checker |
 | Expected constraint/error cases | 4/4 | Zero budget, disabled models, conflicting manual preference and invalid output limit |
 
-All 28 focused intent cases passed, compared with 14/28 for the keyword baseline. The sample was authored and editorially reviewed, with no exact matches against training, 160 known development requests or unit-test strings. This is not universal or independent accuracy. Both targeted failures pass: missing-options routing and exclusion of superseded summary facts. All six new source-summary checks pass. One provider HTTP 429 and one clarification preamble remain failures in the live results. [Read the protocol and full results](evaluation/RESULTS.md).
+The current intent regression set scores 28/28 versus keyword 14/28; this is not fresh or universal accuracy. Eight separately disclosed fault-injection tests verify bounded rate-limit handling and conservative formatting without API calls. The final provider run returned 23 answers across all 12 models; current formatting was then replayed on those saved answers after one acknowledgement update. Raw text and raw/final checks remain inspectable. Seven clarification outputs meet question-form requirements; one useful question still fails a narrow cue-word check, retained in the 22/23 score. [Read the protocol and full results](evaluation/RESULTS.md).
 
-The classifier uses operation-focused learned features and unchanged confidence thresholds. A narrowly scoped formatter removes a single enclosing code fence only when raw code was requested, retaining the original provider output. Evaluation checks normalize Unicode apostrophes and enforce JSON value types. The current changes add missing-options phrase handling and source-summary instructions that distinguish final state from change history. They preserve the interface and spending caps.
+The classifier uses operation-focused learned features and unchanged confidence thresholds. A narrowly scoped formatter removes a single enclosing code fence only when raw code was requested, retaining the original provider output. Evaluation checks normalize Unicode apostrophes and enforce JSON value types. The current changes add one bounded retry for a transient HTTP 429 and grammar-only clarification cleanup. Retries preserve the selected model, respect both budgets, retain uncertain reservations and record every attempt. Quota errors and long delays stop safely. They preserve the interface and spending caps.
 
 ## Project materials
 

@@ -1,4 +1,4 @@
-# ZeroPrompt exam release 1.3
+# ZeroPrompt exam release 1.4
 
 Use the one application under `app/`. Python 3.10+ and a modern browser are required. No GPU, local model download or runtime pip packages are needed. On macOS/Linux use `python3` if needed.
 
@@ -24,10 +24,16 @@ Credentials and spending ledgers stay in the current user's home `.zeroprompt` d
 
 ## Evidence and reproduction
 
-`RELEASE.json` identifies the one release. `evaluation/protocol.json` defines the 28 focused intent cases and 36 live cases before scoring; `intent.json` and `live.json` retain all outcomes. `evaluate_exam.py` is the exact original harness; `verify_saved_results.py` recomputes its summaries without API calls. The harness refuses to overwrite saved results. Use verification for marking, not a paid rerun.
+`RELEASE.json` identifies the one release. `evaluation/protocol.json` defines the 28 focused intent cases and 25 provider cases before scoring; `intent.json` and `live.json` retain all outcomes. `evaluate_exam.py` is the exact original harness; `verify_saved_results.py` recomputes its summaries without API calls. The harness refuses to overwrite saved results. Use verification for marking, not a paid rerun.
 
-The pre-run manifest captures backend code and data. Verification checks those exact bytes and the evaluation harness; the package manifest protects all shipped files. Documentation and recorded-demo pages are generated after scoring. The learned weights and thresholds are unchanged. The scope guard and generation instructions were fixed before the current evaluation, with no tuning afterward. The live suite has 28 known regression requests and eight new missing/provided-options and source-summary checks. Intent requests have no exact training/development/unit-test duplicates; related semantic families remain. Current known development regression requests pass 160/160, which is not fresh accuracy.
+The pre-run manifest captures backend code and data. Verification checks those exact bytes and the evaluation harness; the package manifest protects all shipped files. Documentation and recorded-demo pages are generated after scoring. The learned weights, scope rules and thresholds are unchanged. Current intent scores are known regressions. The final provider run used 25 requests; current formatting was replayed on recorded raw answers after acknowledgement handling was extended. The manifest retains provider-run hashes and current hashes; only output_format.py differs. Verification reproduces the normalization and raw/final checks. Two earlier live runs informed development and are not claimed as independent evaluation. `evaluation/resilience.json` records eight simulated tests; these are not actual provider failures.
 
 `/route` and `/ui/route` both call the same connected runtime. `/classify` is a free local classifier endpoint. GitHub Pages serves this frontend without the local API; it cannot generate answers by itself.
 
 Use the report and `evaluation/RESULTS.md` for limitations. The report and slide deck describe this release only. Check the LMS for the final deadline and rehearse as a team before presenting.
+
+## Bounded rate-limit handling
+
+A temporary generation HTTP 429 can trigger one retry of the same model. Retry-After is honored up to a five-second automatic wait; longer waits stop. Missing headers use a short jittered delay. Quota, credit, authentication and uncertain timeout errors do not trigger recovery. Combined attempt reservations must fit the request budget, and each reservation must fit the cumulative cap. Earlier reservations stay counted; attempt traces and original provider answers are retained. This improves recovery but cannot guarantee provider availability.
+
+Provider references: [OpenAI error guidance](https://developers.openai.com/api/docs/guides/error-codes), [OpenRouter error and Retry-After documentation](https://github.com/OpenRouterTeam/docs/blob/main/api_reference/errors-and-debugging.mdx). The two-attempt and five-second limits are project choices.

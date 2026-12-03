@@ -1,17 +1,32 @@
 {
-  "release": "exam-1.3",
-  "protocol_sha256": "e4c6cd80358a46662f81ffbd0f0435b1425c0c70ea8d23dcffbd06394ecae3c7",
+  "release": "exam-1.4",
+  "protocol_sha256": "43cd96977333c92b1cb1d7a97935bc22a4e13edb409a75228413e651f3d147c6",
   "harness_sha256": "1d9358107e93ede00dd12c42e55380a45633ca3830115195a99ce0cfdf37941c",
   "source_sha256": {
-    "app/backend/connected_runtime.py": "a11fa82b041c658023318d64783db407ebaa7cf7e120e8b1fe43ddbcf4ef5d0a",
+    "app/backend/connected_runtime.py": "cdee4bfdb7012f51c5f1b51dae888bd64135da24b7469e95e42e9f4e7dff71ff",
     "app/backend/data/training.json": "55df79ac66a41762e012d0ecf1f3236ae98c96230c1e108fccb6a2dfce2b9fda",
     "app/backend/hybrid_router.py": "82811bcced99aa20f99ed20e953b6c806a4c975b45361460c2660327ad93255a",
     "app/backend/model.json": "870ebbebccb87742bc13b04756a842d5edad03a6ac00c6e9a73a49cba17795c6",
-    "app/backend/openrouter_adapter.py": "7b6c2a89a96303296b223d90d90be89aa22ed74c588b2cc5cc7e261f8fe716b2",
+    "app/backend/openrouter_adapter.py": "d31f2a644c89fcae710b63be8b4f9fd9991618636d7b141e63f6b4eb4b727843",
     "app/backend/openrouter_profiles.json": "cb127d835ea0ac383e84115fb257203de8e37906a2d4b4d920383f2439148757",
-    "app/backend/output_format.py": "60baa43d536d3dc28be6a80d684edb9e0fbe1f3d4ca589d9b4fef5099c109a12",
+    "app/backend/output_format.py": "2a9457d8f4467642a694ece1d52b17d665253643fbfbf579138b6d2e0bf75518",
+    "app/backend/provider_errors.py": "1247a1cf7ea7ba51b1742f8f5dbdf8b7ce1060b0fee23b5d2814a41f7844c814",
     "app/backend/request_validation.py": "b293f5f6b73deee7f7a03218093e4975cee5dc2aa74bd72847f2bb7c5c4378e7",
     "app/backend/scope_guard.py": "8f03888d10217d818c73b29bd13b9de1e9483a3c536adbfccdd0a6300bc71490",
     "app/backend/server.py": "4fc3db57f28fb46790ad8901fd116e90e8b9ca4ba5177032f879e5a71c3ed4ef"
-  }
+  },
+  "provider_run_source_sha256": {
+    "app/backend/connected_runtime.py": "cdee4bfdb7012f51c5f1b51dae888bd64135da24b7469e95e42e9f4e7dff71ff",
+    "app/backend/data/training.json": "55df79ac66a41762e012d0ecf1f3236ae98c96230c1e108fccb6a2dfce2b9fda",
+    "app/backend/hybrid_router.py": "82811bcced99aa20f99ed20e953b6c806a4c975b45361460c2660327ad93255a",
+    "app/backend/model.json": "870ebbebccb87742bc13b04756a842d5edad03a6ac00c6e9a73a49cba17795c6",
+    "app/backend/openrouter_adapter.py": "d31f2a644c89fcae710b63be8b4f9fd9991618636d7b141e63f6b4eb4b727843",
+    "app/backend/openrouter_profiles.json": "cb127d835ea0ac383e84115fb257203de8e37906a2d4b4d920383f2439148757",
+    "app/backend/output_format.py": "2b9604336f61fa7b0d6f1e72a3490d6f6d42fb7578d588be8619c434a417a6a0",
+    "app/backend/provider_errors.py": "1247a1cf7ea7ba51b1742f8f5dbdf8b7ce1060b0fee23b5d2814a41f7844c814",
+    "app/backend/request_validation.py": "b293f5f6b73deee7f7a03218093e4975cee5dc2aa74bd72847f2bb7c5c4378e7",
+    "app/backend/scope_guard.py": "8f03888d10217d818c73b29bd13b9de1e9483a3c536adbfccdd0a6300bc71490",
+    "app/backend/server.py": "4fc3db57f28fb46790ad8901fd116e90e8b9ca4ba5177032f879e5a71c3ed4ef"
+  },
+  "postprocessing_replay_only_changed_file": "app/backend/output_format.py"
 }

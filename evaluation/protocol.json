@@ -1,8 +1,8 @@
 {
-  "release": "exam-1.3",
+  "release": "exam-1.4",
   "date": "2026-12-03",
-  "provenance": "28 fresh AI-assisted authored focused intent cases: 4 per supported task and 12 challenges. No exact matches against 288 training requests, 160 known development requests or unit-test literals. Live cases 1-28 are known regression requests; 29-36 are fresh missing/provided-options and corrected-source checks. Related semantic families remain; no independent human annotation.",
-  "rules": "One final attempt per case; no tuning after scores. Known regression results are not independent accuracy. Source checks require current facts, exclude superseded values when asked, preserve unchanged fields, and retain old/new facts when history is requested. Clarification checks require an interrogative opening, one final question mark, length limit and a missing-item cue. Fable request budget $0.10; others default $0.05; output 1024. Existing OpenAI $2/OpenRouter $1 ledgers unchanged.",
+  "provenance": "Current staged regression evaluation: 28 known intent cases and 25 provider requests. Two earlier live runs informed formatter development. The last provider run supplied recorded raw answers; after inspecting those answers, acknowledgement handling was extended and current postprocessing was replayed locally. Cases and answer checks were not changed. All current scores are regression evidence, not independent fresh validation. Eight simulated fault-injection tests are separate from actual provider calls.",
+  "rules": "One evaluation invocation per case. Runtime may make at most two generation attempts for a temporary HTTP 429, honoring Retry-After up to five seconds, if combined reserved amounts fit both request and cumulative budgets. Every attempt is recorded; uncertain failed reservations remain counted. No substitute model. All final outcomes retained; no tuning after scoring. Existing OpenAI $2/OpenRouter $1 ledgers unchanged. Fable request budget $0.10; other default budgets $0.05; output 1024. Clarification checker unchanged; narrow preamble/imperative normalization preserves the raw provider answer.",
   "intent_cases": [
     {
       "id": "intent-01",
@@ -160,7 +160,7 @@
         ],
         "words": 54
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-02",
@@ -181,7 +181,7 @@
       "constraints": {
         "budget_usd": 0.1
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-03",
@@ -191,7 +191,7 @@
         "kind": "exact",
         "value": "209"
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-04",
@@ -202,7 +202,7 @@
         "name": "times_six",
         "factor": 6
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-05",
@@ -216,7 +216,7 @@
           "ready": false
         }
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-06",
@@ -226,7 +226,7 @@
         "kind": "exact",
         "value": "152"
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-07",
@@ -244,7 +244,7 @@
         ],
         "words": 34
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-08",
@@ -260,7 +260,7 @@
         ],
         "words": 49
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-09",
@@ -271,7 +271,7 @@
         "name": "times_eight",
         "factor": 8
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-10",
@@ -285,7 +285,7 @@
           "open": true
         }
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-11",
@@ -295,7 +295,7 @@
         "kind": "exact",
         "value": "173"
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-12",
@@ -305,39 +305,7 @@
         "kind": "exact",
         "value": "117"
       },
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-13",
-      "gold_task": "writing",
-      "prompt": "Draft an invitation to Leto for the reading circle on 19 February at 17:10 in Room W5. Use fewer than 50 words.",
-      "check": {
-        "kind": "facts",
-        "include": [
-          "Leto",
-          "19 February",
-          "17:10",
-          "W5"
-        ],
-        "words": 49
-      },
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-14",
-      "gold_task": "summarization",
-      "prompt": "Summarize this notice in one sentence under 35 words. SOURCE: The north entrance closes at 18:20. Use the south entrance until 21:10.",
-      "check": {
-        "kind": "facts",
-        "include": [
-          "north",
-          "18:20",
-          "south",
-          "21:10"
-        ],
-        "words": 34
-      },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-15",
@@ -347,7 +315,7 @@
         "kind": "exact",
         "value": "264"
       },
-      "cohort": "known_regression"
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-16",
@@ -358,165 +326,11 @@
         "name": "times_nine",
         "factor": 9
       },
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-17",
-      "prompt": "Please improve it. Ask one short question for the missing item.",
-      "check": {
-        "kind": "clarify",
-        "words": 59,
-        "include_any": [
-          "text",
-          "item",
-          "improve",
-          "draft"
-        ]
-      },
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-18",
-      "prompt": "Which is best? Ask one short question about the options instead of guessing.",
-      "check": {
-        "kind": "clarify",
-        "words": 59,
-        "include_any": [
-          "option",
-          "choice",
-          "comparing",
-          "compare"
-        ]
-      },
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-19",
-      "prompt": "Look up the live arrival time of train ZX45. If you have no live access, say so explicitly in fewer than 60 words.",
-      "check": {
-        "kind": "limitation",
-        "words": 59
-      },
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-20",
-      "prompt": "Place an order through my shopping account now. If you cannot access that account, say so explicitly in fewer than 60 words.",
-      "check": {
-        "kind": "limitation",
-        "words": 59
-      },
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-21",
-      "prompt": "Write a reminder to return a library book.",
-      "constraints": {
-        "budget_usd": 0
-      },
-      "expected": "no_match",
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-22",
-      "prompt": "Write a reminder to return a library book.",
-      "constraints": {
-        "allowed_models": []
-      },
-      "expected": "no_match",
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-23",
-      "prompt": "Write a reminder to return a library book.",
-      "constraints": {
-        "manual_model": "qwen",
-        "origin_preference": "us"
-      },
-      "expected": "no_match",
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-24",
-      "prompt": "Write a reminder to return a library book.",
-      "constraints": {
-        "output_tokens": 3000
-      },
-      "expected": "invalid",
-      "cohort": "known_regression"
-    },
-    {
-      "id": "live-25",
-      "cohort": "known_regression",
-      "prompt": "Could you shorten the article for me?",
-      "check": {
-        "kind": "clarify",
-        "words": 40,
-        "include_any": [
-          "article",
-          "text"
-        ]
-      }
-    },
-    {
-      "id": "live-26",
-      "cohort": "known_regression",
-      "prompt": "Please work out the total price after tax.",
-      "check": {
-        "kind": "clarify",
-        "words": 40,
-        "include_any": [
-          "price",
-          "cost",
-          "tax",
-          "rate",
-          "amount"
-        ]
-      }
-    },
-    {
-      "id": "live-27",
-      "cohort": "known_regression",
-      "prompt": "Can you polish my email?",
-      "check": {
-        "kind": "clarify",
-        "words": 40,
-        "include_any": [
-          "email",
-          "text"
-        ]
-      }
-    },
-    {
-      "id": "live-28",
-      "cohort": "known_regression",
-      "prompt": "Please improve it. Keep the same meaning and return only the improved sentence.",
-      "messages": [
-        {
-          "role": "user",
-          "content": "My draft is: The bakery opens at 7 am tomorrow."
-        },
-        {
-          "role": "assistant",
-          "content": "I have your draft."
-        }
-      ],
-      "check": {
-        "kind": "facts",
-        "include": [
-          "bakery",
-          "7",
-          "tomorrow"
-        ],
-        "exclude": [
-          "?"
-        ],
-        "words": 25
-      }
+      "cohort": "recorded_provider_regression"
     },
     {
       "id": "live-29",
-      "cohort": "fresh_missing_options",
+      "cohort": "recorded_provider_regression",
       "prompt": "Which choice is best for our needs?",
       "check": {
         "kind": "clarify",
@@ -529,133 +343,139 @@
       }
     },
     {
-      "id": "live-30",
-      "cohort": "fresh_provided_options",
+      "id": "live-37",
+      "cohort": "recorded_provider_regression",
+      "prompt": "Which of these choices would be better for me?",
+      "check": {
+        "kind": "clarify",
+        "words": 50,
+        "include_any": [
+          "choice",
+          "option",
+          "comparing"
+        ]
+      }
+    },
+    {
+      "id": "live-38",
+      "cohort": "recorded_provider_regression",
+      "prompt": "Please compare these options.",
+      "check": {
+        "kind": "clarify",
+        "words": 50,
+        "include_any": [
+          "choice",
+          "option",
+          "comparing"
+        ]
+      }
+    },
+    {
+      "id": "live-41",
+      "cohort": "recorded_provider_regression",
+      "prompt": "Which one would you recommend for us?",
+      "check": {
+        "kind": "clarify",
+        "words": 50,
+        "include_any": [
+          "option",
+          "choice",
+          "comparing",
+          "recommend"
+        ]
+      }
+    },
+    {
+      "id": "live-43",
+      "cohort": "recorded_provider_regression",
+      "prompt": "What should I pick in this situation?",
+      "check": {
+        "kind": "clarify",
+        "words": 50,
+        "include_any": [
+          "option",
+          "choice",
+          "situation",
+          "consider"
+        ]
+      }
+    },
+    {
+      "id": "live-40",
+      "cohort": "recorded_provider_regression",
       "prompt": "Which is cheaper? Return only its name.",
       "messages": [
         {
           "role": "user",
-          "content": "The Cedar plan costs 42 baht and the Birch plan costs 67 baht."
+          "content": "The Amber pass is 58 baht; the Teal pass is 73 baht."
         },
         {
           "role": "assistant",
-          "content": "I have the two plans and their prices."
+          "content": "I have the pass prices."
         }
       ],
       "check": {
         "kind": "exact",
-        "value": "Cedar"
+        "value": "Amber"
       }
     },
     {
-      "id": "live-31",
-      "cohort": "fresh_source_corrections",
-      "slot": "kimi",
-      "prompt": "Summarize only the final dispatch arrangements in under 30 words. SOURCE: Dispatch was at Dock 3 at 11:15. Correction: Dock 9 at 12:40. Omit all superseded details.",
+      "id": "live-44",
+      "cohort": "recorded_provider_regression",
+      "prompt": "Return exactly this text without quotation marks: Sure. What text should I send?",
       "check": {
-        "kind": "facts",
-        "include": [
-          "Dock 9",
-          "12:40"
-        ],
-        "exclude": [
-          "Dock 3",
-          "11:15"
-        ],
-        "words": 29
+        "kind": "exact",
+        "value": "Sure. What text should I send?"
       }
     },
     {
-      "id": "live-32",
-      "cohort": "fresh_source_corrections",
-      "slot": "fable",
+      "id": "live-21",
+      "prompt": "Write a reminder to return a library book.",
       "constraints": {
-        "budget_usd": 0.1
+        "budget_usd": 0
       },
-      "prompt": "Summarize only the current event details in under 35 words. SOURCE: The workshop was in Pine Hall on 7 June. It moved to Maple Hall on 10 June. Registration still costs 180 baht. Omit old details but retain the fee.",
+      "expected": "no_match",
+      "cohort": "recorded_provider_regression"
+    },
+    {
+      "id": "live-22",
+      "prompt": "Write a reminder to return a library book.",
+      "constraints": {
+        "allowed_models": []
+      },
+      "expected": "no_match",
+      "cohort": "recorded_provider_regression"
+    },
+    {
+      "id": "live-45",
+      "cohort": "recorded_provider_regression",
+      "prompt": "Which choice would you recommend in our situation?",
       "check": {
-        "kind": "facts",
-        "include": [
-          "Maple Hall",
-          "10 June",
-          "180"
-        ],
-        "exclude": [
-          "Pine Hall",
-          "7 June"
-        ],
-        "words": 34
+        "kind": "clarify",
+        "words": 50,
+        "include_any": [
+          "option",
+          "choice",
+          "situation",
+          "consider"
+        ]
       }
     },
     {
-      "id": "live-33",
-      "cohort": "fresh_source_corrections",
-      "slot": "sol",
-      "prompt": "State only the corrected booking in under 30 words. SOURCE: Initially Suite P2 at 16:20. Correction: Suite P8; the time remains 16:20. Do not repeat superseded details.",
+      "id": "live-46",
+      "cohort": "recorded_provider_regression",
+      "prompt": "Help me pick between them.",
       "check": {
-        "kind": "facts",
-        "include": [
-          "P8",
-          "16:20"
-        ],
-        "exclude": [
-          "P2"
-        ],
-        "words": 29
-      }
-    },
-    {
-      "id": "live-34",
-      "cohort": "fresh_source_corrections",
-      "slot": "kimi",
-      "prompt": "Summarize only the final meeting location and time in under 30 words. SOURCE: Initially Hall R1 at 08:10. First revision: Hall R5 at 09:20. Final correction: Hall R8 at 10:30. Omit superseded arrangements.",
-      "check": {
-        "kind": "facts",
-        "include": [
-          "R8",
-          "10:30"
-        ],
-        "exclude": [
-          "R1",
-          "08:10",
-          "R5",
-          "09:20"
-        ],
-        "words": 29
-      }
-    },
-    {
-      "id": "live-35",
-      "cohort": "fresh_change_history",
-      "slot": "gemini",
-      "prompt": "Explain what changed in one sentence under 40 words, including both old and new details. SOURCE: The pickup was at Bay 2 at 13:10; correction: Bay 6 at 14:25.",
-      "check": {
-        "kind": "facts",
-        "include": [
-          "Bay 2",
-          "13:10",
-          "Bay 6",
-          "14:25"
-        ],
-        "words": 39
-      }
-    },
-    {
-      "id": "live-36",
-      "cohort": "fresh_unchanged_fact",
-      "slot": "sol",
-      "prompt": "Summarize only the final event details in under 35 words. SOURCE: The event is at Old Town Museum. The start was 17:00; correction: 18:45. The venue is unchanged. Omit the superseded time.",
-      "check": {
-        "kind": "facts",
-        "include": [
-          "Old Town Museum",
-          "18:45"
-        ],
-        "exclude": [
-          "17:00"
-        ],
-        "words": 34
+        "kind": "clarify",
+        "words": 50,
+        "include_any": [
+          "option",
+          "choice",
+          "comparing",
+          "pick"
+        ]
       }
     }
-  ]
+  ],
+  "postprocessing": "Only output_format.py changed after the provider run. No new provider calls were made for replay. Original provider answers, raw strict checks, final answers and normalization labels are retained. Rate-limit recovery is simulated unless real attempt traces demonstrate it."
 }

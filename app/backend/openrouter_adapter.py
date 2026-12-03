@@ -2,6 +2,7 @@
 from pathlib import Path
 from decimal import Decimal, ROUND_CEILING
 import json, os, urllib.request, urllib.error
+from provider_errors import ProviderError, http_error
 
 PROFILES=json.loads(Path(__file__).with_name('openrouter_profiles.json').read_text(encoding='utf-8'))['models']
 
@@ -13,7 +14,6 @@ def api_key():
     return value.strip() if isinstance(value,str) and value.strip() and not value.startswith('PASTE_') else None
 
 def provider(path,key,body=None):
-    from connected_runtime import ProviderError
     class NoRedirect(urllib.request.HTTPRedirectHandler):
         def redirect_request(self,*args,**kwargs):return None
     req=urllib.request.Request('https://openrouter.ai/api/v1'+path,
@@ -22,7 +22,7 @@ def provider(path,key,body=None):
     try:
         with urllib.request.build_opener(NoRedirect()).open(req,timeout=120) as response:return json.load(response)
     except urllib.error.HTTPError as error:
-        raise ProviderError('OpenRouter returned HTTP '+str(error.code)+'. Check key, credits and model availability.') from None
+        raise http_error(error,'OpenRouter') from None
     except (OSError,ValueError):
         raise ProviderError('OpenRouter connection failed or timed out. No retry was made.') from None
 

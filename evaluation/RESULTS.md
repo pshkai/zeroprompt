@@ -1,30 +1,31 @@
 # Current exam release results
 
-Release exam-1.3, evaluated 3 December 2026. One current classifier and runtime; all final outcomes retained.
+Release exam-1.4, 3 December 2026. One current implementation and current staged evaluation; raw provider answers are retained.
 
-## Focused intent validation
+## What changed
 
-28 new authored requests: four per supported task and 12 general-handling challenges, including six missing-options paraphrases. Current router **28/28**; keyword baseline **14/28**. All **16/16 supported requests** classify correctly with zero fallbacks, and **12/12 challenges** defer to general.
+Temporary generation HTTP 429 errors can receive at most one retry of the same model. Retry-After is honored up to five seconds; a longer delay stops automatic recovery. Absent headers use a short jittered wait. Quota/credit errors, authentication errors and uncertain timeouts are not retried. Combined reservations must fit the request budget; each attempt also checks the cumulative cap. Uncertain failed reservations remain counted. Every attempt is recorded; no model substitution occurs.
 
-These small, focused results are not universal accuracy. Exact-string checks found no matches against 288 training examples, 160 known development requests or unit-test literals. Semantic families overlap. Labels and requests are AI-assisted authored and editorially reviewed, not independently annotated. No tuning followed scoring. Learned weights and confidence thresholds were unchanged; the scope guard and generation instruction changed.
+On a missing-context route without conversation history, the formatter may remove a recognized harmless preamble, convert a narrowly recognized polite request into a question, or preserve the model’s named missing object when a pronoun-only question would lose it. Warnings, refusals, substantive explanations and multiple questions are preserved. Original provider text remains available. This is deterministic formatting, not another model call or a prepared-answer bank.
 
-## Targeted fixes and regression evidence
+## Actual provider calls and local formatting replay
 
-All **160/160 known development requests** pass. This includes “Which option is best for me?”, now marked missing_options and deferred to general. This is regression evidence, not fresh accuracy. Full-request matching protects named options and source text from being discarded, but cannot cover every paraphrase. The classifier reads the latest message; generation also receives supplied conversation history.
+The final provider run covered 25 requests: all 12 model slots, two Auto tasks, seven clarification cases, supplied history, verbatim preservation and two constraint blocks. All **25/25 workflows** succeeded; **23/23 answers** were generated, **2/2 blocks** passed and **2/2 Auto labels** matched. Every generation used one attempt, so no actual rate-limit recovery was observed in this run.
 
-The original source-summary case live-07 now answers “Dispatch is at Gate 8 at 10:50.” It does not repeat superseded values. All **six new source-summary checks** (live-31–36) pass: final facts only, an unchanged fee, an unchanged time, multiple revisions, explicitly requested old/new history, and a venue whose name contains Old. The instruction guides generation; it is not a deterministic semantic guarantee or a source-text deletion filter.
+Two earlier live runs informed development. After inspecting the final provider responses, acknowledgement handling was extended and current formatting was replayed locally on the recorded raw text. Cases and answer checks were not changed. Only output_format.py differs from the provider-run source hashes; the manifest preserves that distinction. These are staged regression results, not fresh independent end-to-end accuracy. Verification reproduces normalization and raw/final answer checks without API calls.
 
-## Connected workflows
+Current strict score: **22/23 (95.7%)**. All seven clarification answers meet the question-form requirements. Live-41 says “What are you choosing between?” It fails the predeclared cue-word list despite being a useful question. That strict failure is retained, not rescored. Supplied-history and verbatim-preservation checks pass. These observations do not establish general factual correctness or universal formatting coverage.
 
-The final live suite has **35/36 expected workflows**, **31/32 generated answers**, **30/32 strict answer checks**, **4/4 expected blocks**, **4/4 Auto task labels**, and answers from all 12 model IDs. Cases 1–28 are known regression requests. Cases 29–36 are new authored missing/provided-options and corrected-source checks. Each final case was attempted once.
+## Simulated resilience tests
 
-- Live-16: Auto coding was classified correctly, but OpenRouter returned HTTP 429. No answer, automatic retry or substitute was used. The conservative reservation remains counted.
-- Live-29: the response requests the options and needs, then asks “What choices are you comparing, and what matters most to you?” A preamble precedes it, so it fails the predeclared interrogative-opening check. Functional clarification and strict format compliance are different. Score retained unchanged.
+**8/8 test methods passed**, with mocked provider calls, mocked sleeping and temporary local ledgers. They cover transient 429 then success, repeated 429 exhaustion, long Retry-After, combined request budget, cumulative-cap exhaustion, quota/timeouts/authentication, error/header parsing and clarification preservation/conversion. No credentials or real provider failures are used. This demonstrates implementation behavior under simulation, not live provider availability. All 61 offline application tests also pass.
 
-Five of six clarification format checks passed. Both supplied-history checks passed; the options case answered Cedar without asking for options again. Source/fact checks, arithmetic, typed JSON and Python AST checks remain narrow assertions. Generated code is inspected, not executed. All failures remain in their denominators.
+## Intent regression and baseline
 
-## Spending and reproducibility
+The unchanged classifier/scope rules score **28/28** on known authored regression requests; keyword baseline **14/28**. The sample has four cases per supported task and 12 general-handling challenges. Known development requests pass 160/160. These are regressions, not unseen accuracy. Editorial labels and related task families limit external validity.
 
-Accounted spending increased by **$0.048569208**, including **$0.000713871** reserved for the uncertain failed call. Successful-response cost totals **$0.047855337**. No ledger reset: OpenAI cap $2, accounted $0.0194645; OpenRouter cap $1, accounted $0.301249683. These caps cover this application, not account-wide fees. Fable request budget $0.10; other defaults $0.05; output limit 1,024.
+## Spending and limitations
 
-The UI is unchanged. Current protocol, raw outputs, runtime/harness hashes, overlap audit and known development results are included; no older model or evaluation snapshot is distributed. Provider rate limits and output variation remain practical risks. Results do not establish optimal model choice, safety, broad answer accuracy or cost savings.
+Final provider run cost: **$0.039053122**. Including two development runs, this improvement task used **$0.157276810** in accounted spending. Existing caps were not reset: OpenAI $2 (accounted $0.03399125), OpenRouter $1 (accounted $0.443999743). Caps apply to this application, not account-wide billing. Fable request budget $0.10; others $0.05; output limit 1,024.
+
+Provider limits can persist beyond the retry bound; quota/budget exhaustion still blocks safely. The formatter deliberately preserves unfamiliar or substantive text, and cannot guarantee every future wording. Results do not prove optimal model choice, safety or cost savings. The UI is unchanged; no older implementation/model snapshot is distributed.

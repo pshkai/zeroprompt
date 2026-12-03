@@ -3,5 +3,5 @@
   "nonoverlap_cases": 28,
   "nonoverlap_router_correct": 28,
   "nonoverlap_keyword_correct": 14,
-  "note": "Pre-run exact-request audit against 288 training requests, 160 known development requests and unit-test string literals found no matches. Related semantic families remain; authored focused validation is not an independent benchmark."
+  "note": "Known regression cohort; no exact training/development/unit-test request matches were found in its original audit. Current scores are not fresh or independent accuracy."
 }

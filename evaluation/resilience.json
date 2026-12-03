@@ -1,0 +1,39 @@
+{
+  "kind": "simulated_fault_injection_not_live_provider_failures",
+  "description": "Mocked provider calls and sleeping; temporary local ledgers; no external requests or credentials.",
+  "tests": [
+    {
+      "name": "test_clarification_prefix_cleanup_preserves_question",
+      "passed": true
+    },
+    {
+      "name": "test_error_parser_and_retry_after",
+      "passed": true
+    },
+    {
+      "name": "test_long_retry_after_is_not_shortened",
+      "passed": true
+    },
+    {
+      "name": "test_quota_timeout_and_other_errors_are_not_retried",
+      "passed": true
+    },
+    {
+      "name": "test_repeated_rate_limit_stops_at_two",
+      "passed": true
+    },
+    {
+      "name": "test_request_budget_bounds_combined_attempts",
+      "passed": true
+    },
+    {
+      "name": "test_total_cap_blocks_second_attempt",
+      "passed": true
+    },
+    {
+      "name": "test_transient_retry_same_model_and_retained_reservation",
+      "passed": true
+    }
+  ],
+  "test_sha256": "f976cd46a52e00c4dca1db104c7705741538b04eff4fb243da73408fc4ab917d"
+}

@@ -2,14 +2,15 @@
 from pathlib import Path
 from decimal import Decimal
 from contextlib import contextmanager
-import json,os,sqlite3,threading,time,urllib.request,urllib.error,uuid
+import json,os,sqlite3,threading,time,urllib.request,urllib.error,uuid,random
+from provider_errors import ProviderError, http_error
 import openrouter_adapter as openrouter
 from request_validation import validate_options
 from output_format import normalize_answer
 
 STATE=Path.home()/'.zeroprompt'
 LIMIT=2_000_000_000  # nano-USD; never floats for spending decisions
-VERSION='exam-1.3'
+VERSION='exam-1.4'
 # Standard API rates verified 2026-12-02; nano-USD/token. No tools, long-context
 # pricing, priority tier, or regional endpoint is used by this implementation.
 MODELS={
@@ -25,7 +26,6 @@ SYSTEM=('You are ZeroPrompt, a helpful text assistant. Respond to the user natur
  'Use the conversation context and answer in the user\'s language. Do not claim your answer is verified.')
 CACHE={};CACHE_LOCK=threading.Lock()
 
-class ProviderError(Exception):pass
 class BudgetError(Exception):pass
 
 def api_key():
@@ -47,9 +47,7 @@ def provider(path,key,body=None):
         opener=urllib.request.build_opener(NoRedirect())
         with opener.open(request,timeout=120) as response:return json.load(response)
     except urllib.error.HTTPError as error:
-        messages={401:'API key was rejected.',403:'This API project cannot access this model.',
-            404:'This model is unavailable to the API project.',429:'API quota or rate limit reached.'}
-        raise ProviderError(messages.get(error.code,'Provider returned HTTP '+str(error.code)+'.')) from None
+        raise http_error(error,'OpenAI') from None
     except (OSError,ValueError) as error:
         raise ProviderError('Provider connection failed or timed out. No automatic retry was made.') from None
 
@@ -190,18 +188,38 @@ def execute(request,classifier,ledger=None):
         return dict(base,status='no_match',explanation=reason+' No substitute was called.',candidates=rows)
     model=models[winner['id']];channel=model.get('provider','openai');key=keys[channel]
     ledger=ledger or (router_ledger() if channel=='openrouter' else Ledger())
-    try:reservation=ledger.reserve(model['model'],winner['reservation'])
-    except (BudgetError,sqlite3.Error) as exc:return dict(base,status='budget_blocked',explanation=str(exc) if isinstance(exc,BudgetError) else 'Budget ledger unavailable. No paid request was sent.')
-    start=time.monotonic()
-    try:
-        response=openrouter.generate(model,key,messages,SYSTEM,output) if channel=='openrouter' else provider('/responses',key,dict(model=model['model'],instructions=SYSTEM,input=messages,
-            max_output_tokens=output,reasoning={'effort':'none'},store=False,stream=False,
-            tools=[],service_tier='default',truncation='disabled'))
-    except ProviderError as exc:
-        return dict(base,status='generation_error',explanation=str(exc)+' The conservative cost reservation remains counted because the request outcome may be uncertain. No retry or sample fallback was made.')
+    start=time.monotonic();attempts=[];retained=0
+    for attempt in range(1,3):
+        try:reservation=ledger.reserve(model['model'],winner['reservation'])
+        except (BudgetError,sqlite3.Error) as exc:
+            return dict(base,status='budget_blocked',execution=dict(provider=channel,model=model['model'],attempts=attempts,cost_upper_usd=retained/1e9),
+                explanation=(str(exc).replace('No API generation was sent.','No further API generation was sent.') if attempts else str(exc)) if isinstance(exc,BudgetError) else 'Budget ledger unavailable. No further generation was sent.')
+        try:
+            response=openrouter.generate(model,key,messages,SYSTEM,output) if channel=='openrouter' else provider('/responses',key,dict(model=model['model'],instructions=SYSTEM,input=messages,
+                max_output_tokens=output,reasoning={'effort':'none'},store=False,stream=False,
+                tools=[],service_tier='default',truncation='disabled'))
+            attempts.append(dict(attempt=attempt,outcome='response_received',reserved_usd=winner['reservation']/1e9))
+            break
+        except ProviderError as exc:
+            retained+=winner['reservation']
+            event=dict(attempt=attempt,outcome='provider_error',http_status=exc.status,retryable=exc.retryable,reserved_usd=winner['reservation']/1e9)
+            attempts.append(event)
+            delay=exc.retry_after if exc.retry_after is not None else random.uniform(1,1.5)
+            reason='No automatic retry for this error.'
+            if exc.retryable and attempt<2:
+                if delay>5:reason='The requested retry delay exceeds the five-second automatic-wait limit; try again later.'
+                elif Decimal(retained+winner['reservation'])/Decimal(1e9)>budget:reason='A second attempt would exceed the request budget.'
+                else:
+                    event['retry_wait_seconds']=delay
+                    time.sleep(delay)
+                    continue
+            elif exc.retryable:reason='The two-attempt limit was reached; try again later.'
+            return dict(base,status='generation_error',execution=dict(provider=channel,model=model['model'],attempts=attempts,cost_upper_usd=retained/1e9,budget=ledger.balance()),
+                explanation=str(exc)+' '+reason+' Failed-attempt reservations remain counted. No substitute or prepared answer was used.')
+    base['execution']=dict(provider=channel,model=model['model'],attempts=attempts,cost_upper_usd=(retained+winner['reservation'])/1e9)
     usage=response.get('usage') or {};input_tokens=usage.get('input_tokens');output_tokens=usage.get('output_tokens')
     if type(input_tokens)is not int or type(output_tokens)is not int or min(input_tokens,output_tokens)<0:
-        return dict(base,status='generation_error',explanation='Provider usage was missing or invalid. The full reservation remains counted; no automatic retry was made.')
+        return dict(base,status='generation_error',explanation='Provider usage was missing or invalid. The full reservation remains counted; no further retry was made.')
     actual=input_tokens*model['input_rate']+output_tokens*model['output_rate']
     if channel=='openrouter':
         # Without reported credit usage, retain the whole reservation.
@@ -220,7 +238,7 @@ def execute(request,classifier,ledger=None):
     if not answer or response.get('status')!='completed':
         return dict(base,status='generation_error',explanation='The model did not complete an answer within the request limit. Usage was accounted; no automatic retry or fixed answer was substituted.')
     raw_answer=answer
-    answer,normalization=normalize_answer(prompt,answer)
+    answer,normalization=normalize_answer(prompt,answer,clarification=not history and classification.get('reason_code') in ('missing_options','missing_intent'))
     reason=('Explicit manual selection.' if manual else
         'Quality priority prefers the larger connected model for coding/reasoning.' if winner['id']=='astra' else
         'The smaller connected model is preferred for this task/priority and lower cost.')
@@ -229,8 +247,8 @@ def execute(request,classifier,ledger=None):
     return dict(base,status='selected',selected_model=winner['id'],answer=answer,
         selection=dict(connected_execution=True,policy_version=VERSION,candidates=rows,
             estimated_input_tokens=input_bound,reserved_output_tokens=output),
-        explanation=f"Selected {model['name']} ({model['model']}). "+reason+' Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.',
+        explanation=f"Selected {model['name']} ({model['model']}). "+reason+(f' Recovered after {len(attempts)} attempts; earlier reservations remain counted.' if len(attempts)>1 else '')+(' Formatted the generated clarification question; raw provider output is retained.' if normalization=='formatted_clarification_question' else '')+' Availability, enabled models, origin preference and both spending limits were checked. Routing preferences are authored policy, not quality guarantees.',
         execution=dict(provider=channel,model=response['model'],response_id=response.get('id'),seconds=round(time.monotonic()-start,3),
-            input_tokens=input_tokens,output_tokens=output_tokens,cost_upper_usd=actual/1e9,verified_answer=False,
-            budget=ledger.balance(),output_normalization=normalization,
+            input_tokens=input_tokens,output_tokens=output_tokens,cost_upper_usd=(actual+retained)/1e9,verified_answer=False,
+            budget=ledger.balance(),attempts=attempts,final_attempt_cost_upper_usd=actual/1e9,retained_failed_reservations_usd=retained/1e9,output_normalization=normalization,
             raw_answer=raw_answer if normalization else None))
